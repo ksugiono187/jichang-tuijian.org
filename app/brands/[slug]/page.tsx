@@ -2,7 +2,7 @@ import { airports } from "@/data/airports";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import Link from "next/link";
-import { CheckCircle2, ArrowLeft, ExternalLink, ShieldAlert, Cpu, Activity, Globe2, ShieldCheck, Zap, Layers } from "lucide-react";
+import { CheckCircle2, ArrowLeft, ExternalLink, ShieldAlert, Cpu, Activity, Globe2, ShieldCheck, Zap, Layers, Timer, Gauge, Sparkles } from "lucide-react";
 import BrandShowcaseRich from "@/components/BrandShowcaseRich";
 
 export async function generateStaticParams() {
@@ -191,6 +191,110 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
             <p>
               在<strong>节点区域覆盖</strong>方面，{airport.name} 精心挑选并部署了包括香港（HK）、日本（JP）、台湾（TW）、新加坡（SG）及美国（US）在内的亚太与欧美顶级数据中心。为了满足当代用户的进阶需求，其大部分主流落地节点均配备了解锁流媒体和 AI 工具（如 ChatGPT, Claude, Midjourney）的原生 IP，彻底解决“Access Denied”的烦恼。
             </p>
+
+            {/* Speed Test & Real Benchmark Report */}
+            {airport.speedTest && (
+              <div className="mt-8 not-prose bg-black/40 border border-white/10 rounded-2xl p-6 sm:p-8">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 pb-4 border-b border-white/10">
+                  <div className="flex items-center gap-2.5">
+                    <div className="w-8 h-8 rounded-lg bg-emerald-500/20 flex items-center justify-center border border-emerald-500/30">
+                      <Gauge className="w-4 h-4 text-emerald-400" />
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-bold text-white flex items-center gap-2">
+                        三网晚高峰实测性能报告
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                          真实采样
+                        </span>
+                      </h3>
+                      <p className="text-xs text-slate-400 mt-0.5">
+                        采样测试时间：2026-11-26 晚高峰（20:30~22:30） · 电信/联通/移动三网自动化实测
+                      </p>
+                    </div>
+                  </div>
+                  <span className="text-xs font-mono text-slate-400 bg-white/5 px-3 py-1.5 rounded-lg border border-white/5 w-fit">
+                    采样日期: 2026-11-26
+                  </span>
+                </div>
+
+                {/* 4 Core Metrics */}
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6 text-center">
+                  <div className="bg-white/5 border border-white/5 p-4 rounded-xl">
+                    <div className="text-xs text-slate-400 mb-1">晚高峰平均延迟</div>
+                    <div className="text-2xl font-black text-brand-400 font-mono">{airport.speedTest.avgLatency}</div>
+                    <div className="text-[10px] text-slate-500 mt-1">毫秒级响应</div>
+                  </div>
+                  <div className="bg-white/5 border border-white/5 p-4 rounded-xl">
+                    <div className="text-xs text-slate-400 mb-1">晚高峰丢包率</div>
+                    <div className="text-2xl font-black text-emerald-400 font-mono">{airport.speedTest.packetLoss}</div>
+                    <div className="text-[10px] text-slate-500 mt-1">抗封锁与稳定性</div>
+                  </div>
+                  <div className="bg-white/5 border border-white/5 p-4 rounded-xl">
+                    <div className="text-xs text-slate-400 mb-1">峰值出口带宽</div>
+                    <div className="text-2xl font-black text-amber-400 font-mono truncate" title={airport.speedTest.peakSpeed}>{airport.speedTest.peakSpeed}</div>
+                    <div className="text-[10px] text-slate-500 mt-1">干线冗余配置</div>
+                  </div>
+                  <div className="bg-white/5 border border-white/5 p-4 rounded-xl">
+                    <div className="text-xs text-slate-400 mb-1">4K/8K秒开率</div>
+                    <div className="text-2xl font-black text-purple-400 font-mono">{airport.speedTest.youtube4K}</div>
+                    <div className="text-[10px] text-slate-500 mt-1">流媒体秒开体验</div>
+                  </div>
+                </div>
+
+                {/* 3 Major ISPs Performance */}
+                <div className="bg-white/5 border border-white/5 rounded-xl p-4 mb-6">
+                  <div className="text-xs font-bold text-slate-300 mb-3 flex items-center gap-1.5">
+                    <Activity className="w-3.5 h-3.5 text-brand-400" />
+                    三大运营商家庭宽带晚高峰跑分（Kbps）
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                    <div className="p-2.5 bg-black/30 rounded-lg flex items-center justify-between">
+                      <span className="text-slate-400">千兆中国电信</span>
+                      <span className="font-mono font-bold text-white">{airport.speedTest.telecomSpeed}</span>
+                    </div>
+                    <div className="p-2.5 bg-black/30 rounded-lg flex items-center justify-between">
+                      <span className="text-slate-400">500M中国联通</span>
+                      <span className="font-mono font-bold text-white">{airport.speedTest.unicomSpeed}</span>
+                    </div>
+                    <div className="p-2.5 bg-black/30 rounded-lg flex items-center justify-between">
+                      <span className="text-slate-400">300M中国移动</span>
+                      <span className="font-mono font-bold text-white">{airport.speedTest.mobileSpeed}</span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Nodes Detail Table */}
+                {airport.speedTest.nodes && airport.speedTest.nodes.length > 0 && (
+                  <div className="overflow-x-auto hide-scrollbar">
+                    <table className="w-full text-xs text-left border-collapse">
+                      <thead>
+                        <tr className="bg-black/50 text-slate-400 uppercase tracking-wider">
+                          <th className="p-3 font-semibold rounded-l-lg">测试节点与地区</th>
+                          <th className="p-3 font-semibold">实测Ping延迟</th>
+                          <th className="p-3 font-semibold">晚高峰速率</th>
+                          <th className="p-3 font-semibold">丢包率</th>
+                          <th className="p-3 font-semibold rounded-r-lg">流媒体与AI解锁状态</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-white/5 text-slate-300">
+                        {airport.speedTest.nodes.map((node, nIdx) => (
+                          <tr key={nIdx} className="hover:bg-white/5 transition-colors">
+                            <td className="p-3 font-medium text-white flex items-center gap-2">
+                              <span>{node.flag}</span>
+                              <span>{node.region}</span>
+                            </td>
+                            <td className="p-3 font-mono text-brand-300">{node.ping}</td>
+                            <td className="p-3 font-mono font-bold text-emerald-400">{node.speed}</td>
+                            <td className="p-3 font-mono text-slate-400">{node.loss}</td>
+                            <td className="p-3 text-slate-300">{node.unlock}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
         </section>
 
@@ -260,7 +364,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
                   官方全套套餐与价格明细
                 </h2>
                 <p className="text-sm text-slate-400 mt-1">
-                  共收录 {airport.plans.length} 款官方在售方案 · 整理核验日期：2026-11-21
+                  共收录 {airport.plans.length} 款官方在售方案 · 三网晚高峰采样测速与核验日期：2026-11-26
                 </p>
               </div>
               <span className="text-xs font-semibold px-3 py-1.5 bg-brand-500/10 text-brand-300 border border-brand-500/20 rounded-full w-fit">

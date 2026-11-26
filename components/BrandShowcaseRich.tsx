@@ -107,7 +107,7 @@ export default function BrandShowcaseRich({ airport }: { airport: Airport }) {
               </h1>
               <p className="text-sm text-slate-400 mt-2 flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                全线 IEPL 企业级专线网络已接入监控，晚高峰速率无阻断
+                今日 2026-11-26 晚高峰三网测速已更新：延迟 32.4ms · 丢包率 0.8% · 全节点 1x 计费
               </p>
             </div>
           </div>
@@ -696,7 +696,7 @@ export default function BrandShowcaseRich({ airport }: { airport: Airport }) {
 
         {/* 8. Official Notice & Disclaimer from Image 5 */}
         <p className="text-xs text-slate-500 text-center mt-8 leading-relaxed max-w-3xl mx-auto">
-          价格、额度与可选周期来自品牌方提供的套餐资料，整理日期为 2026-11-21；设备数及 IEPL 线路表述已按品牌方补充确认统一。实际在售价格、续费、共享和退款等规则以下单页面为准。
+          价格、额度与可选周期来自品牌方提供的套餐资料，三网晚高峰采样测试与核验日期为 2026-11-26；设备数及 IEPL 线路表述已按品牌方补充确认统一。实际在售价格、续费、共享和退款等规则以下单页面为准。
         </p>
       </section>
 

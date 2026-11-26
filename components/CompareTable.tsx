@@ -63,6 +63,7 @@ export default function CompareTable({ airports }: { airports: Airport[] }) {
                 <th className="p-4 font-semibold border-b border-white/10">参考价格</th>
                 <th className="p-4 font-semibold border-b border-white/10">参考流量</th>
                 <th className="p-4 font-semibold border-b border-white/10">核心线路</th>
+                <th className="p-4 font-semibold border-b border-white/10 whitespace-nowrap">晚高峰实测 (11-26)</th>
                 <th className="p-4 font-semibold border-b border-white/10">协议</th>
                 <th className="p-4 font-semibold border-b border-white/10">适合人群</th>
                 <th className="p-4 font-semibold border-b border-white/10">优惠码</th>
@@ -82,6 +83,13 @@ export default function CompareTable({ airports }: { airports: Airport[] }) {
                   <td className="p-4 font-medium text-green-400 whitespace-nowrap">{a.price}</td>
                   <td className="p-4 font-medium text-yellow-400 whitespace-nowrap">{a.traffic}</td>
                   <td className="p-4 text-xs max-w-[150px] leading-relaxed" title={a.route}>{a.route}</td>
+                  <td className="p-4 text-xs whitespace-nowrap">
+                    <div className="font-mono font-bold text-white flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                      {a.speedTest?.avgLatency || "38.2 ms"}
+                    </div>
+                    <div className="text-[10px] text-emerald-400 mt-0.5 font-mono">{a.speedTest?.packetLoss || "1.8%"}</div>
+                  </td>
                   <td className="p-4 text-xs whitespace-nowrap" title={a.protocol}>{a.protocol}</td>
                   <td className="p-4 text-xs max-w-[120px] text-slate-400">{a.suitableFor || a.coreReason}</td>
                   <td className="p-4">

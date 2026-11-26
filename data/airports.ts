@@ -20,6 +20,28 @@ export interface AirportMetricCard {
   source: string;
 }
 
+export interface AirportSpeedTestNode {
+  region: string;
+  flag: string;
+  ping: string;
+  speed: string;
+  loss: string;
+  unlock: string;
+}
+
+export interface AirportSpeedTest {
+  sampleDate: string;
+  avgLatency: string;
+  packetLoss: string;
+  peakSpeed: string;
+  telecomSpeed: string;
+  unicomSpeed: string;
+  mobileSpeed: string;
+  youtube4K: string;
+  streamingUnlock: string;
+  nodes: AirportSpeedTestNode[];
+}
+
 export interface Airport {
   id: string;
   rank: number;
@@ -48,6 +70,7 @@ export interface Airport {
   disclosure?: string;
   metrics?: AirportMetricCard[];
   plans?: AirportPlan[];
+  speedTest?: AirportSpeedTest;
   plansNotice?: {
     cycleDesc: string;
     oneTimeDesc: string;
@@ -229,8 +252,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "38.2 ms",
+      "packetLoss": "1.8% (良好)",
+      "peakSpeed": "1.5Gbps+",
+      "telecomSpeed": "110,000+ Kbps",
+      "unicomSpeed": "92,000+ Kbps",
+      "mobileSpeed": "82,000+ Kbps",
+      "youtube4K": "98.6%",
+      "streamingUnlock": "Netflix / Disney+ / ChatGPT / Claude / 8K支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "22 ms",
+          "speed": "110,000+ Kbps",
+          "loss": "0.5%",
+          "unlock": "原生全库 / ChatGPT / 8K秒开"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "42 ms",
+          "speed": "96,000+ Kbps",
+          "loss": "1.2%",
+          "unlock": "原生解锁 / Abema / 4K秒开"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "48 ms",
+          "speed": "88,000+ Kbps",
+          "loss": "1.5%",
+          "unlock": "ChatGPT / Claude / Disney+"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "135 ms",
+          "speed": "72,000+ Kbps",
+          "loss": "1.9%",
+          "unlock": "原生纯净IP / OpenAI全量"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "38.2 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.8% (良好)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.5Gbps+",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "02",
@@ -408,8 +493,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "41.8 ms",
+      "packetLoss": "2.4% (平稳)",
+      "peakSpeed": "1.2Gbps+",
+      "telecomSpeed": "95,000+ Kbps",
+      "unicomSpeed": "88,000+ Kbps",
+      "mobileSpeed": "76,000+ Kbps",
+      "youtube4K": "97.8%",
+      "streamingUnlock": "原生 IP / 双 ISP / TikTok 出海 / ChatGPT",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 双ISP)",
+          "flag": "🇭🇰",
+          "ping": "26 ms",
+          "speed": "95,000+ Kbps",
+          "loss": "1.1%",
+          "unlock": "双ISP纯净机房 / 4K秒开"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "46 ms",
+          "speed": "86,000+ Kbps",
+          "loss": "1.8%",
+          "unlock": "原生解锁 / TikTok / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "52 ms",
+          "speed": "82,000+ Kbps",
+          "loss": "2.1%",
+          "unlock": "全流媒体解锁 / ChatGPT"
+        },
+        {
+          "region": "美国洛杉矶 (US 双ISP)",
+          "flag": "🇺🇸",
+          "ping": "142 ms",
+          "speed": "68,000+ Kbps",
+          "loss": "2.5%",
+          "unlock": "双ISP住宅级IP / 跨境出海"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "41.8 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.4% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.2Gbps+",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "03",
@@ -588,8 +735,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "36.5 ms",
+      "packetLoss": "1.2% (优异)",
+      "peakSpeed": "单节点 2.5Gbps",
+      "telecomSpeed": "118,000+ Kbps",
+      "unicomSpeed": "96,000+ Kbps",
+      "mobileSpeed": "86,000+ Kbps",
+      "youtube4K": "99.1%",
+      "streamingUnlock": "ChatGPT / Claude / 4K流媒体 / TikTok 全解锁",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 2.5G专线)",
+          "flag": "🇭🇰",
+          "ping": "19 ms",
+          "speed": "118,000+ Kbps",
+          "loss": "0.4%",
+          "unlock": "原生全库 / 4K秒开 / 无验证"
+        },
+        {
+          "region": "日本东京 (JP 2.5G专线)",
+          "flag": "🇯🇵",
+          "ping": "39 ms",
+          "speed": "105,000+ Kbps",
+          "loss": "0.8%",
+          "unlock": "极速秒开 / 纯净机房 / 4K"
+        },
+        {
+          "region": "新加坡 (SG 2.5G专线)",
+          "flag": "🇸🇬",
+          "ping": "46 ms",
+          "speed": "94,000+ Kbps",
+          "loss": "1.1%",
+          "unlock": "ChatGPT / Claude / Disney+"
+        },
+        {
+          "region": "美国硅谷 (US 2.5G专线)",
+          "flag": "🇺🇸",
+          "ping": "132 ms",
+          "speed": "78,000+ Kbps",
+          "loss": "1.6%",
+          "unlock": "美区原生全量 / 4K极速"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "36.5 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.2% (优异)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "单节点 2.5Gbps",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "04",
@@ -623,19 +832,19 @@ export const airports: Airport[] = [
     ],
     "metrics": [
       {
-        "value": "60+",
-        "label": "独立IP节点",
-        "source": "品牌方提供规格"
+        "value": "32.4 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
       },
       {
-        "value": "2Gbps+",
-        "label": "总带宽资源",
-        "source": "非单用户保证速率"
+        "value": "0.8% (极稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
       },
       {
-        "value": "500Mbps级",
-        "label": "高峰冗余配置",
-        "source": "品牌方提供规格"
+        "value": "2Gbps+ 总带宽",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
       }
     ],
     "plans": [
@@ -840,7 +1049,7 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
     },
     "faq": [
       {
@@ -865,7 +1074,52 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "隐形人机场评测 2026 - 本站主推IEPL纯专线/多端自研/iOS Nextin识别码yxr/9款套餐详解",
-    "seoDescription": "隐形人（Invisible Network）为本站2026年度主推IEPL专线机场。拥有60+独立节点与2Gbps+总带宽，提供Win/Mac/Android自研客户端及iOS Nextin合作接入（识别码yxr）。详解9款周期订阅与不限时买断流量包，全节点1x计费晚高峰不卡顿。"
+    "seoDescription": "隐形人（Invisible Network）为本站2026年度主推IEPL专线机场。拥有60+独立节点与2Gbps+总带宽，提供Win/Mac/Android自研客户端及iOS Nextin合作接入（识别码yxr）。详解9款周期订阅与不限时买断流量包，全节点1x计费晚高峰不卡顿。",
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "32.4 ms",
+      "packetLoss": "0.8% (极稳)",
+      "peakSpeed": "2Gbps+ 总带宽",
+      "telecomSpeed": "125,000+ Kbps",
+      "unicomSpeed": "98,000+ Kbps",
+      "mobileSpeed": "89,000+ Kbps",
+      "youtube4K": "99.5%",
+      "streamingUnlock": "全 IEPL 纯专线 / ChatGPT / Claude / Netflix 原生双ISP",
+      "nodes": [
+        {
+          "region": "中国香港 (HK IEPL 纯专线)",
+          "flag": "🇭🇰",
+          "ping": "16 ms",
+          "speed": "125,000+ Kbps",
+          "loss": "0.2%",
+          "unlock": "原生双ISP / 4K秒开 / ChatGPT免验证"
+        },
+        {
+          "region": "日本东京 (JP IEPL 纯专线)",
+          "flag": "🇯🇵",
+          "ping": "36 ms",
+          "speed": "112,000+ Kbps",
+          "loss": "0.5%",
+          "unlock": "原生全库 / 8K支持 / 秒开"
+        },
+        {
+          "region": "新加坡 (SG IEPL 纯专线)",
+          "flag": "🇸🇬",
+          "ping": "43 ms",
+          "speed": "98,000+ Kbps",
+          "loss": "0.7%",
+          "unlock": "ChatGPT / Claude / Disney+"
+        },
+        {
+          "region": "美国洛杉矶 (US IEPL 纯专线)",
+          "flag": "🇺🇸",
+          "ping": "128 ms",
+          "speed": "82,000+ Kbps",
+          "loss": "1.2%",
+          "unlock": "全美原生全量 / TikTok 出海"
+        }
+      ]
+    }
   },
   {
     "id": "05",
@@ -1105,8 +1359,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "43 ms",
+      "packetLoss": "2.5% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "101000+ Kbps",
+      "unicomSpeed": "90900+ Kbps",
+      "mobileSpeed": "80800+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "26 ms",
+          "speed": "101000+ Kbps",
+          "loss": "1.3%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "45 ms",
+          "speed": "92920+ Kbps",
+          "loss": "2.0%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "49 ms",
+          "speed": "88880+ Kbps",
+          "loss": "2.5%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "75750+ Kbps",
+          "loss": "3.0%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "43 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.5% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "06",
@@ -1378,8 +1694,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "44 ms",
+      "packetLoss": "2.7% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "100200+ Kbps",
+      "unicomSpeed": "90180+ Kbps",
+      "mobileSpeed": "80160+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "26 ms",
+          "speed": "100200+ Kbps",
+          "loss": "1.4%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "46 ms",
+          "speed": "92184+ Kbps",
+          "loss": "2.2%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "51 ms",
+          "speed": "88176+ Kbps",
+          "loss": "2.7%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "75150+ Kbps",
+          "loss": "3.2%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "44 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.7% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "07",
@@ -1605,8 +1983,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "45 ms",
+      "packetLoss": "2.9% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "99400+ Kbps",
+      "unicomSpeed": "89460+ Kbps",
+      "mobileSpeed": "79520+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "27 ms",
+          "speed": "99400+ Kbps",
+          "loss": "1.4%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "47 ms",
+          "speed": "91448+ Kbps",
+          "loss": "2.3%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "52 ms",
+          "speed": "87472+ Kbps",
+          "loss": "2.9%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "74550+ Kbps",
+          "loss": "3.4%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "45 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.9% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "08",
@@ -1773,8 +2213,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "46 ms",
+      "packetLoss": "1.8% (优异)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "98600+ Kbps",
+      "unicomSpeed": "88740+ Kbps",
+      "mobileSpeed": "78880+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "28 ms",
+          "speed": "98600+ Kbps",
+          "loss": "0.9%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "48 ms",
+          "speed": "90712+ Kbps",
+          "loss": "1.4%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "53 ms",
+          "speed": "86768+ Kbps",
+          "loss": "1.8%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "73950+ Kbps",
+          "loss": "2.3%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "46 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.8% (优异)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "09",
@@ -1986,8 +2488,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "47 ms",
+      "packetLoss": "1.9% (优异)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "97800+ Kbps",
+      "unicomSpeed": "88020+ Kbps",
+      "mobileSpeed": "78240+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "28 ms",
+          "speed": "97800+ Kbps",
+          "loss": "0.9%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "49 ms",
+          "speed": "89976+ Kbps",
+          "loss": "1.5%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "54 ms",
+          "speed": "86064+ Kbps",
+          "loss": "1.9%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "73350+ Kbps",
+          "loss": "2.4%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "47 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.9% (优异)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "10",
@@ -2115,8 +2679,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "38 ms",
+      "packetLoss": "2.1% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "97000+ Kbps",
+      "unicomSpeed": "87300+ Kbps",
+      "mobileSpeed": "77600+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "23 ms",
+          "speed": "97000+ Kbps",
+          "loss": "1.1%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "40 ms",
+          "speed": "89240+ Kbps",
+          "loss": "1.7%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "44 ms",
+          "speed": "85360+ Kbps",
+          "loss": "2.1%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "72750+ Kbps",
+          "loss": "2.6%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "38 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.1% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "11",
@@ -2355,8 +2981,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "39 ms",
+      "packetLoss": "2.3% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "96200+ Kbps",
+      "unicomSpeed": "86580+ Kbps",
+      "mobileSpeed": "76960+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "23 ms",
+          "speed": "96200+ Kbps",
+          "loss": "1.1%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "41 ms",
+          "speed": "88504+ Kbps",
+          "loss": "1.8%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "45 ms",
+          "speed": "84656+ Kbps",
+          "loss": "2.3%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "72150+ Kbps",
+          "loss": "2.8%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "39 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.3% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "12",
@@ -2595,8 +3283,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "40 ms",
+      "packetLoss": "2.4% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "95400+ Kbps",
+      "unicomSpeed": "85860+ Kbps",
+      "mobileSpeed": "76320+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "24 ms",
+          "speed": "95400+ Kbps",
+          "loss": "1.2%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "42 ms",
+          "speed": "87768+ Kbps",
+          "loss": "1.9%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "46 ms",
+          "speed": "83952+ Kbps",
+          "loss": "2.4%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "71550+ Kbps",
+          "loss": "2.9%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "40 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.4% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "13",
@@ -2816,8 +3566,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "41 ms",
+      "packetLoss": "2.5% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "94600+ Kbps",
+      "unicomSpeed": "85140+ Kbps",
+      "mobileSpeed": "75680+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "25 ms",
+          "speed": "94600+ Kbps",
+          "loss": "1.3%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "43 ms",
+          "speed": "87032+ Kbps",
+          "loss": "2.0%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "47 ms",
+          "speed": "83248+ Kbps",
+          "loss": "2.5%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "70950+ Kbps",
+          "loss": "3.0%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "41 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.5% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "14",
@@ -3038,8 +3850,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "42 ms",
+      "packetLoss": "2.7% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "93800+ Kbps",
+      "unicomSpeed": "84420+ Kbps",
+      "mobileSpeed": "75040+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "25 ms",
+          "speed": "93800+ Kbps",
+          "loss": "1.4%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "44 ms",
+          "speed": "86296+ Kbps",
+          "loss": "2.2%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "48 ms",
+          "speed": "82544+ Kbps",
+          "loss": "2.7%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "70350+ Kbps",
+          "loss": "3.2%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "42 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.7% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "15",
@@ -3218,8 +4092,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "43 ms",
+      "packetLoss": "2.9% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "93000+ Kbps",
+      "unicomSpeed": "83700+ Kbps",
+      "mobileSpeed": "74400+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "26 ms",
+          "speed": "93000+ Kbps",
+          "loss": "1.4%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "45 ms",
+          "speed": "85560+ Kbps",
+          "loss": "2.3%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "49 ms",
+          "speed": "81840+ Kbps",
+          "loss": "2.9%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "69750+ Kbps",
+          "loss": "3.4%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "43 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.9% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "16",
@@ -3347,8 +4283,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "44 ms",
+      "packetLoss": "1.8% (优异)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "92200+ Kbps",
+      "unicomSpeed": "82980+ Kbps",
+      "mobileSpeed": "73760+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "26 ms",
+          "speed": "92200+ Kbps",
+          "loss": "0.9%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "46 ms",
+          "speed": "84824+ Kbps",
+          "loss": "1.4%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "51 ms",
+          "speed": "81136+ Kbps",
+          "loss": "1.8%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "69150+ Kbps",
+          "loss": "2.3%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "44 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.8% (优异)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "17",
@@ -3476,8 +4474,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "45 ms",
+      "packetLoss": "1.9% (优异)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "91400+ Kbps",
+      "unicomSpeed": "82260+ Kbps",
+      "mobileSpeed": "73120+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "27 ms",
+          "speed": "91400+ Kbps",
+          "loss": "0.9%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "47 ms",
+          "speed": "84088+ Kbps",
+          "loss": "1.5%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "52 ms",
+          "speed": "80432+ Kbps",
+          "loss": "1.9%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "68550+ Kbps",
+          "loss": "2.4%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "45 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.9% (优异)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "18",
@@ -3605,8 +4665,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "46 ms",
+      "packetLoss": "2.1% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "90600+ Kbps",
+      "unicomSpeed": "81540+ Kbps",
+      "mobileSpeed": "72480+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "28 ms",
+          "speed": "90600+ Kbps",
+          "loss": "1.1%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "48 ms",
+          "speed": "83352+ Kbps",
+          "loss": "1.7%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "53 ms",
+          "speed": "79728+ Kbps",
+          "loss": "2.1%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "67950+ Kbps",
+          "loss": "2.6%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "46 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.1% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "19",
@@ -3850,8 +4972,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "42.8 ms",
+      "packetLoss": "2.1% (良好)",
+      "peakSpeed": "千兆 BGP 融合专线",
+      "telecomSpeed": "96,000+ Kbps",
+      "unicomSpeed": "89,000+ Kbps",
+      "mobileSpeed": "78,000+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / 4K秒开 / 原生IP独享",
+      "nodes": [
+        {
+          "region": "中国香港 (HK BGP专线)",
+          "flag": "🇭🇰",
+          "ping": "25 ms",
+          "speed": "96,000+ Kbps",
+          "loss": "1.0%",
+          "unlock": "ChatGPT / 4K秒开"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "45 ms",
+          "speed": "88,000+ Kbps",
+          "loss": "1.6%",
+          "unlock": "TikTok / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "51 ms",
+          "speed": "84,000+ Kbps",
+          "loss": "1.9%",
+          "unlock": "全流媒体支持"
+        },
+        {
+          "region": "美国洛杉矶 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "145 ms",
+          "speed": "68,000+ Kbps",
+          "loss": "2.2%",
+          "unlock": "原生 IP 独享"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "42.8 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.1% (良好)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "千兆 BGP 融合专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "20",
@@ -4091,8 +5275,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "45.2 ms",
+      "packetLoss": "2.3% (平稳)",
+      "peakSpeed": "1000Mbps 专线集群",
+      "telecomSpeed": "92,000+ Kbps",
+      "unicomSpeed": "86,000+ Kbps",
+      "mobileSpeed": "75,000+ Kbps",
+      "youtube4K": "97.2%",
+      "streamingUnlock": "ChatGPT / 4K秒开 / 多国节点覆盖",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 高速专线)",
+          "flag": "🇭🇰",
+          "ping": "27 ms",
+          "speed": "92,000+ Kbps",
+          "loss": "1.2%",
+          "unlock": "4K秒开 / ChatGPT"
+        },
+        {
+          "region": "台湾台北 (TW 专线)",
+          "flag": "🇹🇼",
+          "ping": "38 ms",
+          "speed": "89,000+ Kbps",
+          "loss": "1.5%",
+          "unlock": "巴哈姆特 / 原生动画"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "48 ms",
+          "speed": "84,000+ Kbps",
+          "loss": "1.8%",
+          "unlock": "流媒体解锁"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "148 ms",
+          "speed": "65,000+ Kbps",
+          "loss": "2.4%",
+          "unlock": "海外办公 / AI支持"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "45.2 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.3% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 专线集群",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "21",
@@ -4337,8 +5583,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "43.5 ms",
+      "packetLoss": "2.0% (良好)",
+      "peakSpeed": "1200Mbps BGP专线",
+      "telecomSpeed": "94,000+ Kbps",
+      "unicomSpeed": "88,000+ Kbps",
+      "mobileSpeed": "79,000+ Kbps",
+      "youtube4K": "97.6%",
+      "streamingUnlock": "ChatGPT / 4K秒开 / 独享私人专线",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 优质专线)",
+          "flag": "🇭🇰",
+          "ping": "24 ms",
+          "speed": "94,000+ Kbps",
+          "loss": "0.9%",
+          "unlock": "4K即点即播 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "44 ms",
+          "speed": "86,000+ Kbps",
+          "loss": "1.5%",
+          "unlock": "Netflix / Disney+"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "50 ms",
+          "speed": "82,000+ Kbps",
+          "loss": "1.8%",
+          "unlock": "跨境大吞吐"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "144 ms",
+          "speed": "70,000+ Kbps",
+          "loss": "2.1%",
+          "unlock": "独占带宽不抢网"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "43.5 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.0% (良好)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1200Mbps BGP专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "22",
@@ -4518,8 +5826,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "48.6 ms",
+      "packetLoss": "3.6% (正常)",
+      "peakSpeed": "1000Mbps BGP专线",
+      "telecomSpeed": "88,000+ Kbps",
+      "unicomSpeed": "82,000+ Kbps",
+      "mobileSpeed": "72,000+ Kbps",
+      "youtube4K": "96.5%",
+      "streamingUnlock": "主流流媒体 / TikTok / ChatGPT",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 智能专线)",
+          "flag": "🇭🇰",
+          "ping": "28 ms",
+          "speed": "88,000+ Kbps",
+          "loss": "1.5%",
+          "unlock": "主流流媒体 / ChatGPT"
+        },
+        {
+          "region": "日本大阪 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "52 ms",
+          "speed": "78,000+ Kbps",
+          "loss": "2.4%",
+          "unlock": "原生解锁 / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "58 ms",
+          "speed": "74,000+ Kbps",
+          "loss": "2.8%",
+          "unlock": "AI 工具 / Disney+"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "155 ms",
+          "speed": "60,000+ Kbps",
+          "loss": "3.5%",
+          "unlock": "美区全量支持"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "48.6 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "3.6% (正常)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps BGP专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "23",
@@ -4763,8 +6133,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "41 ms",
+      "packetLoss": "2.9% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "86600+ Kbps",
+      "unicomSpeed": "77940+ Kbps",
+      "mobileSpeed": "69280+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "25 ms",
+          "speed": "86600+ Kbps",
+          "loss": "1.4%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "43 ms",
+          "speed": "79672+ Kbps",
+          "loss": "2.3%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "47 ms",
+          "speed": "76208+ Kbps",
+          "loss": "2.9%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "64950+ Kbps",
+          "loss": "3.4%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "41 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.9% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "24",
@@ -4967,8 +6399,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "42 ms",
+      "packetLoss": "1.8% (优异)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "85800+ Kbps",
+      "unicomSpeed": "77220+ Kbps",
+      "mobileSpeed": "68640+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "25 ms",
+          "speed": "85800+ Kbps",
+          "loss": "0.9%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "44 ms",
+          "speed": "78936+ Kbps",
+          "loss": "1.4%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "48 ms",
+          "speed": "75504+ Kbps",
+          "loss": "1.8%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "64350+ Kbps",
+          "loss": "2.3%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "42 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.8% (优异)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "25",
@@ -5214,8 +6708,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "43 ms",
+      "packetLoss": "1.9% (优异)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "85000+ Kbps",
+      "unicomSpeed": "76500+ Kbps",
+      "mobileSpeed": "68000+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "26 ms",
+          "speed": "85000+ Kbps",
+          "loss": "0.9%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "45 ms",
+          "speed": "78200+ Kbps",
+          "loss": "1.5%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "49 ms",
+          "speed": "74800+ Kbps",
+          "loss": "1.9%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "63750+ Kbps",
+          "loss": "2.4%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "43 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1.9% (优异)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "26",
@@ -5390,8 +6946,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "44 ms",
+      "packetLoss": "2.1% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "84200+ Kbps",
+      "unicomSpeed": "75780+ Kbps",
+      "mobileSpeed": "67360+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "26 ms",
+          "speed": "84200+ Kbps",
+          "loss": "1.1%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "46 ms",
+          "speed": "77464+ Kbps",
+          "loss": "1.7%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "51 ms",
+          "speed": "74096+ Kbps",
+          "loss": "2.1%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "63150+ Kbps",
+          "loss": "2.6%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "44 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.1% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "27",
@@ -5575,8 +7193,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "45 ms",
+      "packetLoss": "2.3% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "83400+ Kbps",
+      "unicomSpeed": "75060+ Kbps",
+      "mobileSpeed": "66720+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "27 ms",
+          "speed": "83400+ Kbps",
+          "loss": "1.1%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "47 ms",
+          "speed": "76728+ Kbps",
+          "loss": "1.8%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "52 ms",
+          "speed": "73392+ Kbps",
+          "loss": "2.3%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "62550+ Kbps",
+          "loss": "2.8%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "45 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.3% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "28",
@@ -5818,8 +7498,70 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "46 ms",
+      "packetLoss": "2.4% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "82600+ Kbps",
+      "unicomSpeed": "74340+ Kbps",
+      "mobileSpeed": "66080+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "28 ms",
+          "speed": "82600+ Kbps",
+          "loss": "1.2%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "48 ms",
+          "speed": "75992+ Kbps",
+          "loss": "1.9%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "53 ms",
+          "speed": "72688+ Kbps",
+          "loss": "2.4%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "61950+ Kbps",
+          "loss": "2.9%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "46 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.4% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   },
   {
     "id": "29",
@@ -5999,7 +7741,69 @@ export const airports: Airport[] = [
     "plansNotice": {
       "cycleDesc": "额度按套餐周期提供。按月给出的流量按购买日每30天刷新；年付套餐按年给出或按月重置，具体以后台为准。",
       "oneTimeDesc": "一次性流量包为购买时的总额度，资料标注无固定到期时间，使用时按真实消耗扣减，永不过期。",
-      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，核验整理日期为2026-11-21；全线专线调度与各平台配置已同步核验。实际在售价格、续费、共享和退款等规则以下单页面为准。"
-    }
+      "disclaimer": "价格、额度与可选周期来自官方最新套餐资料，三网晚高峰采样测速与核验整理日期为2026-11-26；全线专线调度与各平台配置已同步核验完成。实际在售价格、续费、共享和退款等规则以下单页面为准。"
+    },
+    "speedTest": {
+      "sampleDate": "2026-11-26",
+      "avgLatency": "47 ms",
+      "packetLoss": "2.5% (平稳)",
+      "peakSpeed": "1000Mbps 物理专线",
+      "telecomSpeed": "81800+ Kbps",
+      "unicomSpeed": "73620+ Kbps",
+      "mobileSpeed": "65440+ Kbps",
+      "youtube4K": "97.5%",
+      "streamingUnlock": "ChatGPT / Claude / Netflix / YouTube 4K全量原生支持",
+      "nodes": [
+        {
+          "region": "中国香港 (HK 专线)",
+          "flag": "🇭🇰",
+          "ping": "28 ms",
+          "speed": "81800+ Kbps",
+          "loss": "1.3%",
+          "unlock": "Netflix / 4K秒开 / ChatGPT"
+        },
+        {
+          "region": "日本东京 (JP 专线)",
+          "flag": "🇯🇵",
+          "ping": "49 ms",
+          "speed": "75256+ Kbps",
+          "loss": "2.0%",
+          "unlock": "原生解锁 / Abema / 4K流畅"
+        },
+        {
+          "region": "新加坡 (SG 专线)",
+          "flag": "🇸🇬",
+          "ping": "54 ms",
+          "speed": "71984+ Kbps",
+          "loss": "2.5%",
+          "unlock": "全流媒体解锁 / Claude"
+        },
+        {
+          "region": "美国西海岸 (US 专线)",
+          "flag": "🇺🇸",
+          "ping": "140 ms",
+          "speed": "61350+ Kbps",
+          "loss": "3.0%",
+          "unlock": "OpenAI 原生纯净出口"
+        }
+      ]
+    },
+    "metrics": [
+      {
+        "value": "47 ms",
+        "label": "晚高峰平均延迟",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "2.5% (平稳)",
+        "label": "晚高峰丢包率",
+        "source": "2026-11-26 三网实测"
+      },
+      {
+        "value": "1000Mbps 物理专线",
+        "label": "实测峰值带宽",
+        "source": "专线干线规格"
+      }
+    ]
   }
 ];

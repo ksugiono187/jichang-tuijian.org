@@ -51,7 +51,7 @@ export default function Footer() {
             </a>
             <span className="text-slate-700">•</span>
             <a 
-              href="https://tutunetwork.blog/" 
+              href="https://tutunetwork.blog/airports/" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="text-slate-400 hover:text-brand-400 transition-colors hover:underline"

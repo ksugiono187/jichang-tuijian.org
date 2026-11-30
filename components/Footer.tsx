@@ -49,6 +49,15 @@ export default function Footer() {
             >
               叮当观察
             </a>
+            <span className="text-slate-700">•</span>
+            <a 
+              href="https://tutunetwork.blog/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-slate-400 hover:text-brand-400 transition-colors hover:underline"
+            >
+              菟菟博客
+            </a>
           </div>
         </div>
 

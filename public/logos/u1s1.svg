@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="u1s1-bg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="u1s1-accent" x1="30" y1="60" x2="170" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="url(#u1s1-bg)"/>
+  <rect x="8" y="8" width="184" height="184" rx="38" stroke="url(#u1s1-accent)" stroke-width="5" stroke-opacity="0.7"/>
+  <!-- Bold U1S1 Monogram -->
+  <text x="100" y="114" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="900" letter-spacing="2">U1S1</text>
+  <!-- Signal bar -->
+  <rect x="44" y="132" width="112" height="8" rx="4" fill="url(#u1s1-accent)"/>
+  <text x="100" y="168" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="2">有一说一</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="ly-bg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="60%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="ly-beam" x1="55" y1="145" x2="145" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#FEF08A"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="url(#ly-bg)"/>
+  <!-- Lightyear ascending ladder beams -->
+  <path d="M64 142 L94 46" stroke="url(#ly-beam)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M106 142 L136 46" stroke="url(#ly-beam)" stroke-width="8" stroke-linecap="round"/>
+  <!-- Rungs -->
+  <line x1="72" y1="118" x2="114" y2="118" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <line x1="80" y1="94" x2="122" y2="94" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <line x1="88" y1="70" x2="130" y2="70" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+  <!-- Starlight burst -->
+  <path d="M142 32 L146 42 L156 46 L146 50 L142 60 L138 50 L128 46 L138 42 Z" fill="#FDE047"/>
+  <circle cx="52" cy="56" r="3" fill="#93C5FD"/>
+  <circle cx="154" cy="116" r="3.5" fill="#FDE68A"/>
+  <text x="100" y="178" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800" letter-spacing="1.2">LIGHTYEAR</text>
+</svg>

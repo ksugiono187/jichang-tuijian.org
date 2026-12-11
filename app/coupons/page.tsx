@@ -23,13 +23,22 @@ export default function CouponsPage() {
           <div key={a.id} className="glass-card rounded-2xl p-6 border border-brand-500/20 relative overflow-hidden group">
             <div className="absolute top-0 right-0 w-32 h-32 bg-brand-500/10 blur-[50px] -z-10 group-hover:bg-brand-500/20 transition-colors"></div>
             <div className="flex justify-between items-start mb-4">
-              <div>
-                <h3 className="text-xl font-bold text-white">
-                  <Link href={`/brands/${a.slug}`} className="hover:text-brand-400 transition-colors">{a.name}</Link>
-                </h3>
-                <p className="text-xs text-slate-500 mt-1">{a.category}</p>
+              <div className="flex items-center gap-3">
+                {a.logo && (
+                  <img
+                    src={a.logo}
+                    alt={`${a.name} Logo`}
+                    className="w-10 h-10 rounded-xl bg-white p-0.5 object-contain border border-white/20 shrink-0"
+                  />
+                )}
+                <div>
+                  <h3 className="text-xl font-bold text-white">
+                    <Link href={`/brands/${a.slug}`} className="hover:text-brand-400 transition-colors">{a.name}</Link>
+                  </h3>
+                  <p className="text-xs text-slate-500 mt-1">{a.category}</p>
+                </div>
               </div>
-              <Tag className="w-5 h-5 text-brand-400" />
+              <Tag className="w-5 h-5 text-brand-400 shrink-0" />
             </div>
             <CopyButton text={a.coupon} />
             <Link href={a.affiliateUrl} target="_blank" rel="nofollow noopener noreferrer" className="block w-full text-center py-2.5 bg-white/5 hover:bg-white/10 text-white rounded-lg transition-colors text-sm font-medium">
@@ -42,8 +51,16 @@ export default function CouponsPage() {
       <h2 className="text-2xl font-bold text-white mb-6">暂无优惠码的品牌</h2>
       <div className="flex flex-wrap gap-3">
         {airportsWithoutCoupons.map(a => (
-          <Link key={a.id} href={`/brands/${a.slug}`} className="bg-white/5 border border-white/10 px-4 py-2 rounded-lg text-sm text-slate-400 hover:text-white hover:bg-white/10 transition-colors">
-            {a.name} <span className="text-slate-600 ml-1">暂无优惠码</span>
+          <Link key={a.id} href={`/brands/${a.slug}`} className="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-2 rounded-lg text-sm text-slate-400 hover:text-white hover:bg-white/10 transition-colors">
+            {a.logo && (
+              <img
+                src={a.logo}
+                alt={`${a.name} Logo`}
+                className="w-5 h-5 rounded bg-white p-0.5 object-contain shrink-0"
+              />
+            )}
+            <span>{a.name}</span>
+            <span className="text-slate-600 ml-1">暂无优惠码</span>
           </Link>
         ))}
       </div>

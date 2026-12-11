@@ -74,9 +74,16 @@ export default function CompareTable({ airports }: { airports: Airport[] }) {
               {filteredAirports.map((a) => (
                 <tr key={a.id} className="hover:bg-white/5 transition-colors group">
                   <td className="p-4 text-brand-400 font-bold">{a.id}</td>
-                  <td className="p-4 font-bold text-white">
-                    <Link href={`/brands/${a.slug}`} className="hover:text-brand-400 transition-colors">
-                      {a.name}
+                  <td className="p-4 font-bold text-white whitespace-nowrap">
+                    <Link href={`/brands/${a.slug}`} className="inline-flex items-center gap-2.5 hover:text-brand-400 transition-colors">
+                      {a.logo && (
+                        <img
+                          src={a.logo}
+                          alt={`${a.name} Logo`}
+                          className="w-8 h-8 rounded-lg bg-white p-0.5 object-contain border border-white/20 shrink-0"
+                        />
+                      )}
+                      <span>{a.name}</span>
                     </Link>
                   </td>
                   <td className="p-4"><span className="bg-brand-500/10 text-brand-300 px-2 py-1. rounded text-xs border border-brand-500/20 whitespace-nowrap">{a.tag}</span></td>

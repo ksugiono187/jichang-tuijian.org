@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="flycat-bg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="flycat-wing" x1="40" y1="50" x2="160" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="url(#flycat-bg)"/>
+  <!-- Cat ears + sleek aerodynamic head & wings -->
+  <path d="M54 66 L72 38 L88 58 Q100 54 112 58 L128 38 L146 66 C158 80 162 102 152 122 C142 142 122 152 100 152 C78 152 58 142 48 122 C38 102 42 80 54 66 Z" fill="url(#flycat-wing)"/>
+  <!-- Dynamic speed visor / eyes -->
+  <path d="M68 95 Q80 86 92 95" stroke="#1E3A8A" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M108 95 Q120 86 132 95" stroke="#1E3A8A" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Cute nose & mouth -->
+  <path d="M95 110 L105 110 L100 117 Z" fill="#0284C7"/>
+  <path d="M90 123 Q100 130 110 123" stroke="#1E3A8A" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Side flight streaks -->
+  <path d="M26 112 L46 112 M22 126 L42 126" stroke="#7DD3FC" stroke-width="5" stroke-linecap="round"/>
+  <path d="M154 112 L174 112 M158 126 L178 126" stroke="#7DD3FC" stroke-width="5" stroke-linecap="round"/>
+  <text x="100" y="182" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="1.5">FLYCAT</text>
+</svg>

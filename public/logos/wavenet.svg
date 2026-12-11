@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="wave-bg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="url(#wave-bg)"/>
+  <!-- Stylized dynamic wave crest -->
+  <path d="M32 108 C50 62, 92 48, 126 68 C142 78, 142 98, 124 102 C108 105, 102 88, 114 80 C96 72, 72 86, 68 110 C96 124, 134 114, 168 94 C150 132, 106 146, 62 132 C46 127, 36 118, 32 108 Z" fill="#FFFFFF"/>
+  <!-- Secondary flow wave -->
+  <path d="M36 140 Q72 126 104 140 T168 136" stroke="#67E8F9" stroke-width="6.5" stroke-linecap="round"/>
+  <text x="100" y="180" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" letter-spacing="1.2">WAVENET</text>
+</svg>

@@ -92,9 +92,20 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
             </span>
           </div>
 
-          <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-2 tracking-tight">
-            {airport.name} <span className="text-2xl text-slate-500 font-normal ml-2">{airport.englishName}</span>
-          </h1>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-5 mb-6">
+            {airport.logo && (
+              <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-[0_10px_30px_rgba(0,0,0,0.4)] border border-white/20 shrink-0 overflow-hidden">
+                <img
+                  src={airport.logo}
+                  alt={`${airport.name} Logo`}
+                  className="w-full h-full object-contain"
+                />
+              </div>
+            )}
+            <h1 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight">
+              {airport.name} <span className="text-2xl text-slate-500 font-normal ml-2">{airport.englishName}</span>
+            </h1>
+          </div>
           
           <p className="text-xl text-slate-300 mb-10 leading-relaxed border-l-4 border-brand-500 pl-4 mt-6">
             {airport.shortDescription}

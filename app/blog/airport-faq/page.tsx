@@ -238,6 +238,62 @@ export default function AirportFaqPage() {
             "@type": "Answer",
             "text": "综上所述，不要迷信单一指标。建议您建立一个系统的心智对比表，结合自身的预算与核心诉求，从线路架构、高峰期速度、稳定性、流量性价比、价格周期、节点分布及设备支持等多个维度，客观进行综合判断与筛选。"
           }
+        },
+        {
+          "@type": "Question",
+          "name": "IPLC 与 IEPL 专线有什么区别？哪个更稳？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IPLC（国际私有租用线路）走传统点对点 SDH/TDM 物理专线，延迟极低且稳定性极强；IEPL（国际以太网专线）基于纯以太网架构，带宽弹性更大、扩展更灵活。两者均属于绕过传统公网拥堵的企业级跨境专线，晚高峰与特殊时期抗干扰能力远胜普通公网中转。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hysteria 2、VLESS-Reality 和 Trojan 协议该怎么选？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "如果追求极致稳定的主流兼容性，Trojan 与 Shadowsocks 搭配专线已非常稳妥；如果所在网络审查严格或对指纹识别敏感，优先选择 VLESS-Reality；如果身处宿舍网、移动宽带或丢包较高的弱网环境，基于 QUIC 的 Hysteria 2 协议通常能大幅提升吞吐速率。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "什么是原生 IP 与双 ISP 住宅 IP？解锁 ChatGPT 和 TikTok 为什么需要它？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "原生 IP 指节点 IP 注册地与实际机房所在地一致，而双 ISP（住宅/家宽属性）IP 在 ASN 归属上接近当地家庭宽带用户。这类 IP 被 ChatGPT、Claude、Netflix、Disney+ 和 TikTok 判定为高信任度真实用户，极少出现验证码循环、Access Denied 或限流降权问题。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "“永久不过期”一次性买断流量包适合什么人群？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一次性不限时流量包不会按月清零，直到流量消耗完毕前长期有效。最适合三类用户：1. 每月仅偶尔查资料或登录海外邮箱的低频用户；2. 需要常备第二条备用机场以防主力失联的商务人士；3. 短期出差或寒暑假波动用量的学生群体。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何在 OpenWrt 软路由上配置透明代理让全家设备共享？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在安装 OpenWrt 的软路由中部署 PassWall、OpenClash 或 ShellClash 插件，将机场订阅链接导入后开启透明代理模式（推荐 Fake-IP + 国内直连分流），即可让局域网内的电视盒子、游戏机（PS5/Switch）、手机和电脑无需逐台装客户端直接科学上网。购买前请先确认该机场不限制客户端 IP 或设备数量。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何排查 DNS 泄漏和 WebRTC 泄漏，保护隐私安全？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "开启系统代理后，建议在客户端启用 DNS 劫持与远程 DoH/DoT 解析（Clash/sing-box 开启 Fake-IP 或 Redir-Host 分流），并在浏览器禁用 WebRTC 本地 IP 暴露或使用防泄漏扩展，避免国内真实 DNS 请求直出导致污染或暴露本地网络特征。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么导入订阅链接后无法更新或节点全部超时？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常见原因有四个：1. 本机系统时间与标准时间误差超过 90 秒（导致 TLS/VMess 握手失败），请开启自动校时；2. 订阅转换地址或官网域名被临时屏蔽，请前往机场最新导航页或挂梯子更新订阅；3. 同时开启了其他 VPN、杀毒软件防火墙或浏览器代理扩展造成端口冲突；4. 客户端版本过旧不支持 Reality 或 Hysteria 2 等新协议，请升级至最新版客户端。"
+          }
         }
       ]
     }
@@ -568,6 +624,90 @@ export default function AirportFaqPage() {
             </summary>
             <p className="text-slate-300 mt-0 p-6 pt-0 leading-relaxed border-t border-white/5 mt-2 pt-4">
               综上所述，不要迷信单一指标。建议您建立一个系统的心智对比表，结合自身的预算与核心诉求，从线路架构、高峰期速度、稳定性、流量性价比、价格周期、节点分布及设备支持等多个维度，客观进行综合判断与筛选。
+            </p>
+          </details>
+
+          <details className="group bg-white/5 border border-white/10 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-lg hover:bg-white/10 transition-colors">
+              <span className="flex items-center text-white"><HelpCircle className="w-5 h-5 text-brand-500 mr-3 shrink-0" /> IPLC 与 IEPL 专线有什么区别？哪个更稳？</span>
+              <span className="transition group-open:rotate-180 shrink-0 ml-4">
+                <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p className="text-slate-300 mt-0 p-6 pt-0 leading-relaxed border-t border-white/5 mt-2 pt-4">
+              IPLC（国际私有租用线路）走传统点对点物理专线，延迟极低且稳定性极强；IEPL（国际以太网专线）基于纯以太网架构，带宽弹性更大、扩展更灵活。两者均属于绕过传统公网拥堵的企业级跨境专线，晚高峰与特殊时期抗干扰能力远胜普通公网中转。
+            </p>
+          </details>
+
+          <details className="group bg-white/5 border border-white/10 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-lg hover:bg-white/10 transition-colors">
+              <span className="flex items-center text-white"><HelpCircle className="w-5 h-5 text-brand-500 mr-3 shrink-0" /> Hysteria 2、VLESS-Reality 和 Trojan 协议该怎么选？</span>
+              <span className="transition group-open:rotate-180 shrink-0 ml-4">
+                <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p className="text-slate-300 mt-0 p-6 pt-0 leading-relaxed border-t border-white/5 mt-2 pt-4">
+              如果追求极致稳定的主流兼容性，Trojan 与 Shadowsocks 搭配专线已非常稳妥；如果所在网络审查严格或对指纹识别敏感，优先选择 VLESS-Reality；如果身处宿舍网、移动宽带或丢包较高的弱网环境，基于 QUIC 的 Hysteria 2 协议通常能大幅提升吞吐速率。
+            </p>
+          </details>
+
+          <details className="group bg-white/5 border border-white/10 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-lg hover:bg-white/10 transition-colors">
+              <span className="flex items-center text-white"><HelpCircle className="w-5 h-5 text-brand-500 mr-3 shrink-0" /> 什么是原生 IP 与双 ISP 住宅 IP？解锁 ChatGPT 和 TikTok 为什么需要它？</span>
+              <span className="transition group-open:rotate-180 shrink-0 ml-4">
+                <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p className="text-slate-300 mt-0 p-6 pt-0 leading-relaxed border-t border-white/5 mt-2 pt-4">
+              原生 IP 指节点 IP 注册地与实际机房所在地一致，而双 ISP（住宅/家宽属性）IP 在 ASN 归属上接近当地家庭宽带用户。这类 IP 被 ChatGPT、Claude、Netflix、Disney+ 和 TikTok 判定为高信任度真实用户，极少出现验证码循环、Access Denied 或限流降权问题。
+            </p>
+          </details>
+
+          <details className="group bg-white/5 border border-white/10 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-lg hover:bg-white/10 transition-colors">
+              <span className="flex items-center text-white"><HelpCircle className="w-5 h-5 text-brand-500 mr-3 shrink-0" /> “永久不过期”一次性买断流量包适合什么人群？</span>
+              <span className="transition group-open:rotate-180 shrink-0 ml-4">
+                <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p className="text-slate-300 mt-0 p-6 pt-0 leading-relaxed border-t border-white/5 mt-2 pt-4">
+              一次性不限时流量包不会按月清零，直到流量消耗完毕前长期有效。最适合三类用户：1. 每月仅偶尔查资料或登录海外邮箱的低频用户；2. 需要常备第二条备用机场以防主力失联的商务人士；3. 短期出差或寒暑假波动用量的学生群体。
+            </p>
+          </details>
+
+          <details className="group bg-white/5 border border-white/10 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-lg hover:bg-white/10 transition-colors">
+              <span className="flex items-center text-white"><HelpCircle className="w-5 h-5 text-brand-500 mr-3 shrink-0" /> 如何在 OpenWrt 软路由上配置透明代理让全家设备共享？</span>
+              <span className="transition group-open:rotate-180 shrink-0 ml-4">
+                <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p className="text-slate-300 mt-0 p-6 pt-0 leading-relaxed border-t border-white/5 mt-2 pt-4">
+              在安装 OpenWrt 的软路由中部署 PassWall、OpenClash 或 ShellClash 插件，将机场订阅链接导入后开启透明代理模式（推荐 Fake-IP + 国内直连分流），即可让局域网内的电视盒子、游戏机（PS5/Switch）、手机和电脑无需逐台装客户端直接科学上网。购买前请先确认该机场不限制客户端 IP 或设备数量。
+            </p>
+          </details>
+
+          <details className="group bg-white/5 border border-white/10 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-lg hover:bg-white/10 transition-colors">
+              <span className="flex items-center text-white"><HelpCircle className="w-5 h-5 text-brand-500 mr-3 shrink-0" /> 如何排查 DNS 泄漏和 WebRTC 泄漏，保护隐私安全？</span>
+              <span className="transition group-open:rotate-180 shrink-0 ml-4">
+                <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p className="text-slate-300 mt-0 p-6 pt-0 leading-relaxed border-t border-white/5 mt-2 pt-4">
+              开启系统代理后，建议在客户端启用 DNS 劫持与远程 DoH/DoT 解析（Clash/sing-box 开启 Fake-IP 或 Redir-Host 分流），并在浏览器禁用 WebRTC 本地 IP 暴露或使用防泄漏扩展，避免国内真实 DNS 请求直出导致污染或暴露本地网络特征。
+            </p>
+          </details>
+
+          <details className="group bg-white/5 border border-white/10 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-lg hover:bg-white/10 transition-colors">
+              <span className="flex items-center text-white"><HelpCircle className="w-5 h-5 text-brand-500 mr-3 shrink-0" /> 为什么导入订阅链接后无法更新或节点全部超时？</span>
+              <span className="transition group-open:rotate-180 shrink-0 ml-4">
+                <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p className="text-slate-300 mt-0 p-6 pt-0 leading-relaxed border-t border-white/5 mt-2 pt-4">
+              常见原因有四个：1. 本机系统时间与标准时间误差超过 90 秒（导致 TLS/VMess 握手失败），请开启自动校时；2. 订阅转换地址或官网域名被临时屏蔽，请前往机场最新导航页或挂梯子更新订阅；3. 同时开启了其他 VPN、杀毒软件防火墙或浏览器代理扩展造成端口冲突；4. 客户端版本过旧不支持 Reality 或 Hysteria 2 等新协议，请升级至最新版客户端。
             </p>
           </details>
           

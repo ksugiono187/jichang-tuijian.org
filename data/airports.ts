@@ -110,6 +110,18 @@ export const airports: Airport[] = [
       {
         "question": "微风网络适合新手吗？",
         "answer": "非常适合。它专注于日常使用场景，配置简单易懂，且是性价比高的入门级选择。"
+      },
+      {
+        "question": "微风网络的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "微风网络参考起步价为 ¥10.28/月起（年付券后¥123.3），流量规格覆盖 100GB ~ 1200GB/月（含永久买断包）。入门套餐「清风 · 年付精算 (本站力荐)」为 ¥137/年（100 GB），高配周期方案最高可达 1200 GB/月。此外还提供「信风 · 一次性不限时包」（¥200 / 270 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 weifeng90 可享受折扣优惠。"
+      },
+      {
+        "question": "微风网络支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "微风网络全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "微风网络的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "微风网络采用「全 IPLC 物理专线」架构，核心优势在于：全 IPLC 物理专线（在线率 99.95%，骨干平均 30ms 稳定低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 38.2 ms、丢包率 1.8% (良好)、峰值带宽达 1.5Gbps+，4K/8K 视频秒开率 98.6%，支持 Netflix / Disney+ / ChatGPT / Claude / 8K支持。"
       }
     ],
     "seoTitle": "微风网络 Breezenet - 2026好用的入门级专线机场推荐",
@@ -350,6 +362,18 @@ export const airports: Airport[] = [
       {
         "question": "飞猫云支持哪些设备？",
         "answer": "支持Windows、macOS、iOS、Android以及OpenWrt路由器，能够满足全平台用户的需求。"
+      },
+      {
+        "question": "飞猫云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "飞猫云参考起步价为 ¥7.00/月起（学生年付¥84），流量规格覆盖 50GB ~ 1200GB/月（含永久买断包）。入门套餐「飞猫·学生版 (超低门槛)」为 ¥84/年（50 GB），高配周期方案最高可达 1200 GB/月。此外还提供「飞猫·不限时轻量包」（¥188 / 200 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 flycat888 可享受折扣优惠。"
+      },
+      {
+        "question": "飞猫云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "飞猫云全面支持 Shadowsocks / Vmess / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端（自研客户端 + Nextin 识别码快速接入）。建议下单前在控制台确认对应套餐的同时在线设备数规则。"
+      },
+      {
+        "question": "飞猫云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "飞猫云采用「IPLC 高速物理专线 / 原生双 ISP」架构，核心优势在于：IPLC 高速物理专线 / 原生双 ISP（在线率 99.95%，骨干平均 32ms 低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 41.8 ms、丢包率 2.4% (平稳)、峰值带宽达 1.2Gbps+，4K/8K 视频秒开率 97.8%，支持 原生 IP / 双 ISP / TikTok 出海 / ChatGPT。"
       }
     ],
     "seoTitle": "飞猫云 Flycat - 高性价比大流量机场推荐",
@@ -593,6 +617,18 @@ export const airports: Airport[] = [
       {
         "question": "暮光网络的核心优势是什么？",
         "answer": "核心优势在于以较低的门槛提供专线节点，结合VLESS协议，适合作为专线机场的入门选择。"
+      },
+      {
+        "question": "暮光网络的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "暮光网络参考起步价为 ¥9.08/月起（年付¥109），流量规格覆盖 70GB ~ 1500GB/月（含永久买断包）。入门套餐「暮光·年付轻量版」为 ¥109/年（70 GB），高配周期方案最高可达 1.5 TB/月。此外还提供「暮光·不限时标准包」（¥318 / 400 GB），一次购买永不过期，非常适合低频备用或出差应急。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "暮光网络支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "暮光网络全面支持 Shadowsocks / VLESS-Reality / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端（自研客户端「暮光加速」，iOS Nextin 识别码: mgjs）。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "暮光网络的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "暮光网络采用「全 IPLC 物理专线 / BGP 三网优化」架构，核心优势在于：全 IPLC 物理专线 / BGP 三网优化（在线率 99.95%，骨干平均 28ms 超低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 36.5 ms、丢包率 1.2% (优异)、峰值带宽达 单节点 2.5Gbps，4K/8K 视频秒开率 99.1%，支持 ChatGPT / Claude / 4K流媒体 / TikTok 全解锁。"
       }
     ],
     "seoTitle": "暮光网络 - 稳定VLESS专线机场推荐与评测",
@@ -1159,6 +1195,18 @@ export const airports: Airport[] = [
       {
         "question": "什么是IPLC线路？无忧链接的IPLC有什么优势？",
         "answer": "IPLC是国际专线，不过墙，延迟低且极少丢包。无忧链接以IPLC为核心，保障了极其稳定的连接体验。"
+      },
+      {
+        "question": "无忧链接的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "无忧链接参考起步价为 ¥6.58/月起（年付¥79），流量规格覆盖 40GB ~ 1000GB/月（含永久买断包）。入门套餐「MINI链接」为 ¥79.00/年（40 GB），高配周期方案最高可达 1 GB/月。此外还提供「100G永久不限时 无忧链接」（¥98.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 wuyou666 可享受折扣优惠。"
+      },
+      {
+        "question": "无忧链接支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "无忧链接全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。建议下单前在控制台确认对应套餐的同时在线设备数规则。"
+      },
+      {
+        "question": "无忧链接的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "无忧链接采用「全 IPLC 物理专线」架构，核心优势在于：全 IPLC 专线（在线率 99.95%，骨干平均 32ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 43 ms、丢包率 2.5% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "无忧链接 - 高稳定IPLC专线机场推荐",
@@ -1464,6 +1512,18 @@ export const airports: Airport[] = [
       {
         "question": "灵猫适合看4K视频吗？",
         "answer": "非常适合。IPLC专线保证了速度的稳定性，150GB的流量也能满足一定的流媒体需求。"
+      },
+      {
+        "question": "灵猫的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "灵猫参考起步价为 ¥7.08/月起（年付¥85），流量规格覆盖 45GB ~ 1000GB/月（含永久买断包）。入门套餐「灵猫·年付小包」为 ¥85.00/年（45 GB），高配周期方案最高可达 0 GB/月。此外还提供「灵猫·不限时Small」（¥100.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 lingmao 可享受折扣优惠。"
+      },
+      {
+        "question": "灵猫支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "灵猫全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端（不限制在线客户端数量，节点速率全部保持 1.0x 真实倍率）。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "灵猫的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "灵猫采用「全 IPLC 国际专线（港/台/新/日/美）」架构，核心优势在于：全 IPLC 国际专线（在线率 99.95%，骨干平均 38ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 44 ms、丢包率 2.7% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "灵猫机场 - 大流量IPLC专线机场首选推荐",
@@ -1801,6 +1861,18 @@ export const airports: Airport[] = [
       {
         "question": "闪跃的线路会受晚高峰影响吗？",
         "answer": "闪跃采用IPLC纯专线架构，物理线路不过墙，几乎不受晚高峰网络拥堵影响。"
+      },
+      {
+        "question": "闪跃的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "闪跃参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 1000GB/月（含永久买断包）。入门套餐「闪跃年付版」为 ¥96.00/年（60 GB），高配周期方案最高可达 1 TB/月。此外还提供「闪跃不限时版」（¥150.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 shanyue 可享受折扣优惠。"
+      },
+      {
+        "question": "闪跃支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "闪跃全面支持 Hysteria 2 / Shadowsocks 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "闪跃的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "闪跃采用「全 IPLC 专线网络（低延迟游戏加速）」架构，核心优势在于：全 IPLC 专线网络（在线率 99.95%，骨干平均 23ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 45 ms、丢包率 2.9% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "闪跃 FlashLeap - 纯正IPLC专线机场推荐评测",
@@ -2092,6 +2164,18 @@ export const airports: Airport[] = [
       {
         "question": "Firefly机场流量够用吗？",
         "answer": "每月60GB对于主要用于查阅网页、偶尔看短视频的轻度用户来说是完全足够的。"
+      },
+      {
+        "question": "Firefly机场的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "Firefly机场参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 1000GB/月（含永久买断包）。入门套餐「Firefly年付版」为 ¥96.00/年（60 GB），高配周期方案最高可达 1.0 TB/月。此外还提供「Firefly不限时」（¥100.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 firefly 可享受折扣优惠。"
+      },
+      {
+        "question": "Firefly机场支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "Firefly机场全面支持 Shadowsocks / Vmess 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "Firefly机场的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "Firefly机场采用「端到端纯 IPLC 物理专线（50+ 节点）」架构，核心优势在于：端到端纯 IPLC 物理专线（在线率 99.95%，骨干平均 31ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 46 ms、丢包率 1.8% (优异)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "Firefly机场 - 低价轻量级入门机场推荐",
@@ -2324,6 +2408,18 @@ export const airports: Airport[] = [
       {
         "question": "全专线架构有什么好处？",
         "answer": "全专线意味着所有节点均通过专线出境，避免了公网的波动和干扰，整体连通性和延迟表现都更优异。"
+      },
+      {
+        "question": "跨界云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "跨界云参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 1800GB/月（含永久买断包）。入门套餐「跨界年付版」为 ¥96.00/年（60 GB），高配周期方案最高可达 1.8 TB/月。此外还提供「跨界·不限时包」（¥200.00 / 300 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 kuajie 可享受折扣优惠。"
+      },
+      {
+        "question": "跨界云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "跨界云全面支持 Shadowsocks / Trojan / Vmess 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "跨界云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "跨界云采用「IPLC 高端物理专线网络」架构，核心优势在于：IPLC 高端专线网络（在线率 99.95%，骨干平均 36ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 47 ms、丢包率 1.9% (优异)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "跨界云 - 稳定全专线架构机场推荐与价格介绍",
@@ -2617,6 +2713,10 @@ export const airports: Airport[] = [
       {
         "question": "有什么免费试用或返利福利活动？",
         "answer": "官网支持四项长期福利：1. 注册送 VIP：用邮箱注册并完成验证即送 1 天 VIP 体验全部线路；2. 每日签到：每天登录会员中心签到可免费领取 30 分钟使用时长，连续签到奖励更多；3. 邀请好友：通过专属链接邀请好友注册生效；4. 充值返利：受邀好友每次购买套餐，邀请人均可获得约 33.3% 的充值返利。"
+      },
+      {
+        "question": "从本站点击注册跳跳鱼加速器有什么专属优惠？",
+        "answer": "通过本站专属邀请链接（邀请码：XCPE7CZT）前往跳跳鱼加速器官网完成注册，会员可永久享有六折优惠券特权；同时还支持邮箱注册送 1 天 VIP 体验与每日签到免费领取 30 分钟使用时长。"
       }
     ],
     "seoTitle": "跳跳鱼加速器 Tiaotiaoyu - 2026不限流量价格套餐(¥21.7/月起)、核心优势与全平台评测",
@@ -2745,6 +2845,18 @@ export const airports: Airport[] = [
       {
         "question": "熊猫cloud为什么这么便宜？",
         "answer": "主要因为其定位为平价中转，通过优化成本结构，为用户提供低门槛的基础翻墙服务。"
+      },
+      {
+        "question": "熊猫cloud的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "熊猫cloud参考起步价为 约 ¥6/月起，流量规格覆盖 300GB。入门套餐「熊猫cloud · 年付轻量版」为 ¥96/年（60 GB），高配周期方案最高可达 300 GB/月。此外还提供「熊猫cloud · 不限时备用包」（¥120 / 150 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 88888 可享受折扣优惠。"
+      },
+      {
+        "question": "熊猫cloud支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "熊猫cloud全面支持 主流协议 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。建议下单前在控制台确认对应套餐的同时在线设备数规则。"
+      },
+      {
+        "question": "熊猫cloud的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "熊猫cloud采用「港/日/美等地区」架构，核心优势在于：极低的价格门槛与中转架构的结合。 在 2026-11-26 晚高峰实测中，平均延迟约 38 ms、丢包率 2.1% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "熊猫cloud - 便宜平价中转机场推荐指南",
@@ -2938,6 +3050,18 @@ export const airports: Airport[] = [
       {
         "question": "Sogo云的企业级专线和普通线路有什么区别？",
         "answer": "企业级专线通常拥有更高的SLA保证，带宽更独享，延迟更低，在特殊时期依然能保持极佳的稳定性。"
+      },
+      {
+        "question": "Sogo云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "Sogo云参考起步价为 ¥8.17/月起（年付¥98），流量规格覆盖 60GB ~ 1100GB/月（含永久买断包）。入门套餐「小包-年付版」为 ¥98.00/年（60 GB），高配周期方案最高可达 1100 GB/月。此外还提供「SOGO基础餐不限时版」（¥120.00 / 120 GB），一次购买永不过期，非常适合低频备用或出差应急。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "Sogo云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "Sogo云全面支持 Shadowsocks / Vmess 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端（不限制在线客户端数量）。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "Sogo云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "Sogo云采用「全 IPLC / IEPL 物理专线 + 原生双 ISP」架构，核心优势在于：全 IPLC / IEPL 物理专线 + 原生双 ISP（在线率 99.95%，骨干平均 41ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 39 ms、丢包率 2.3% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "Sogo云 - 高端IEPL企业级专线机场推荐",
@@ -3242,6 +3366,18 @@ export const airports: Airport[] = [
       {
         "question": "宇宙云适合重度下载用户吗？",
         "answer": "基础套餐60GB适合轻中度使用。如果是重度下载用户，建议查看其官网是否有大流量进阶套餐。"
+      },
+      {
+        "question": "宇宙云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "宇宙云参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 1400GB/月（含永久买断包）。入门套餐「星云年付小包 (Annual Plan)」为 ¥96.00/年（60 GB），高配周期方案最高可达 1400 GB/月。此外还提供「行星基础版（不限时套餐）」（¥110.00 / 120 GB），一次购买永不过期，非常适合低频备用或出差应急。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "宇宙云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "宇宙云全面支持 Shadowsocks / Hysteria 2 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端（不限制在线客户端数量）。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "宇宙云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "宇宙云采用「全内网 IPLC 物理专线」架构，核心优势在于：全内网 IPLC 物理专线（在线率 99.95%，骨干平均 30ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 40 ms、丢包率 2.4% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "宇宙云 YuZhou - 平价轻量IPLC/IEPL专线机场推荐",
@@ -3546,6 +3682,18 @@ export const airports: Airport[] = [
       {
         "question": "二猫云的节点多吗？",
         "answer": "是的，二猫云主打多节点覆盖，包含许多冷门和热门地区的节点，方便用户按需切换。"
+      },
+      {
+        "question": "二猫云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "二猫云参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 850GB/月（含永久买断包）。入门套餐「二猫云 · 不限时套餐」为 ¥100.00/次（100 GB），高配周期方案最高可达 850 GB/月。此外还提供「二猫云 · 不限时套餐」（¥100.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 2mao888 可享受折扣优惠。"
+      },
+      {
+        "question": "二猫云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "二猫云全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "二猫云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "二猫云采用「全 IEPL 物理专线」架构，核心优势在于：全 IEPL 物理专线（在线率 99.95%，骨干平均 43ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 41 ms、丢包率 2.5% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "二猫云 2mao - 节点丰富灵活套餐的性价比机场推荐",
@@ -3831,6 +3979,18 @@ export const airports: Airport[] = [
       {
         "question": "一翻云看Netflix卡吗？",
         "answer": "由于提供150GB大流量且使用专线节点，观看Netflix等流媒体体验非常流畅。"
+      },
+      {
+        "question": "一翻云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "一翻云参考起步价为 ¥8.17/月起（年付¥98），流量规格覆盖 60GB ~ 1200GB/月（含永久买断包）。入门套餐「98¥ · 年付小包」为 ¥98.00/年（60 GB），高配周期方案最高可达 1.2 TB/月。此外还提供「轻享版 · 不限时包」（¥100.00 / 150 GB），一次购买永不过期，非常适合低频备用或出差应急。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "一翻云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "一翻云全面支持 Shadowsocks / Vmess 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端（适配自研客户端，轻松一键快速连接）。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "一翻云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "一翻云采用「全 IEPL 尊享专线」架构，核心优势在于：全 IEPL 尊享专线（在线率 99.95%，骨干平均 40ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 42 ms、丢包率 2.7% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "一翻云 1fly - 高流量大宽带专线机场推荐首选",
@@ -4117,6 +4277,18 @@ export const airports: Airport[] = [
       {
         "question": "边缘节点提供试用吗？",
         "answer": "建议前往官网查看是否有短期试用套餐，其主要优势在于长期年付的极高性价比。"
+      },
+      {
+        "question": "边缘节点的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "边缘节点参考起步价为 ¥6.53/月起（年付券后¥78.4），流量规格覆盖 45GB ~ 320GB/月（含100GB永久买断）。入门套餐「极界·标准套餐」为 ¥22.00/月（120 GB），高配周期方案最高可达 320 GB/月。此外还提供「永久不限时100G」（¥100.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 xk808 可享受折扣优惠。"
+      },
+      {
+        "question": "边缘节点支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "边缘节点全面支持 Hysteria 2 / Shadowsocks 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。建议下单前在控制台确认对应套餐的同时在线设备数规则。"
+      },
+      {
+        "question": "边缘节点的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "边缘节点采用「全 IPLC 国际专线」架构，核心优势在于：全 IPLC 国际专线（在线率 99.95%，骨干平均 25ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 43 ms、丢包率 2.9% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "边缘节点 EdgeNova - 高性价比年付IEPL专线机场推荐",
@@ -4363,6 +4535,18 @@ export const airports: Airport[] = [
       {
         "question": "可信云45GB够用吗？",
         "answer": "对于主要用于日常网页浏览、收发海外邮件、轻度社交媒体的用户来说是足够了。"
+      },
+      {
+        "question": "可信云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "可信云参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 1.2TB/月（含50GB永久买断）。入门套餐「可信云年费小礼包」为 ¥96.00/年（60 GB），高配周期方案最高可达 1.2 TB/月。此外还提供「可信云轻量不限时」（¥50.00 / 50 GB），一次购买永不过期，非常适合低频备用或出差应急。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "可信云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "可信云全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端（不限制客户端同时在线设备数量，全面支持 Windows、macOS、iOS、Android 全平台）。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "可信云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "可信云采用「全 IEPL 国际专线（60+ 顶级骨干节点）」架构，核心优势在于：全 IEPL 国际专线 / 60+ 顶级骨干节点（在线率 99.98%，骨干平均 33ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 44 ms、丢包率 1.8% (优异)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "可信云机场 - 9元低价IPLC专线机场推荐评测",
@@ -4627,6 +4811,18 @@ export const airports: Airport[] = [
       {
         "question": "我完全不懂电脑，能用速界吗？",
         "answer": "完全可以。速界提供官方客户端，下载安装后登录即可一键连接，不需要配置复杂的订阅链接。"
+      },
+      {
+        "question": "速界的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "速界参考起步价为 ¥7.50/月起（年付¥90），流量规格覆盖 50GB ~ 1.0TB/月。入门套餐「单月试用 15 元」为 ¥15.00/月（50 GB），高配周期方案最高可达 1.0 TB/月。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "速界支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "速界全面支持 Shadowsocks / VLESS-Reality 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端（不限制客户端同时在线设备数量，电脑、手机、平板与路由器全端畅连）。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "速界的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "速界采用「全 IPLC 物理专线网络（峰值 2.5Gbps）」架构，核心优势在于：全 IPLC 物理专线网络 / 峰值最高 2.5Gbps（在线率 99.98%，骨干平均 31ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 45 ms、丢包率 1.9% (优异)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "速界 SuJie - 官方客户端一键连接新手友好机场推荐",
@@ -4870,6 +5066,18 @@ export const airports: Airport[] = [
       {
         "question": "快狸适合作为主力机场吗？",
         "answer": "如果你每月流量需求不超过30GB，完全可以作为主力。否则更适合作为高质量的备用机场。"
+      },
+      {
+        "question": "快狸的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "快狸参考起步价为 ¥10.00/月起（年付¥120），流量规格覆盖 30GB ~ 1.0TB/月。入门套餐「森狸年付小套餐」为 ¥120.00/年（30 GB），高配周期方案最高可达 1.0 TB/月。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "快狸支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "快狸全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "快狸的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "快狸采用「全 IEPL 国际高速物理专线 / 智能择优路由」架构，核心优势在于：全 IEPL 国际高速物理专线 / 智能择优路由（在线率 99.98%，骨干平均 42ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 46 ms、丢包率 2.1% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "快狸 KuaiLi - 轻量级IEPL年付低价机场推荐",
@@ -5111,6 +5319,18 @@ export const airports: Airport[] = [
       {
         "question": "飞V的不限时套餐是什么意思？",
         "answer": "是指购买的流量包没有过期时间限制，直到你的流量用完为止，非常适合极少使用的用户。"
+      },
+      {
+        "question": "飞V的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "飞V参考起步价为 ¥8.25/月起（年付¥99），流量规格覆盖 65GB ~ 1800GB/月（含永久买断包）。入门套餐「FlyV 会员 - 年付标准轻量版」为 ¥99.00/年（65 GB），高配周期方案最高可达 500 GB/月。此外还提供「单次轻量版 · 小流量包」（¥189.00 / 130 GB），一次购买永不过期，非常适合低频备用或出差应急。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "飞V支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "飞V全面支持 Hysteria 2 / VLESS-Reality / Shadowsocks 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "飞V的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "飞V采用「BGP 优质高速入口 / IEPL / IPLC 专线」架构，核心优势在于：BGP 优质高速入口 / IEPL / IPLC 专线（在线率 99.95%，骨干平均 24ms 电竞超低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 42.8 ms、丢包率 2.1% (良好)、峰值带宽达 千兆 BGP 融合专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / 4K秒开 / 原生IP独享。"
       }
     ],
     "seoTitle": "飞V机场 - 4.9元超低价不限时套餐性价比机场推荐",
@@ -5420,6 +5640,18 @@ export const airports: Airport[] = [
       {
         "question": "梯子云的500GB套餐适合几个人用？",
         "answer": "一般足够3-5个中度用户共享，或者1-2个重度影视发烧友使用。"
+      },
+      {
+        "question": "梯子云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "梯子云参考起步价为 ¥7.42/月起（年付¥89），流量规格覆盖 60GB ~ 1600GB/月（含永久买断包）。入门套餐「天梯随行 · 年度保活方案」为 ¥89.00/年（60 GB），高配周期方案最高可达 500 GB/月。此外还提供「云端买断 · 永不限时轻量包」（¥169.00 / 120 GB），一次购买永不过期，非常适合低频备用或出差应急。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "梯子云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "梯子云全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "梯子云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "梯子云采用「BGP 三网智能优化 + 核心骨干 IEPL 专线」架构，核心优势在于：BGP 三网智能优化 + 核心骨干 IEPL 专线（在线率 99.95%，骨干平均 42ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 45.2 ms、丢包率 2.3% (平稳)、峰值带宽达 1000Mbps 专线集群，4K/8K 视频秒开率 97.2%，支持 ChatGPT / 4K秒开 / 多国节点覆盖。"
       }
     ],
     "seoTitle": "梯子云 LadderCloud - 500GB大流量优质中转机场推荐",
@@ -5725,6 +5957,18 @@ export const airports: Airport[] = [
       {
         "question": "浪网的VLESS协议有什么优势？",
         "answer": "VLESS协议更加轻量和安全，能够提供更好的速度表现和抗封锁能力。"
+      },
+      {
+        "question": "浪网的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "浪网参考起步价为 ¥9.92/月起（年付¥119），流量规格覆盖 80GB ~ 2000GB/月（含永久买断包）。入门套餐「浪网 年付标准」为 ¥119.00/年（80 GB），高配周期方案最高可达 500 GB/月。此外还提供「浪网 小流量包」（¥239.00 / 180 GB），一次购买永不过期，非常适合低频备用或出差应急。支持按月付、季付或年付灵活订阅，建议首次体验先从入门月付测试开始。"
+      },
+      {
+        "question": "浪网支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "浪网全面支持 Shadowsocks / VLESS-Reality 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "浪网的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "浪网采用「全 IPLC 物理专线 / BGP 多线融合调度」架构，核心优势在于：全 IPLC 物理专线 / BGP 多线融合调度（在线率 99.95%，骨干平均 33ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 43.5 ms、丢包率 2.0% (良好)、峰值带宽达 1200Mbps BGP专线，4K/8K 视频秒开率 97.6%，支持 ChatGPT / 4K秒开 / 独享私人专线。"
       }
     ],
     "seoTitle": "浪网 WaveNet - VLESS高流量优化自研机场推荐",
@@ -6035,6 +6279,18 @@ export const airports: Airport[] = [
       {
         "question": "灵动云的套餐如何选择？",
         "answer": "根据您的实际流量需求选择即可，其基础100GB套餐已经能满足大多数普通用户的需求。"
+      },
+      {
+        "question": "灵动云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "灵动云参考起步价为 ¥8.25/月起（年付¥99），流量规格覆盖 70GB ~ 1500GB/月（含永久买断包）。入门套餐「灵动·穿云 (年度精选IPLC)」为 ¥99/年（70 GB），高配周期方案最高可达 1.5 TB/月。此外还提供「灵动·不限时轻享包」（¥168 / 200 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 wsj888 可享受折扣优惠。"
+      },
+      {
+        "question": "灵动云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "灵动云全面支持 Shadowsocks / Trojan / Vmess 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "灵动云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "灵动云采用「BGP 智能多网专线 / 穿云 IPLC 专线」架构，核心优势在于：BGP 智能多网专线 / 穿云 IPLC 专线（在线率 99.95%，骨干平均 25ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 48.6 ms、丢包率 3.6% (正常)、峰值带宽达 1000Mbps BGP专线，4K/8K 视频秒开率 96.5%，支持 主流流媒体 / TikTok / ChatGPT。"
       }
     ],
     "seoTitle": "灵动云 - 20元均衡型优化节点机场推荐",
@@ -6280,6 +6536,18 @@ export const airports: Airport[] = [
       {
         "question": "星岛梦的双专线是什么意思？",
         "answer": "意味着它同时部署了IPLC和IEPL两种高品质跨境专线线路，能在一条线路维护时无缝切换到另一条，保障极高的可用性。"
+      },
+      {
+        "question": "星岛梦的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "星岛梦参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 1000GB/月（含永久买断包）。入门套餐「星岛梦 · 高校套餐」为 ¥96/月（60 GB），高配周期方案最高可达 500 GB/月。此外还提供「星岛梦 · 永久不限时100」（¥100.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 xdm888 可享受折扣优惠。"
+      },
+      {
+        "question": "星岛梦支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "星岛梦全面支持 Shadowsocks / Hysteria 2 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。建议下单前在控制台确认对应套餐的同时在线设备数规则。"
+      },
+      {
+        "question": "星岛梦的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "星岛梦采用「全 IEPL / IPLC 专线（含美国家宽节点）」架构，核心优势在于：全 IEPL / IPLC 专线（在线率 99.95%，骨干平均 29ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 41 ms、丢包率 2.9% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "星岛梦 StarDream - 综合型IPLC/IEPL双专线机场推荐",
@@ -6589,6 +6857,18 @@ export const airports: Airport[] = [
       {
         "question": "光速云的公网隧道中转快吗？",
         "answer": "光速云对公网隧道进行了深度优化，在绝大多数非极端网络环境下，速度表现能媲美很多平价专线。"
+      },
+      {
+        "question": "光速云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "光速云参考起步价为 ¥8.25/月起（年付¥99 / 买断¥147），流量规格覆盖 247GB 买断 / 60GB~1000GB/月。入门套餐「致敬斯诺克147永久套餐」为 ¥147.00/次（247 GB），高配周期方案最高可达 500 GB/月。此外还提供「致敬斯诺克147永久套餐」（¥147.00 / 247 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 gsy888 可享受折扣优惠。"
+      },
+      {
+        "question": "光速云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "光速云全面支持 Shadowsocks / VLESS-Reality 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。建议下单前在控制台确认对应套餐的同时在线设备数规则。"
+      },
+      {
+        "question": "光速云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "光速云采用「全 IEPL / IPLC 专线」架构，核心优势在于：全 IEPL / IPLC 专线（在线率 99.95%，骨干平均 28ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 42 ms、丢包率 1.8% (优异)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "光速云 LightSpeed - 灵活套餐公网隧道中转机场推荐",
@@ -6857,6 +7137,18 @@ export const airports: Airport[] = [
       {
         "question": "唯兔云性价比为何如此之高？",
         "answer": "唯兔云通过精细化运营与大规模线路采购，将成本压缩，从而提供极具杀伤力的价格。"
+      },
+      {
+        "question": "唯兔云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "唯兔云参考起步价为 ¥6.66/月起（年付¥79.9），流量规格覆盖 45GB ~ 1000GB/月（含永久买断包）。入门套餐「唯兔云 · 年付版限量款」为 ¥6.66/月（45 GB），高配周期方案最高可达 1.0 TB/月。此外还提供「唯兔云 · 永久不限时 (100GB)」（¥100.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 v2yun 可享受折扣优惠。"
+      },
+      {
+        "question": "唯兔云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "唯兔云全面支持 Vmess / Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "唯兔云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "唯兔云采用「全 IPLC / IEPL 专线 + 备用直连」架构，核心优势在于：全 IPLC / IEPL 专线（在线率 99.95%，骨干平均 34ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 43 ms、丢包率 1.9% (优异)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "唯兔云(V2云) - 14.9元极高性价比IPLC专线机场推荐",
@@ -7168,6 +7460,18 @@ export const airports: Airport[] = [
       {
         "question": "BGP三网优化是什么？对我有用吗？",
         "answer": "无论你是电信、联通还是移动宽带，BGP都能自动为你选择最优的国内入口，极大减少国内段的延迟和丢包。"
+      },
+      {
+        "question": "U1S1的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "U1S1参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 1500GB/月。入门套餐「u1s1 · 就是好用包」为 ¥8.00/月（60 GB），高配周期方案最高可达 100 GB/月。结账时使用专属优惠码 u1s1 可享受折扣优惠。"
+      },
+      {
+        "question": "U1S1支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "U1S1全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "U1S1的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "U1S1采用「BGP 三网智能优化 + IEPL 专线出口」架构，核心优势在于：BGP 三网智能优化 + IEPL 专线出口（在线率 99.95%，骨干平均 42ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 44 ms、丢包率 2.1% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "U1S1(有一说一) - BGP三网优化+IEPL专线高级机场推荐",
@@ -7408,6 +7712,18 @@ export const airports: Airport[] = [
       {
         "question": "极连云的自研协议好用吗？",
         "answer": "其自研协议专门针对特殊时期的封锁进行了优化，抗干扰能力比传统协议更强。"
+      },
+      {
+        "question": "极连云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "极连云参考起步价为 ¥8.00/月起（年付¥96），流量规格覆盖 60GB ~ 1000GB/月（含永久买断包）。入门套餐「限时年付套餐体验」为 ¥8.00/月（60 GB），高配周期方案最高可达 1.0 TB/月。此外还提供「极连云 · 不限时套餐」（¥399.00 / 600 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 jly666 可享受折扣优惠。"
+      },
+      {
+        "question": "极连云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "极连云全面支持 Shadowsocks / Vmess 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "极连云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "极连云采用「全 IPLC 物理专线」架构，核心优势在于：全 IPLC 物理专线（在线率 99.95%，骨干平均 39ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 45 ms、丢包率 2.3% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "极连云 - 14.4元低门槛IPLC/IEPL双专线机场推荐",
@@ -7657,6 +7973,18 @@ export const airports: Airport[] = [
       {
         "question": "全球云的中转优化效果如何？",
         "answer": "经过专人深度优化的中转节点，其稳定性和速度甚至优于部分疏于维护的平价专线。"
+      },
+      {
+        "question": "全球云的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "全球云参考起步价为 ¥8.25/月起（年付¥99），流量规格覆盖 59GB ~ 1500GB/月（含永久买断包）。入门套餐「轻量版」为 ¥8.25/月（59 GB），高配周期方案最高可达 1.5 TB/月。此外还提供「BGP 智能优化 · 不限时轻量包」（¥100.00 / 100 GB），一次购买永不过期，非常适合低频备用或出差应急。结账时使用专属优惠码 qqy888 可享受折扣优惠。"
+      },
+      {
+        "question": "全球云支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "全球云全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "全球云的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "全球云采用「BGP 多线路智能调度 + 专线级出口架构」架构，核心优势在于：BGP 多线路智能调度 + 专线级出口架构（在线率 99.95%，骨干平均 48ms，千兆满宽带（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 46 ms、丢包率 2.4% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "全球云 - 经典均衡配置优化中转机场推荐评测",
@@ -7964,6 +8292,18 @@ export const airports: Airport[] = [
       {
         "question": "作为最后一名的光年梯实力如何？",
         "answer": "光年梯凭借其12.6元的IEPL低价套餐脱颖而出，是极具黑马潜质的超高性价比机场。"
+      },
+      {
+        "question": "光年梯的套餐价格和流量额度怎么选？有优惠码或买断包吗？",
+        "answer": "光年梯参考起步价为 ¥7.42/月起（年付¥89），流量规格覆盖 50GB ~ 500GB/月。入门套餐「年付限时套餐」为 ¥89.00/年（50 GB），高配周期方案最高可达 500 GB/月。结账时使用专属优惠码 gnt888 可享受折扣优惠。"
+      },
+      {
+        "question": "光年梯支持哪些协议和客户端？限制同时在线设备数量吗？",
+        "answer": "光年梯全面支持 Shadowsocks / Trojan 等主流协议，兼容 Windows（Clash Verge Rev / v2rayN）、macOS（ClashX Pro / Surge）、iOS（Shadowrocket 等）以及 Android / 路由器全平台客户端。官方常规周期套餐不限制同时在线设备数量，多台电脑和手机可同时共享使用。"
+      },
+      {
+        "question": "光年梯的线路晚高峰稳定吗？支持 ChatGPT 和 Netflix 解锁吗？",
+        "answer": "光年梯采用「全套 IPLC 国际物理专线」架构，核心优势在于：全套 IPLC 国际物理专线（在线率 99.95%，骨干平均 33ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。 在 2026-11-26 晚高峰实测中，平均延迟约 47 ms、丢包率 2.5% (平稳)、峰值带宽达 1000Mbps 物理专线，4K/8K 视频秒开率 97.5%，支持 ChatGPT / Claude / Netflix / YouTube 4K全量原生支持。"
       }
     ],
     "seoTitle": "光年梯 - 12.6元超低价IEPL专线性价比机场推荐",

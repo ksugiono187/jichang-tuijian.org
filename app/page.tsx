@@ -213,6 +213,56 @@ export default function Home() {
                   任何网络服务都有一定风险。为防范风险：首先，参考我们经过筛选的推荐列表；其次，对于新接触的品牌，强烈建议先购买“月付”套餐进行尝试；最后，不要在同一家一次性投入过多资金购买长达数年的套餐。
                </p>
             </div>
+            <div className="glass-card rounded-2xl p-6 md:p-8">
+               <h3 className="text-lg font-bold text-white mb-3 flex items-start">
+                  <span className="text-brand-500 mr-3 text-xl">Q:</span>
+                  IPLC / IEPL 物理专线和普通公网中转有什么区别？
+               </h3>
+               <p className="text-slate-400 ml-7 leading-relaxed">
+                  普通中转依赖公网入口服务器转发，成本低、流量大，但在晚高峰（20:00–23:00）或特殊时期容易受到运营商 QoS 与骨干网拥堵影响；而 IPLC / IEPL 物理内网专线直接走企业级跨境内网通道，绕过公网审查与拥堵，晚高峰延迟更低、丢包率极低，适合外贸办公、游戏与高清流媒体。
+               </p>
+            </div>
+            <div className="glass-card rounded-2xl p-6 md:p-8">
+               <h3 className="text-lg font-bold text-white mb-3 flex items-start">
+                  <span className="text-brand-500 mr-3 text-xl">Q:</span>
+                  节点“1.0x 真实倍率”和虚标倍率是什么意思？
+               </h3>
+               <p className="text-slate-400 ml-7 leading-relaxed">
+                  倍率决定您每使用 1GB 实际网络数据所扣除的套餐流量。1.0x 倍率意味着用 1GB 就扣 1GB；而某些低价机场会在热门或专线节点设置 3x、5x 甚至 10x 倍率，看似月流量很大，实际可用流量缩水数倍。选购时建议优先选择全节点统一 1.0x 倍率的服务商。
+               </p>
+            </div>
+            <div className="glass-card rounded-2xl p-6 md:p-8">
+               <h3 className="text-lg font-bold text-white mb-3 flex items-start">
+                  <span className="text-brand-500 mr-3 text-xl">Q:</span>
+                  如何稳定解锁 ChatGPT、Claude 和 Netflix 4K？
+               </h3>
+               <p className="text-slate-400 ml-7 leading-relaxed">
+                  主流 AI 平台（ChatGPT / Claude / Gemini）与海外流媒体（Netflix / Disney+ / TikTok）会严格风控被多人滥用的数据中心 IP。建议在榜单中优先选择标注「原生纯净 IP」或「原生双 ISP 住宅出口」的节点（如新加坡、日本、美国西海岸或台湾节点），并开启分流规则避免频繁切换国家 IP 导致风控。
+               </p>
+            </div>
+            <div className="glass-card rounded-2xl p-6 md:p-8">
+               <h3 className="text-lg font-bold text-white mb-3 flex items-start">
+                  <span className="text-brand-500 mr-3 text-xl">Q:</span>
+                  Hysteria 2 和 VLESS-Reality 等新协议有什么优势？
+               </h3>
+               <p className="text-slate-400 ml-7 leading-relaxed">
+                  相比早期协议，VLESS-Reality 无需额外伪装域名证书即可模拟真实 TLS 握手，抗主动探测能力极强；而 Hysteria 2 基于 QUIC 传输与暴力拥塞控制，在移动网络、校园网或高丢包弱网环境下表现尤其出色。目前 Clash Verge Rev、v2rayN、Shadowrocket 与 sing-box 均已原生支持。
+               </p>
+            </div>
+            <div className="glass-card rounded-2xl p-6 md:p-8">
+               <h3 className="text-lg font-bold text-white mb-3 flex items-start">
+                  <span className="text-brand-500 mr-3 text-xl">Q:</span>
+                  什么是“永久不过期”一次性买断流量包？适合谁？
+               </h3>
+               <p className="text-slate-400 ml-7 leading-relaxed">
+                  一次性买断流量包没有 30 天清零限制，流量用完为止、长期有效。它非常适合每月流量消耗不多（如偶尔查资料、收发邮件）、长期在海外出差或作为主力机场的备用防失联梯子使用，性价比远高于每月的周期月租。
+               </p>
+            </div>
+         </div>
+         <div className="mt-10 text-center">
+            <Link href="/blog/airport-faq" className="inline-flex items-center px-6 py-3 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-brand-300 font-semibold transition-colors">
+               查看完整机场 FAQ 大全（30+ 深度问答） →
+            </Link>
          </div>
       </section>
     </>

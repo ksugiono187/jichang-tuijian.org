@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "2026机场推荐 - 高性价比与稳定专线机场对比、评测与选择指南",
-    description: "全面对比分析 29 款优质机场，提供测速、流量、价格与优惠券信息。",
+    description: "全面对比分析 30 款优质机场，提供测速、流量、价格与优惠券信息。",
     url: "https://jichang-tuijian.org",
     siteName: "机场推荐指南",
     images: [

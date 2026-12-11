@@ -2566,6 +2566,140 @@ export const airports: Airport[] = [
   {
     "id": "10",
     "rank": 10,
+    "name": "跳跳鱼加速器",
+    "englishName": "Tiaotiaoyu",
+    "slug": "tiaotiaoyu",
+    "logo": "/logos/tiaotiaoyu.png",
+    "affiliateUrl": "https://www.ttyjsq.com/?code=XCPE7CZT",
+    "coupon": "暂无",
+    "category": "专线机场",
+    "price": "¥13.33/月起（年付¥160）",
+    "traffic": "不限流量",
+    "protocol": "Clash / sing-box / V2Ray",
+    "route": "全球专线节点 / 智能选线",
+    "tag": "不限流量",
+    "shortDescription": "支持全球专线节点与多端通用的不限流量加速器，提供自研客户端并兼容 Clash、sing-box、v2rayN、Shadowrocket 等主流订阅导入。",
+    "recommendationReason": "全套餐不限流量、单账号支持 Windows / macOS / Android / iOS 四端共享，支持智能测速选线与故障自动切换，同时支持第三方订阅导入与每日签到免费领时长。",
+    "coreReason": "全套餐不限流量，全球专线节点智能选线，四端自研客户端与主流代理订阅双支持。",
+    "suitableFor": "外服游戏玩家、4K影音追剧用户、跨境办公及多设备不限流量需求用户",
+    "features": [
+      "全套餐不限流量，全球节点通用",
+      "Windows / macOS / Android / iOS 一号多端共享",
+      "支持 Clash / sing-box / v2rayN / Shadowrocket 订阅导入",
+      "智能自动测速选线与节点故障自动切换",
+      "每日签到可免费领取使用时长，7×24 在线客服"
+    ],
+    "faq": [
+      {
+        "question": "跳跳鱼加速器有流量限制吗？",
+        "answer": "没有流量限制。根据官网套餐说明，跳跳鱼加速器所有套餐均可使用全球节点且不限流量，支持多平台设备同时登录共享会员时长。"
+      },
+      {
+        "question": "除了官方客户端，还支持第三方代理软件吗？",
+        "answer": "支持。除 Windows、macOS、Android、iOS 客户端外，登录会员中心还可一键复制订阅链接导入 Clash / Mihomo、sing-box、v2rayN、v2rayNG 和 Shadowrocket。"
+      },
+      {
+        "question": "新用户如何免费体验？",
+        "answer": "注册账号并完成邮箱验证即可体验基础功能，同时每天登录会员中心签到可免费领取使用时长（当前为每日签到赠送 60 分钟）。"
+      }
+    ],
+    "seoTitle": "跳跳鱼加速器 Tiaotiaoyu - 2026不限流量多端专线加速器推荐与套餐价格",
+    "seoDescription": "跳跳鱼加速器提供不限流量的全球加速专线节点，月付¥19起、年付¥160（约¥13.33/月），支持Windows/macOS/Android/iOS多端通用及Clash/sing-box/Shadowrocket订阅导入。",
+    "plans": [
+      {
+        "id": "plan-1",
+        "name": "VIP 会员包月",
+        "category": "周期订阅",
+        "badge": "入门试用",
+        "intro": "30天有效，全球节点通用不限流量，适合先试后买或短期使用。",
+        "price": "19.00",
+        "period": "月",
+        "priceDetail": "官网原价 ¥19.00 / 30天",
+        "traffic": "不限流量",
+        "trafficSubtext": "全球节点通用 · 多端共享",
+        "tags": [
+          "全球专线节点不限流量",
+          "智能选线 · 独立加密隧道",
+          "支持自研客户端及 Clash / Shadowrocket"
+        ],
+        "billingCycles": [
+          "月付"
+        ],
+        "description": "30天会员时长，全球加速线路不限流量，Windows / macOS / Android / iOS 多端共享。"
+      },
+      {
+        "id": "plan-2",
+        "name": "VIP 会员包季",
+        "category": "周期订阅",
+        "badge": "季付省12%",
+        "intro": "90天有效，折合约 ¥16.7/月，比月付节省约 12%。",
+        "price": "50.00",
+        "period": "季",
+        "priceDetail": "折合约 ¥16.7/月 · 省12%",
+        "traffic": "不限流量",
+        "trafficSubtext": "90天会员时长 · 多端共享",
+        "tags": [
+          "全球专线节点不限流量",
+          "智能测速选线与故障自动切换",
+          "四端一个账号通用"
+        ],
+        "billingCycles": [
+          "季付"
+        ],
+        "description": "90天会员时长，全球节点不限流量，适合中短期游戏、追剧与跨境办公。"
+      },
+      {
+        "id": "plan-3",
+        "name": "VIP 会员半年",
+        "category": "周期订阅",
+        "badge": "热门省21%",
+        "intro": "183天有效，折合 ¥15.0/月，比月付节省约 21%。",
+        "price": "90.00",
+        "period": "半年",
+        "priceDetail": "折合 ¥15.0/月 · 省21%",
+        "traffic": "不限流量",
+        "trafficSubtext": "183天会员时长 · 多端共享",
+        "tags": [
+          "全球专线节点不限流量",
+          "游戏低延迟与4K影音优化",
+          "7×24 在线客服支持"
+        ],
+        "billingCycles": [
+          "半年付"
+        ],
+        "description": "183天会员时长，折合每月15元，畅享全球节点与全平台多端通用。"
+      },
+      {
+        "id": "plan-4",
+        "name": "VIP 会员包年",
+        "category": "周期订阅",
+        "badge": "⭐ 年付省30%",
+        "intro": "365天有效，折合约 ¥13.3/月，性价比最高的主力年付方案。",
+        "price": "160.00",
+        "period": "年",
+        "priceDetail": "折合约 ¥13.3/月 · 省30%",
+        "traffic": "不限流量",
+        "trafficSubtext": "365天会员时长 · 多端共享",
+        "tags": [
+          "全球专线节点不限流量",
+          "月均约 ¥13.3，长效高性价比",
+          "支持自研客户端与第三方订阅导入"
+        ],
+        "billingCycles": [
+          "年付"
+        ],
+        "description": "365天会员时长，折合约13.3元/月，适合长期稳定游戏、追剧与跨境办公用户。"
+      }
+    ],
+    "plansNotice": {
+      "cycleDesc": "跳跳鱼加速器按会员时长计费（包月30天、包季90天、半年183天、包年365天），所有套餐均可使用全球节点且不限流量。",
+      "oneTimeDesc": "暂无一次性流量包，新用户可注册后通过每日签到免费领取体验时长。",
+      "disclaimer": "价格与福利规则采集自品牌官网公开页面（www.ttyjsq.com），实际售价、活动时长与客户端支持以官网下单页面为准。"
+    }
+  },
+  {
+    "id": "11",
+    "rank": 11,
     "name": "熊猫cloud",
     "englishName": "PandaCloud",
     "slug": "pandacloud",
@@ -2756,8 +2890,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "11",
-    "rank": 11,
+    "id": "12",
+    "rank": 12,
     "name": "Sogo云",
     "englishName": "SogoCloud",
     "slug": "sogocloud",
@@ -3059,8 +3193,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "12",
-    "rank": 12,
+    "id": "13",
+    "rank": 13,
     "name": "宇宙云",
     "englishName": "YuZhou",
     "slug": "yuzhou",
@@ -3362,8 +3496,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "13",
-    "rank": 13,
+    "id": "14",
+    "rank": 14,
     "name": "二猫云",
     "englishName": "2mao",
     "slug": "2mao",
@@ -3646,8 +3780,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "14",
-    "rank": 14,
+    "id": "15",
+    "rank": 15,
     "name": "一翻云",
     "englishName": "1fly",
     "slug": "1fly",
@@ -3931,8 +4065,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "15",
-    "rank": 15,
+    "id": "16",
+    "rank": 16,
     "name": "边缘节点",
     "englishName": "EdgeNova",
     "slug": "edgenova",
@@ -4174,8 +4308,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "16",
-    "rank": 16,
+    "id": "17",
+    "rank": 17,
     "name": "可信云",
     "englishName": "Kosing",
     "slug": "kosing",
@@ -4366,8 +4500,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "17",
-    "rank": 17,
+    "id": "18",
+    "rank": 18,
     "name": "速界",
     "englishName": "SuJie",
     "slug": "sujie",
@@ -4558,8 +4692,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "18",
-    "rank": 18,
+    "id": "19",
+    "rank": 19,
     "name": "快狸",
     "englishName": "KuaiLi",
     "slug": "kuaili",
@@ -4750,8 +4884,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "19",
-    "rank": 19,
+    "id": "20",
+    "rank": 20,
     "name": "飞V",
     "englishName": "Fei V",
     "slug": "fei-v",
@@ -5058,8 +5192,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "20",
-    "rank": 20,
+    "id": "21",
+    "rank": 21,
     "name": "梯子云",
     "englishName": "LadderCloud",
     "slug": "laddercloud",
@@ -5362,8 +5496,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "21",
-    "rank": 21,
+    "id": "22",
+    "rank": 22,
     "name": "浪网",
     "englishName": "WaveNet",
     "slug": "wavenet",
@@ -5671,8 +5805,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "22",
-    "rank": 22,
+    "id": "23",
+    "rank": 23,
     "name": "灵动云",
     "englishName": "LingDong",
     "slug": "lingdong",
@@ -5915,8 +6049,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "23",
-    "rank": 23,
+    "id": "24",
+    "rank": 24,
     "name": "星岛梦",
     "englishName": "StarDream",
     "slug": "stardream",
@@ -6223,8 +6357,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "24",
-    "rank": 24,
+    "id": "25",
+    "rank": 25,
     "name": "光速云",
     "englishName": "LightSpeed",
     "slug": "lightspeed",
@@ -6490,8 +6624,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "25",
-    "rank": 25,
+    "id": "26",
+    "rank": 26,
     "name": "唯兔云",
     "englishName": "V2Yun",
     "slug": "v2yun",
@@ -6800,8 +6934,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "26",
-    "rank": 26,
+    "id": "27",
+    "rank": 27,
     "name": "U1S1",
     "englishName": "U1S1",
     "slug": "u1s1",
@@ -7039,8 +7173,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "27",
-    "rank": 27,
+    "id": "28",
+    "rank": 28,
     "name": "极连云",
     "englishName": "JiLianYun",
     "slug": "jilianyun",
@@ -7287,8 +7421,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "28",
-    "rank": 28,
+    "id": "29",
+    "rank": 29,
     "name": "全球云",
     "englishName": "GlobalCloud",
     "slug": "globalcloud",
@@ -7593,8 +7727,8 @@ export const airports: Airport[] = [
     ]
   },
   {
-    "id": "29",
-    "rank": 29,
+    "id": "30",
+    "rank": 30,
     "name": "光年梯",
     "englishName": "LightYear",
     "slug": "lightyear",

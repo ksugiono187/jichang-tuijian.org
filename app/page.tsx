@@ -27,11 +27,11 @@ export default function Home() {
         
         {/* Subtitle */}
         <p className="mt-6 text-xl md:text-2xl font-medium text-slate-300 animate-fade-in-up tracking-wide" style={{ animationDelay: '300ms' }}>
-          29个机场品牌 · 价格 · 流量 · 线路 · 优惠券
+          {airports.length}个机场品牌 · 价格 · 流量 · 线路 · 优惠券
         </p>
 
         <p className="mt-6 text-base md:text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed animate-fade-in-up" style={{ animationDelay: '400ms' }}>
-          整理29个机场服务品牌，提供价格、流量、线路、协议、优惠券与使用信息，帮助用户快速了解不同机场方案。
+          整理{airports.length}个机场服务品牌，提供价格、流量、线路、协议、优惠券与使用信息，帮助用户快速了解不同机场方案。
         </p>
 
         {/* Data Visual Tags */}
@@ -39,7 +39,7 @@ export default function Home() {
           <div className="flex flex-col items-center space-y-1">
             <div className="flex items-center space-x-2 text-xl font-bold text-white">
               <Database className="w-5 h-5 text-brand-400" />
-              <span>29</span>
+              <span>{airports.length}</span>
             </div>
             <span className="text-xs text-slate-500 uppercase tracking-widest">机场品牌</span>
           </div>

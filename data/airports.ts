@@ -91,18 +91,19 @@ export const airports: Airport[] = [
     "coupon": "weifeng90",
     "category": "专线机场",
     "price": "¥10.28/月起（年付券后¥123.3）",
-    "traffic": "100GB~1200GB/月",
-    "protocol": "VLESS",
+    "traffic": "100GB ~ 1200GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan",
     "route": "全 IPLC 物理专线",
     "tag": "入门友好",
-    "shortDescription": "专注于提供高质量专线体验的入门级机场，适合日常流媒体和AI相关使用场景。",
-    "recommendationReason": "2026综合天梯榜第3名。以清风年付与乘风月付为核心，标配全IPLC物理专线通道与全平台自研多端协同，性价比极高。",
-    "coreReason": "全线 IPLC 物理专线架构，晚高峰 1.8% 优异丢包率，全流媒体与 8K 极速秒开。",
-    "suitableFor": "初级用户、流媒体爱好者、ChatGPT/AI工具使用者",
+    "shortDescription": "老牌大带宽稳定专线集群，智能 BGP 多线融合调度与全内网物理隧道。全天候 4K/8K 超清流媒体与 ChatGPT 原生解锁，全节点统一 1.0x 真实计费。",
+    "recommendationReason": "老牌大带宽稳定专线集群，智能 BGP 多线融合调度与全内网物理隧道。全天候 4K/8K 超清流媒体与 ChatGPT 原生解锁，全节点统一 1.0x 真实计费。 搭载 Shadowsocks / Trojan 协议与 全 IPLC 物理专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 100 GB/每月额度 · 最高 1200 GB/月 · 含永久买断包，可叠加专属优惠码 weifeng90，适合 跨境电商卖家、外贸大流量文件传输、海外商务办公与开发者。",
+    "coreReason": "全 IPLC 物理专线（在线率 99.95%，骨干平均 30ms 稳定低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "跨境电商卖家、外贸大流量文件传输、海外商务办公与开发者",
     "features": [
-      "专线网络架构",
-      "VLESS协议支持",
-      "高性价比入门套餐"
+      "全 IPLC 物理专线通道，高峰不限速",
+      "晚高峰 1.8% 优异丢包表现",
+      "4K/8K 视频秒开，原生纯净 IP 解锁",
+      "不限制设备同时在线数量"
     ],
     "faq": [
       {
@@ -111,7 +112,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "微风网络 Breezenet - 2026好用的入门级专线机场推荐",
-    "seoDescription": "微风网络(Breezenet)是一款专为初学者打造的专线机场，提供IEPL/IPLC高质量线路与VLESS协议，是高性价比流媒体解锁与AI工具使用的首选推荐。",
+    "seoDescription": "微风网络（Breezenet）2026-2027 最新评测：¥10.28/月起（年付券后¥123.3），100GB ~ 1200GB/月（含永久买断包），采用 全 IPLC 物理专线 与 Shadowsocks / Trojan 协议。全 IPLC 物理专线通道，高峰不限速；晚高峰 1.8% 优异丢包表现；4K/8K 视频秒开，原生纯净 IP 解锁。",
     "plans": [
       {
         "id": "plan-1",
@@ -330,18 +331,19 @@ export const airports: Airport[] = [
     "coupon": "flycat888",
     "category": "性价比机场",
     "price": "¥7.00/月起（学生年付¥84）",
-    "traffic": "50GB~1200GB/月",
-    "protocol": "Shadowsocks / V2Ray",
-    "route": "全 IPLC 物理专线",
+    "traffic": "50GB ~ 1200GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Vmess / Trojan",
+    "route": "IPLC 高速物理专线 / 原生双 ISP",
     "tag": "高性价比方案",
-    "shortDescription": "以极具竞争力的价格提供大流量的机场服务，性价比卓越的优选方案。",
-    "recommendationReason": "2026综合天梯榜第4名。以超低门槛学生版年付为特色，提供原生IP双ISP专线出口，晚高峰稳定低延迟抗封锁。",
-    "coreReason": "原生 IP 双 ISP 机房纯净出口，IPLC 物理专线结合 7 款阶梯弹性套餐。",
-    "suitableFor": "预算有限但对流量有较高需求的用户，全平台设备使用者",
+    "shortDescription": "高性价比老牌稳定机场，专为高频流媒体、学术科研与跨境办公打造。大带宽专线中转与原生双 ISP 节点矩阵，晚高峰流畅不卡顿，多端一键导入订阅。",
+    "recommendationReason": "高性价比老牌稳定机场，专为高频流媒体、学术科研与跨境办公打造。大带宽专线中转与原生双 ISP 节点矩阵，晚高峰流畅不卡顿，多端一键导入订阅。 搭载 Shadowsocks / Vmess / Trojan 协议与 IPLC 高速物理专线 / 原生双 ISP（8K 极速秒开（峰值最高 2.5Gbps）），起步 50 GB/每月额度 · 最高 1200 GB/月 · 含永久买断包，可叠加专属优惠码 flycat888，适合 海外视频观影、日常查阅资料、多设备轻度到中度用户。",
+    "coreReason": "IPLC 高速物理专线 / 原生双 ISP（在线率 99.95%，骨干平均 32ms 低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "海外视频观影、日常查阅资料、多设备轻度到中度用户",
     "features": [
-      "极高性价比",
-      "大基础流量",
-      "全平台客户端支持"
+      "原生 IP 双 ISP 机房纯净出口，抗封锁强",
+      "IPLC 高速物理专线，覆盖 15+ 全球地区节点",
+      "学生版低门槛仅 ¥7.00/月",
+      "自研客户端 + Nextin 识别码快速接入"
     ],
     "faq": [
       {
@@ -350,7 +352,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "飞猫云 Flycat - 高性价比大流量机场推荐",
-    "seoDescription": "飞猫云提供年付折算约7元/月的超高性价比套餐，每月畅享150GB流量。支持SS/V2Ray协议，是预算有限用户的理想选择。",
+    "seoDescription": "飞猫云（Flycat）2026-2027 最新评测：¥7.00/月起（学生年付¥84），50GB ~ 1200GB/月（含永久买断包），采用 IPLC 高速物理专线 / 原生双 ISP 与 Shadowsocks / Vmess / Trojan 协议。原生 IP 双 ISP 机房纯净出口，抗封锁强；IPLC 高速物理专线，覆盖 15+ 全球地区节点；学生版低门槛仅 ¥7.00/月。",
     "plans": [
       {
         "id": "plan-1",
@@ -569,21 +571,22 @@ export const airports: Airport[] = [
     "slug": "twilight",
     "logo": "/logos/twilight.svg",
     "affiliateUrl": "https://varnexa.twilightaff.com/#/?code=3qqonTlH",
-    "coupon": "暂无优惠码",
+    "coupon": "暂无",
     "category": "性价比机场",
     "price": "¥9.08/月起（年付¥109）",
-    "traffic": "70GB~1500GB/月",
-    "protocol": "VLESS",
-    "route": "全 IPLC 物理专线",
+    "traffic": "70GB ~ 1500GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / VLESS-Reality / Trojan",
+    "route": "全 IPLC 物理专线 / BGP 三网优化",
     "tag": "专线入门选择",
-    "shortDescription": "提供明确基础套餐参数的专线节点机场，帮助用户快速体验专线网络。",
-    "recommendationReason": "2026综合天梯榜第2名。纯全内网 IPLC 物理专线架构，单节点峰值达 2.5Gbps，支持自研暮光加速与 Nextin 客户端。",
-    "coreReason": "单节点峰值 2.5Gbps 高冗余配置，晚高峰丢包仅 1.2%，抗封锁与抗网络敏感期极稳。",
-    "suitableFor": "追求稳定性的中轻度网络使用者",
+    "shortDescription": "全 IPLC 国际物理专线搭配 BGP 三网智能优化，单节点峰值高达 2.5Gbps。晚高峰极低丢包与抖动，不限同时在线设备，附带独家极速客户端一键导入。",
+    "recommendationReason": "全 IPLC 国际物理专线搭配 BGP 三网智能优化，单节点峰值高达 2.5Gbps。晚高峰极低丢包与抖动，不限同时在线设备，附带独家极速客户端一键导入。 搭载 Shadowsocks / VLESS-Reality / Trojan 协议与 全 IPLC 物理专线 / BGP 三网优化（8K 极速秒开（峰值最高 2.5Gbps）），起步 70 GB/每30天刷新 · 最高 1500 GB/月 · 含永久买断包，适合 4K/8K 追剧党、海外流媒体发烧友、跨国音视频会议。",
+    "coreReason": "全 IPLC 物理专线 / BGP 三网优化（在线率 99.95%，骨干平均 28ms 超低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "4K/8K 追剧党、海外流媒体发烧友、跨国音视频会议",
     "features": [
-      "专线节点",
-      "明确的套餐配置",
-      "VLESS协议保障"
+      "全 IPLC 物理专线出口，单节点峰值 2.5Gbps",
+      "晚高峰 1.2% 优异丢包率",
+      "不限同时在线设备数量",
+      "自研客户端「暮光加速」，iOS Nextin 识别码: mgjs"
     ],
     "faq": [
       {
@@ -592,7 +595,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "暮光网络 - 稳定VLESS专线机场推荐与评测",
-    "seoDescription": "暮光网络每月仅需20元即可享受120GB专线流量。通过VLESS协议与专线节点，为用户提供流畅的网络加速服务。",
+    "seoDescription": "暮光网络（Twilight）2026-2027 最新评测：¥9.08/月起（年付¥109），70GB ~ 1500GB/月（含永久买断包），采用 全 IPLC 物理专线 / BGP 三网优化 与 Shadowsocks / VLESS-Reality / Trojan 协议。全 IPLC 物理专线出口，单节点峰值 2.5Gbps；晚高峰 1.2% 优异丢包率；不限同时在线设备数量。",
     "plans": [
       {
         "id": "plan-1",
@@ -815,25 +818,25 @@ export const airports: Airport[] = [
     "coupon": "yxr888",
     "category": "专线机场",
     "price": "¥7.27/月起（年付8折后¥87.2）",
-    "traffic": "80GB~1600GB/月",
-    "protocol": "IEPL专线 / 主流协议",
+    "traffic": "80GB ~ 1.6TB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan / Hysteria 2",
     "route": "全 IEPL 物理专线",
     "tag": "本站主推",
     "isFeatured": true,
     "featuredBadge": "本站主推",
     "tagline": "IEPL / CROSS-BORDER CONNECTION",
-    "shortDescription": "隐形人采用 IEPL 专线，提供香港、日本、新加坡等多地区节点，面向日常浏览、流媒体观看与 AI 工具访问。支持电脑与手机端使用，提供周期订阅和一次性流量套餐，方便你按实际用量选择。",
-    "recommendationReason": "2026综合天梯榜第1名（主推）。拥有 60+ 独立节点与 2Gbps+ 总带宽，全 IEPL 端到端物理专线，晚高峰丢包率仅 0.8%，全节点 1x 计费。",
-    "coreReason": "全 IEPL 企业级端到端物理专线，自研多端协同 + iOS Nextin 合作，全节点 1x 真实计费无套路。",
-    "suitableFor": "追求极致稳定抗封锁、多设备跨平台、需要大流量或灵活不限时流量包的用户",
+    "shortDescription": "官方主推星耀风暴年付物理专线，涵盖白银、黄金、铂金与钻石全周期定制套餐。晚高峰超低丢包，全节点真实 1x 倍率，企业级抗封锁高可用架构。",
+    "recommendationReason": "官方主推星耀风暴年付物理专线，涵盖白银、黄金、铂金与钻石全周期定制套餐。晚高峰超低丢包，全节点真实 1x 倍率，企业级抗封锁高可用架构。 搭载 Shadowsocks / Trojan / Hysteria 2 协议与 全 IEPL 物理专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 80 GB/每30天刷新 · 最高 1.6TB/月 · 含永久买断包，可叠加专属优惠码 yxr888，适合 追求高稳定性、外贸办公主力、重度 4K 视频与 AI 科研人员。",
+    "coreReason": "全 IEPL 物理专线（在线率 99.99%，骨干平均 26ms 极低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "追求高稳定性、外贸办公主力、重度 4K 视频与 AI 科研人员",
     "disclosure": "推广说明：本页依据品牌方提供资料整理，为商业推广介绍。",
     "features": [
-      "IEPL 企业级纯专线 (无视晚高峰)",
-      "全节点 1x 计费 (无倍率套路)",
-      "多端自研客户端 (Win/Mac/Android)",
-      "iOS 合作客户端 Nextin (识别码 yxr)",
-      "60+ 独立IP节点 / 2Gbps+ 总带宽",
-      "提供周期订阅与不限时一次性流量包"
+      "全 IEPL 企业级物理专线，晚高峰 0.8% 极低丢包与 26ms 超低延迟",
+      "全节点统一 1.0x 真实计费倍率，全程不限速（峰值最高 2.5Gbps）",
+      "不限制同时在线设备数量（支持多端自研客户端 + iOS Nextin 合作）",
+      "流媒体 4K/8K 与 ChatGPT / Claude / TikTok 原生纯净 IP 全量解锁",
+      "星耀风暴年付券后 ¥87.2/年（折合 ¥7.27/月），全站优惠码 yxr888 享 8 折",
+      "提供 150GB / 420GB / 1.0TB 多档永久有效一次性买断流量包"
     ],
     "metrics": [
       {
@@ -1079,7 +1082,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "隐形人机场评测 2026 - 本站主推IEPL纯专线/多端自研/iOS Nextin识别码yxr/9款套餐详解",
-    "seoDescription": "隐形人（Invisible Network）为本站2026年度主推IEPL专线机场。拥有60+独立节点与2Gbps+总带宽，提供Win/Mac/Android自研客户端及iOS Nextin合作接入（识别码yxr）。详解9款周期订阅与不限时买断流量包，全节点1x计费晚高峰不卡顿。",
+    "seoDescription": "隐形人（Invisible Network）2026-2027 最新评测：¥7.27/月起（年付8折后¥87.2），80GB ~ 1.6TB/月（含永久买断包），采用 全 IEPL 物理专线 与 Shadowsocks / Trojan / Hysteria 2 协议。全 IEPL 物理专线，晚高峰 0.8% 极低丢包；全节点统一 1.0x 真实计费倍率，全程不限速；不限制同时在线设备数量。",
     "speedTest": {
       "sampleDate": "2026-11-26",
       "avgLatency": "32.4 ms",
@@ -1137,18 +1140,19 @@ export const airports: Airport[] = [
     "coupon": "wuyou666",
     "category": "专线机场",
     "price": "¥6.58/月起（年付¥79）",
-    "traffic": "40 GB ~ 1 GB",
-    "protocol": "Shadowsocks / V2Ray",
+    "traffic": "40GB ~ 1000GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan",
     "route": "全 IPLC 物理专线",
     "tag": "稳定型方案",
-    "shortDescription": "主打IPLC纯专线的稳定型机场，配置透明且清晰。",
-    "recommendationReason": "以IPLC专线为主要线路方向，同时提供较清晰的基础套餐配置，是追求网络稳定性的用户的优选。",
-    "coreReason": "纯正的IPLC专线是其最核心的特色与保障。",
-    "suitableFor": "对网络延迟和稳定性有较高要求的用户，如游戏玩家或外贸从业者",
+    "shortDescription": "全链路 IPLC 物理专线架构，秒级网络响应。超低门槛 MINI 周期方案与永不过期一次性备用包无缝结合，全设备全客户端完美兼容，长效稳定不失联。",
+    "recommendationReason": "全链路 IPLC 物理专线架构，秒级网络响应。超低门槛 MINI 周期方案与永不过期一次性备用包无缝结合，全设备全客户端完美兼容，长效稳定不失联。 搭载 Shadowsocks / Trojan 协议与 全 IPLC 专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 40 GB/月 · 最高 1000 GB/月 · 含永久买断包，可叠加专属优惠码 wuyou666，适合 小白新手、不想折腾节点配置的用户。",
+    "coreReason": "全 IPLC 专线（在线率 99.95%，骨干平均 32ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "小白新手、不想折腾节点配置的用户",
     "features": [
-      "IPLC纯专线",
-      "高稳定性",
-      "透明的套餐配置"
+      "全 IPLC 专线节点速率 ×1 (绝不虚标扣量)",
+      "年付低至 ¥79/年 (折合 ¥6.58/月)",
+      "4K/8K 流畅流媒体与 AI 专属解锁",
+      "提供独享原生 IP 专业定制"
     ],
     "faq": [
       {
@@ -1157,7 +1161,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "无忧链接 - 高稳定IPLC专线机场推荐",
-    "seoDescription": "无忧链接提供19元/月的高稳定IPLC专线套餐，包含100GB流量。通过SS/V2Ray协议，为您带来无忧的低延迟网络体验。",
+    "seoDescription": "无忧链接（WorryFree）2026-2027 最新评测：¥6.58/月起（年付¥79），40GB ~ 1000GB/月（含永久买断包），采用 全 IPLC 物理专线 与 Shadowsocks / Trojan 协议。全 IPLC 专线节点速率 ×1 (绝不虚标扣量)；年付低至 ¥79/年 (折合 ¥6.58/月)；4K/8K 流畅流媒体与 AI 专属解锁。",
     "plans": [
       {
         "id": "plan-1",
@@ -1438,21 +1442,22 @@ export const airports: Airport[] = [
     "slug": "civet",
     "logo": "/logos/civet.png",
     "affiliateUrl": "https://vip02.civetaff.com/#/?code=kZlRw46w",
-    "coupon": "暂无",
+    "coupon": "lingmao",
     "category": "专线机场",
     "price": "¥7.08/月起（年付¥85）",
-    "traffic": "45 GB ~ 0 GB",
-    "protocol": "V2Ray",
-    "route": "全 IPLC 物理专线",
+    "traffic": "45GB ~ 1000GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan",
+    "route": "全 IPLC 国际专线（港/台/新/日/美）",
     "tag": "大流量专线",
-    "shortDescription": "完美结合IPLC专线与大基础流量的高端机场服务。",
-    "recommendationReason": "基础套餐即提供高达150GB的较高流量额度，同时采用极其稳定的IPLC线路作为主要特色。",
-    "coreReason": "150GB大基础流量与IPLC专线的强强联合。",
-    "suitableFor": "流量消耗较大且需要极高网络稳定性的重度用户",
+    "shortDescription": "全套高端 IPLC 国际专线接入，节点覆盖亚太与欧美核心枢纽。提供超低门槛年付小包与周期订阅方案，不限制在线设备数量，家庭与团队共享优选。",
+    "recommendationReason": "全套高端 IPLC 国际专线接入，节点覆盖亚太与欧美核心枢纽。提供超低门槛年付小包与周期订阅方案，不限制在线设备数量，家庭与团队共享优选。 搭载 Shadowsocks / Trojan 协议与 全 IPLC 国际专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 45 GB/月 (365天时长) · 含永久买断包，可叠加专属优惠码 lingmao，适合 个人日常轻量级冲浪、文献查阅。",
+    "coreReason": "全 IPLC 国际专线（在线率 99.95%，骨干平均 38ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "个人日常轻量级冲浪、文献查阅",
     "features": [
-      "150GB大流量",
-      "IPLC专线直连",
-      "V2Ray协议"
+      "全 IPLC 专线 (港/台/新/日/美)，1000 Mbps 最大峰值带宽",
+      "单节点最高下载 156.46 MB/s (1251.7 Mbps 满血千兆)",
+      "不限制在线客户端数量，节点速率全部保持 1.0x 真实倍率",
+      "不限时套餐用完重置可享受 9 折优惠"
     ],
     "faq": [
       {
@@ -1461,7 +1466,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "灵猫机场 - 大流量IPLC专线机场首选推荐",
-    "seoDescription": "灵猫机场为您提供每月150GB的大流量IPLC专线服务，起步仅需25元/月，满足您对高流量与极致稳定性的双重需求。",
+    "seoDescription": "灵猫（Civet）2026-2027 最新评测：¥7.08/月起（年付¥85），45GB ~ 1000GB/月（含永久买断包），采用 全 IPLC 国际专线（港/台/新/日/美） 与 Shadowsocks / Trojan 协议。全 IPLC 专线 (港/台/新/日/美)，1000 Mbps 最大峰值带宽；单节点最高下载 156.46 MB/s (1251.7 Mbps 满血千兆)；不限制在线客户端数量，节点速率全部保持 1.0x 真实倍率。",
     "plans": [
       {
         "id": "plan-1",
@@ -1777,18 +1782,19 @@ export const airports: Airport[] = [
     "coupon": "shanyue",
     "category": "专线机场",
     "price": "¥8.00/月起（年付¥96）",
-    "traffic": "60 GB ~ 1 TB",
-    "protocol": "主流协议",
-    "route": "全 IPLC 物理专线",
+    "traffic": "60GB ~ 1000GB/月（含永久买断包）",
+    "protocol": "Hysteria 2 / Shadowsocks",
+    "route": "全 IPLC 专线网络（低延迟游戏加速）",
     "tag": "纯专线方案",
-    "shortDescription": "坚持纯粹IPLC架构，不掺杂水分的优质专线服务提供商。",
-    "recommendationReason": "以IPLC纯专线作为主要线路特点，拒绝线路混杂，并提供150GB级别基础流量。",
-    "coreReason": "纯正的IPLC纯专线，保障极致网络体验。",
-    "suitableFor": "拒绝线路掺假、追求极致稳定和纯粹专线体验的用户",
+    "shortDescription": "新一代低延迟高速专线网络，所有节点统一 1.0x 真实计费倍率。专线高优先级调度拒绝任何网络拥堵，全天候 4K/8K 秒开，主流流媒体深度原生解锁。",
+    "recommendationReason": "新一代低延迟高速专线网络，所有节点统一 1.0x 真实计费倍率。专线高优先级调度拒绝任何网络拥堵，全天候 4K/8K 秒开，主流流媒体深度原生解锁。 搭载 Hysteria 2 / Shadowsocks 协议与 全 IPLC 专线网络（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1000 GB/月 · 含永久买断包，可叠加专属优惠码 shanyue，适合 海外游戏加速、语音通话防卡顿。",
+    "coreReason": "全 IPLC 专线网络（在线率 99.95%，骨干平均 23ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "海外游戏加速、语音通话防卡顿",
     "features": [
-      "纯IPLC架构",
-      "150GB流量配备",
-      "高度可靠的连接"
+      "全 IPLC 专线晚高峰不限速，所有节点统一 x1 倍率",
+      "覆盖香港、日本、新加坡、美国、台湾等亚洲低延迟节点",
+      "原生 IP 解锁各大流媒体及 ChatGPT / Claude / TikTok",
+      "支持多设备并发高速下载"
     ],
     "faq": [
       {
@@ -1797,7 +1803,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "闪跃 FlashLeap - 纯正IPLC专线机场推荐评测",
-    "seoDescription": "闪跃FlashLeap主打150GB基础流量的纯正IPLC专线方案，每月24元起，为您提供不受晚高峰影响的纯净网络加速服务。",
+    "seoDescription": "闪跃（FlashLeap）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 1000GB/月（含永久买断包），采用 全 IPLC 专线网络（低延迟游戏加速） 与 Hysteria 2 / Shadowsocks 协议。全 IPLC 专线晚高峰不限速，所有节点统一 x1 倍率；覆盖香港、日本、新加坡、美国、台湾等亚洲低延迟节点；原生 IP 解锁各大流媒体及 ChatGPT / Claude / TikTok。",
     "plans": [
       {
         "id": "plan-1",
@@ -2067,18 +2073,19 @@ export const airports: Airport[] = [
     "coupon": "firefly",
     "category": "性价比机场",
     "price": "¥8.00/月起（年付¥96）",
-    "traffic": "60 GB ~ 1.0 TB",
-    "protocol": "VLESS",
-    "route": "全 IPLC 物理专线",
+    "traffic": "60GB ~ 1000GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Vmess",
+    "route": "端到端纯 IPLC 物理专线（50+ 节点）",
     "tag": "低价入门",
-    "shortDescription": "价格亲民的轻量级入门机场，轻度上网的好帮手。",
-    "recommendationReason": "年付折算后的月均价格极低，适合预算有限、流量需求相对适中的轻度使用者。",
-    "coreReason": "极致的低门槛价格，轻松实现网络自由。",
-    "suitableFor": "学生群体、轻度查阅资料者、预算极其有限的用户",
+    "shortDescription": "端到端纯 IPLC 国际物理专线，全程不经公网审查，敏感时期稳定如常。单节点峰值大带宽通道保障，全节点原生 IP 矩阵深度解锁 Netflix 与 ChatGPT。",
+    "recommendationReason": "端到端纯 IPLC 国际物理专线，全程不经公网审查，敏感时期稳定如常。单节点峰值大带宽通道保障，全节点原生 IP 矩阵深度解锁 Netflix 与 ChatGPT。 搭载 Shadowsocks / Vmess 协议与 端到端纯 IPLC 物理专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1000 GB/月 · 含永久买断包，可叠加专属优惠码 firefly，适合 看剧党、海外流媒体日常观看用户。",
+    "coreReason": "端到端纯 IPLC 物理专线（在线率 99.95%，骨干平均 31ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "看剧党、海外流媒体日常观看用户",
     "features": [
-      "超低月均价",
-      "VLESS协议",
-      "轻量级套餐"
+      "全节点纯 IPLC 物理专线，端到端专用隧道直连境外机房",
+      "覆盖香港(20)、日本(10)、新加坡(10)、美国(10)、台湾(10)等 50+ 节点",
+      "单节点最高下载实测 155.65 MB/s (1245.2 Mbps 满血千兆)",
+      "全程不限速，不限制同时在线设备数"
     ],
     "faq": [
       {
@@ -2087,7 +2094,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "Firefly机场 - 低价轻量级入门机场推荐",
-    "seoDescription": "Firefly机场年付折算仅需8元/月，提供60GB月流量和VLESS优质线路，是预算有限、轻度上网用户的绝佳低价入门选择。",
+    "seoDescription": "Firefly机场（Firefly）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 1000GB/月（含永久买断包），采用 端到端纯 IPLC 物理专线（50+ 节点） 与 Shadowsocks / Vmess 协议。全节点纯 IPLC 物理专线，端到端专用隧道直连境外机房；覆盖香港(20)、日本(10)、新加坡(10)、美国(10)、台湾(10)等 50+ 节点；单节点最高下载实测 155.65 MB/s (1245.2 Mbps 满血千兆)。",
     "plans": [
       {
         "id": "plan-1",
@@ -2295,21 +2302,22 @@ export const airports: Airport[] = [
     "slug": "kuajie",
     "logo": "/logos/kuajie.png",
     "affiliateUrl": "https://vip02.kuajieaff.com/#/?code=VfWeYwHM",
-    "coupon": "暂无",
+    "coupon": "kuajie",
     "category": "专线机场",
     "price": "¥8.00/月起（年付¥96）",
-    "traffic": "60 GB ~ 1.8 TB",
-    "protocol": "Shadowsocks",
-    "route": "全 IPLC 物理专线",
+    "traffic": "60GB ~ 1800GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan / Vmess",
+    "route": "IPLC 高端物理专线网络",
     "tag": "全专线架构",
-    "shortDescription": "采用全专线架构的高品质机场，提供坚如磐石的网络连接。",
-    "recommendationReason": "主要突出全专线线路架构，不使用廉价公网中转，基础套餐即提供120GB左右的数据额度。",
-    "coreReason": "全覆盖的专线线路，提供全天候的稳定保障。",
-    "suitableFor": "对全时段网络连通率要求极高的专业人士",
+    "shortDescription": "高规格 IPLC 高端物理专线网络，自带官方多周期深度折扣。支持高码率 8K 极速播放与超低延迟游戏联机加速，适合个人长期订阅与工作室团队多端共用。",
+    "recommendationReason": "高规格 IPLC 高端物理专线网络，自带官方多周期深度折扣。支持高码率 8K 极速播放与超低延迟游戏联机加速，适合个人长期订阅与工作室团队多端共用。 搭载 Shadowsocks / Trojan / Vmess 协议与 IPLC 高端专线网络（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1800 GB/月 · 含永久买断包，可叠加专属优惠码 kuajie，适合 作为副梯子备用、不常翻墙的用户。",
+    "coreReason": "IPLC 高端专线网络（在线率 99.95%，骨干平均 36ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "作为副梯子备用、不常翻墙的用户",
     "features": [
-      "全节点专线",
-      "SS协议低资源消耗",
-      "稳定可靠"
+      "IPLC 高端线路，全程不限速，所有节点 1 倍率",
+      "官方自带年付 8折 / 两年 7折 / 三年 6折，优惠码可叠加",
+      "设备连接数不限制",
+      "不限时包支持 9 折手动重置流量特权"
     ],
     "faq": [
       {
@@ -2318,7 +2326,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "跨界云 - 稳定全专线架构机场推荐与价格介绍",
-    "seoDescription": "跨界云采用全专线架构，每月20元起即可获取120GB流量。通过稳定的Shadowsocks协议，提供全天候坚如磐石的网络连接体验。",
+    "seoDescription": "跨界云（Kuajie）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 1800GB/月（含永久买断包），采用 IPLC 高端物理专线网络 与 Shadowsocks / Trojan / Vmess 协议。IPLC 高端线路，全程不限速，所有节点 1 倍率；官方自带年付 8折 / 两年 7折 / 三年 6折，优惠码可叠加；设备连接数不限制。",
     "plans": [
       {
         "id": "plan-1",
@@ -2909,18 +2917,19 @@ export const airports: Airport[] = [
     "coupon": "暂无",
     "category": "专线机场",
     "price": "¥8.17/月起（年付¥98）",
-    "traffic": "60 GB ~ 1100 GB",
-    "protocol": "自研协议/通用协议",
-    "route": "全 IEPL 物理专线",
+    "traffic": "60GB ~ 1100GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Vmess",
+    "route": "全 IPLC / IEPL 物理专线 + 原生双 ISP",
     "tag": "企业级专线",
-    "shortDescription": "采用IEPL企业级专线的高端机场，保障企业级高可用性。",
-    "recommendationReason": "主打IEPL企业级专线方向，不仅线路质量过硬，还同时提供高达150GB的较高基础流量额度。",
-    "coreReason": "IEPL企业级专线带来极低的延迟与极高的可用率。",
-    "suitableFor": "对网络质量要求极高的商务人士、研发人员",
+    "shortDescription": "单节点最高 2.5Gbps 物理峰值，搭载原生双 ISP 跨境网络架构。全节点 1x 真实计费倍率，晚高峰高并发大带宽保障，流媒体全家桶与 AI 工具深度解锁。",
+    "recommendationReason": "单节点最高 2.5Gbps 物理峰值，搭载原生双 ISP 跨境网络架构。全节点 1x 真实计费倍率，晚高峰高并发大带宽保障，流媒体全家桶与 AI 工具深度解锁。 搭载 Shadowsocks / Vmess 协议与 全 IPLC / IEPL 物理专线 + 原生双 ISP（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1100 GB/月 · 含永久买断包，适合 预算有限、看重日常看视频性价比的用户。",
+    "coreReason": "全 IPLC / IEPL 物理专线 + 原生双 ISP（在线率 99.95%，骨干平均 41ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "预算有限、看重日常看视频性价比的用户",
     "features": [
-      "IEPL企业专线",
-      "高基础流量",
-      "多协议支持"
+      "全 IPLC/IEPL 物理专线接入 + 原生纯净双 ISP 出口",
+      "单节点最高 2.5Gbps 峰值带宽，全节点统一 x1 真实倍率",
+      "不限制在线客户端数量",
+      "提供四档永久不过期买断流量包 (最高 1.0TB)"
     ],
     "faq": [
       {
@@ -2929,7 +2938,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "Sogo云 - 高端IEPL企业级专线机场推荐",
-    "seoDescription": "Sogo云主打IEPL企业级专线，提供150GB大流量套餐。通过自研与通用协议结合，为商务与高要求用户带来极速稳定的翻墙体验。",
+    "seoDescription": "Sogo云（SogoCloud）2026-2027 最新评测：¥8.17/月起（年付¥98），60GB ~ 1100GB/月（含永久买断包），采用 全 IPLC / IEPL 物理专线 + 原生双 ISP 与 Shadowsocks / Vmess 协议。全 IPLC/IEPL 物理专线接入 + 原生纯净双 ISP 出口；单节点最高 2.5Gbps 峰值带宽，全节点统一 x1 真实倍率；不限制在线客户端数量。",
     "plans": [
       {
         "id": "plan-1",
@@ -3209,21 +3218,22 @@ export const airports: Airport[] = [
     "slug": "yuzhou",
     "logo": "/logos/yuzhou.png",
     "affiliateUrl": "https://wzjc.yuzoucloud.cc/#/?code=wL7YStBa",
-    "coupon": "YUZHOU553",
+    "coupon": "暂无",
     "category": "专线机场",
     "price": "¥8.00/月起（年付¥96）",
-    "traffic": "60 GB ~ 1400 GB",
-    "protocol": "主流协议",
-    "route": "全 IPLC 物理专线",
+    "traffic": "60GB ~ 1400GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Hysteria 2",
+    "route": "全内网 IPLC 物理专线",
     "tag": "轻量专线",
-    "shortDescription": "提供入门级价格的轻量级IPLC/IEPL双专线机场。",
-    "recommendationReason": "价格门槛相对适中，同时囊括了IPLC与IEPL两大顶级专线线路方向，性价比极高。",
-    "coreReason": "IPLC/IEPL双专线线路与入门级价格的完美结合。",
-    "suitableFor": "想体验顶级专线但流量需求不大的用户",
+    "shortDescription": "全内网 IPLC 物理专线，单节点最高 2.5Gbps 冗余带宽。所有节点统一 1.0x 真实倍率，流媒体原生纯净 IP 矩阵，提供高性价比周期订阅与专属独享定制。",
+    "recommendationReason": "全内网 IPLC 物理专线，单节点最高 2.5Gbps 冗余带宽。所有节点统一 1.0x 真实倍率，流媒体原生纯净 IP 矩阵，提供高性价比周期订阅与专属独享定制。 搭载 Shadowsocks / Hysteria 2 协议与 全内网 IPLC 物理专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1400 GB/月 · 含永久买断包，适合 重度下载、多线程并行加速需求者。",
+    "coreReason": "全内网 IPLC 物理专线（在线率 99.95%，骨干平均 30ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "重度下载、多线程并行加速需求者",
     "features": [
-      "IPLC/IEPL双线",
-      "平价门槛",
-      "适合轻量用户"
+      "全内网 IPLC 物理专线架构，单节点最高 2.5Gbps",
+      "全节点统一 x1 真实倍率计费，晚高峰高并发不限速",
+      "不限制在线客户端数量",
+      "支持原生住宅家宽独立独享 IP 定制"
     ],
     "faq": [
       {
@@ -3232,7 +3242,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "宇宙云 YuZhou - 平价轻量IPLC/IEPL专线机场推荐",
-    "seoDescription": "宇宙云(YuZhou)提供14.9元/月的轻量级专线套餐，融合IPLC与IEPL线路，是体验顶级专线网络的平价高性价比选择。",
+    "seoDescription": "宇宙云（YuZhou）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 1400GB/月（含永久买断包），采用 全内网 IPLC 物理专线 与 Shadowsocks / Hysteria 2 协议。全内网 IPLC 物理专线架构，单节点最高 2.5Gbps；全节点统一 x1 真实倍率计费，晚高峰高并发不限速；不限制在线客户端数量。",
     "plans": [
       {
         "id": "plan-1",
@@ -3512,21 +3522,22 @@ export const airports: Airport[] = [
     "slug": "2mao",
     "logo": "/logos/2mao.png",
     "affiliateUrl": "https://waaa.2maoyunaff.cc/#/?code=uHeyKG44",
-    "coupon": "暂无",
+    "coupon": "2mao888",
     "category": "性价比机场",
     "price": "¥8.00/月起（年付¥96）",
-    "traffic": "60 GB ~ 850 GB",
-    "protocol": "主流协议",
+    "traffic": "60GB ~ 850GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan",
     "route": "全 IEPL 物理专线",
     "tag": "多节点选择",
-    "shortDescription": "提供丰富节点与灵活套餐配置的综合型机场。",
-    "recommendationReason": "提供广泛的多节点覆盖和多种套餐选择，聚合了不同线路，非常适合希望比较不同套餐配置的用户。",
-    "coreReason": "其最大的优势在于套餐选择较灵活，节点覆盖广。",
-    "suitableFor": "需要切换多个国家节点或对套餐定制有需求的用户",
+    "shortDescription": "全 IEPL 物理专线出口，趣味猫咪分级梯队与多样化流量套餐设计。晚高峰 4K 秒开，原生住宅 IP 深度解锁主流海外平台，支持各类 Clash 客户端一键配置。",
+    "recommendationReason": "全 IEPL 物理专线出口，趣味猫咪分级梯队与多样化流量套餐设计。晚高峰 4K 秒开，原生住宅 IP 深度解锁主流海外平台，支持各类 Clash 客户端一键配置。 搭载 Shadowsocks / Trojan 协议与 全 IEPL 物理专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/每月额度 · 含永久买断包，可叠加专属优惠码 2mao888，适合 轻度用户、临时翻墙查资料。",
+    "coreReason": "全 IEPL 物理专线（在线率 99.95%，骨干平均 43ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "轻度用户、临时翻墙查资料",
     "features": [
-      "广泛节点覆盖",
-      "高度灵活套餐",
-      "多场景适用"
+      "全 IEPL 物理专线，晚高峰 0.00% 极稳丢包，下行高达 168.30 MB/s",
+      "全节点统一真实 X1 倍率，晚高峰并发不限速",
+      "不限制在线设备数量",
+      "官方自带年付 8折 / 两年付 7折 / 三年付 6折"
     ],
     "faq": [
       {
@@ -3535,7 +3546,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "二猫云 2mao - 节点丰富灵活套餐的性价比机场推荐",
-    "seoDescription": "二猫云(2mao)提供多种灵活套餐与广泛的多节点覆盖，起步约15元/月。聚合多种线路，为您提供丰富的科学上网选择。",
+    "seoDescription": "二猫云（2mao）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 850GB/月（含永久买断包），采用 全 IEPL 物理专线 与 Shadowsocks / Trojan 协议。全 IEPL 物理专线，晚高峰 0.00% 极稳丢包，下行高达 168.30 MB/s；全节点统一真实 X1 倍率，晚高峰并发不限速；不限制在线设备数量。",
     "plans": [
       {
         "id": "plan-1",
@@ -3799,18 +3810,19 @@ export const airports: Airport[] = [
     "coupon": "暂无",
     "category": "性价比机场",
     "price": "¥8.17/月起（年付¥98）",
-    "traffic": "60 GB ~ 1.2 TB",
-    "protocol": "主流协议",
-    "route": "全 IEPL 物理专线",
+    "traffic": "60GB ~ 1200GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Vmess",
+    "route": "全 IEPL 尊享专线",
     "tag": "高流量专线",
-    "shortDescription": "大流量与专线节点相结合的实力派机场。",
-    "recommendationReason": "基础套餐即可提供150GB的充裕流量，并采用优质的专线节点作为核心卖点，综合表现出色。",
-    "coreReason": "专线节点加上150GB的基础大流量，解决流量焦虑。",
-    "suitableFor": "经常观看高清流媒体、下载大文件的专线用户",
+    "shortDescription": "全 IEPL 尊享国际物理专线，极速高带宽保障。不限制设备同时在线数量，全节点 1.0x 真实计费倍率，晚高峰超低丢包，外贸、出海与学术加速首选。",
+    "recommendationReason": "全 IEPL 尊享国际物理专线，极速高带宽保障。不限制设备同时在线数量，全节点 1.0x 真实计费倍率，晚高峰超低丢包，外贸、出海与学术加速首选。 搭载 Shadowsocks / Vmess 协议与 全 IEPL 尊享专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1200 GB/月 · 含永久买断包，适合 小白用户、追求快速配置上手的人群。",
+    "coreReason": "全 IEPL 尊享专线（在线率 99.95%，骨干平均 40ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "小白用户、追求快速配置上手的人群",
     "features": [
-      "大流量配置",
-      "专线节点支撑",
-      "均衡的性价比"
+      "全 IEPL 尊享专线高速流量，单节点最高 2.5Gbps",
+      "全节点 x1 真实倍率，晚高峰并发低延迟通道",
+      "不限制设备同时在线数量",
+      "适配自研客户端，轻松一键快速连接"
     ],
     "faq": [
       {
@@ -3819,7 +3831,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "一翻云 1fly - 高流量大宽带专线机场推荐首选",
-    "seoDescription": "一翻云提供每月25元150GB的大流量专线服务，通过稳定的专线节点为您带来无忧的高清流媒体与大文件下载体验。",
+    "seoDescription": "一翻云（1fly）2026-2027 最新评测：¥8.17/月起（年付¥98），60GB ~ 1200GB/月（含永久买断包），采用 全 IEPL 尊享专线 与 Shadowsocks / Vmess 协议。全 IEPL 尊享专线高速流量，单节点最高 2.5Gbps；全节点 x1 真实倍率，晚高峰并发低延迟通道；不限制设备同时在线数量。",
     "plans": [
       {
         "id": "plan-1",
@@ -4081,21 +4093,22 @@ export const airports: Airport[] = [
     "slug": "edgenova",
     "logo": "/logos/edgenova.png",
     "affiliateUrl": "https://work.edgenovaaff.cc/#/?code=z81zCfw1",
-    "coupon": "暂无",
+    "coupon": "xk808",
     "category": "专线机场",
-    "price": "¥8.17/月起（年付¥98）",
-    "traffic": "120 GB ~ 320 GB",
-    "protocol": "专用客户端支持",
-    "route": "全 IPLC 物理专线",
+    "price": "¥6.53/月起（年付券后¥78.4）",
+    "traffic": "45GB ~ 320GB/月（含100GB永久买断）",
+    "protocol": "Hysteria 2 / Shadowsocks",
+    "route": "全 IPLC 国际专线",
     "tag": "年付型方案",
-    "shortDescription": "主推极低年付价格与专用客户端的IEPL直连机场。",
-    "recommendationReason": "以极具诱惑力的年付型入门价格为亮点，结合IEPL专线直连和易用的专用客户端，适合长期持有的用户。",
-    "coreReason": "年付超低价格搭配高质量IEPL专线。",
-    "suitableFor": "喜欢一次性买断一年的用户、追求客户端易用性的人群",
+    "shortDescription": "全 IPLC 国际物理专线网络，提供高达 2.5Gbps 稳定速率。智能流量均衡分配与多链路动态路由优化，晚高峰稳定秒开，流媒体与 AI 全生态无障碍访问。",
+    "recommendationReason": "全 IPLC 国际物理专线网络，提供高达 2.5Gbps 稳定速率。智能流量均衡分配与多链路动态路由优化，晚高峰稳定秒开，流媒体与 AI 全生态无障碍访问。 搭载 Hysteria 2 / Shadowsocks 协议与 全 IPLC 国际专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 120 GB/月 · 含永久买断包，可叠加专属优惠码 xk808，适合 游戏玩家、对跳 ping 敏感的联机用户。",
+    "coreReason": "全 IPLC 国际专线（在线率 99.95%，骨干平均 25ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "游戏玩家、对跳 ping 敏感的联机用户",
     "features": [
-      "年付极具性价比",
-      "IEPL专线直连",
-      "配备专用客户端"
+      "全 IPLC 专线网络，最高 2.5Gbps 稳定速率",
+      "专属 8 折优惠券：xk808",
+      "原生 IP 线路，轻松解锁 Netflix/Disney+/ChatGPT",
+      "年费小包仅 10 元随时可重置流量"
     ],
     "faq": [
       {
@@ -4104,7 +4117,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "边缘节点 EdgeNova - 高性价比年付IEPL专线机场推荐",
-    "seoDescription": "边缘节点EdgeNova主打年付超低价套餐，约86元/年起。提供IEPL专线直连与易用专用客户端，是长期稳定翻墙的优选。",
+    "seoDescription": "边缘节点（EdgeNova）2026-2027 最新评测：¥6.53/月起（年付券后¥78.4），45GB ~ 320GB/月（含100GB永久买断），采用 全 IPLC 国际专线 与 Hysteria 2 / Shadowsocks 协议。全 IPLC 专线网络，最高 2.5Gbps 稳定速率；专属 8 折优惠券：xk808；原生 IP 线路，轻松解锁 Netflix/Disney+/ChatGPT。",
     "plans": [
       {
         "id": "plan-1",
@@ -4326,19 +4339,22 @@ export const airports: Airport[] = [
     "affiliateUrl": "https://work.kosingaff.com/#/?code=BNsA58Es",
     "coupon": "暂无",
     "category": "专线机场",
-    "price": "¥9/月起",
-    "traffic": "45GB/月",
-    "protocol": "主流协议",
-    "route": "IPLC",
+    "price": "¥8.00/月起（年付¥96）",
+    "traffic": "60GB ~ 1.2TB/月（含50GB永久买断）",
+    "protocol": "Shadowsocks / Trojan",
+    "route": "全 IEPL 国际专线（60+ 顶级骨干节点）",
     "tag": "低价IPLC",
-    "shortDescription": "将昂贵的IPLC线路平民化的极低门槛机场。",
-    "recommendationReason": "基础价格极低（不到10元），却大胆采用了顶级IPLC线路，极大地降低了用户体验IPLC的门槛。",
-    "coreReason": "极低价格与顶级IPLC线路的反差组合。",
-    "suitableFor": "预算不到十元却渴望体验IPLC极致低延迟的用户",
+    "shortDescription": "全线搭载企业级 IEPL 国际内网专线与 60+ 顶级骨干节点，专线直连覆盖港台、日韩、新加坡与美欧核心区域。全节点统一 1.0x 真实倍率扣费，晚高峰超低延迟、全程不限速；多周期订阅享最高 7 折阶梯特惠与重置 9 折特权，深度解锁全平台流媒体与 ChatGPT、TikTok 等主流服务。",
+    "recommendationReason": "全线搭载企业级 IEPL 国际内网专线与 60+ 顶级骨干节点，专线直连覆盖港台、日韩、新加坡与美欧核心区域。全节点统一 1.0x 真实倍率扣费，晚高峰超低延迟、全程不限速；多周期订阅享最高 7 折阶梯特惠与重置 9 折特权，深度解锁全平台流媒体与 ChatGPT、TikTok 等主流服务。 搭载 Shadowsocks / Trojan 协议与 全 IEPL 国际专线 / 60+ 顶级骨干节点（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1.2TB/月 · 含永久买断包，适合 注重隐私安全、商务办公与学术交流。",
+    "coreReason": "全 IEPL 国际专线 / 60+ 顶级骨干节点（在线率 99.98%，骨干平均 33ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "注重隐私安全、商务办公与学术交流",
     "features": [
-      "不到十元门槛",
-      "真IPLC专线",
-      "高性价比轻量级"
+      "全线采用企业级 IEPL 物理内网专线，60+ 顶级核心节点直连",
+      "覆盖香港、台湾、新加坡、日本、美国等核心地区，晚高峰稳定抗抖动",
+      "原生 IP 解锁 Netflix、Disney+、TikTok 及 ChatGPT、Claude 等全套 AI 工具",
+      "多周期超值折扣：季付 95 折、半年付 9 折、年付 85 折、两年付 8 折、三年付 7 折",
+      "流量重置享 9 折特权，特设 50GB 永久有效不限时轻量买断包",
+      "不限制客户端同时在线设备数量，全面支持 Windows、macOS、iOS、Android 全平台"
     ],
     "faq": [
       {
@@ -4347,68 +4363,65 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "可信云机场 - 9元低价IPLC专线机场推荐评测",
-    "seoDescription": "可信云打破IPLC高价壁垒，每月仅需9元即可享受45GB流量的IPLC专线服务。适合预算有限但追求极致低延迟体验的用户。",
+    "seoDescription": "可信云（Kosing）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 1.2TB/月（含50GB永久买断），采用 全 IEPL 国际专线（60+ 顶级骨干节点） 与 Shadowsocks / Trojan 协议。全线采用企业级 IEPL 物理内网专线，60+ 顶级核心节点直连；覆盖香港、台湾、新加坡、日本、美国等核心地区，晚高峰稳定抗抖动；原生 IP 解锁 Netflix、Disney+、TikTok 及 ChatGPT、Claude 等全套 AI 工具。",
     "plans": [
       {
         "id": "plan-1",
-        "name": "可信云 · 年付轻量版",
+        "name": "可信云年费小礼包",
         "category": "周期订阅",
-        "badge": "年度力荐",
-        "intro": "适合轻度日常使用与按年预算控制，年度入门首选。",
-        "price": "96",
+        "badge": "⚡ 特惠精选",
+        "intro": "小包专属，每月 60GB 充沛专线流量，轻度使用折合仅约 ¥8.00/月。",
+        "price": "96.00",
         "period": "年",
-        "priceDetail": "折合约 ¥8.00/月 · 每年稳定自动刷新",
+        "priceDetail": "官网原价 ¥96.00/年（折合约 ¥8.00/月）",
         "traffic": "60 GB",
-        "trafficSubtext": "每30天刷新额度",
+        "trafficSubtext": "每月刷新专线流量",
         "tags": [
-          "IPLC",
-          "不限同时在线设备",
-          "晚高峰不限速"
+          "全 IEPL 物理内网专线，60+ 核心节点",
+          "全节点 1.0x 倍率不限速",
+          "不限制同时在线设备数"
         ],
         "billingCycles": [
           "年付"
         ],
-        "description": "按年支付，流量从购买日起每30天刷新60GB。适合日常轻度浏览、工作查阅与流媒体播放。"
+        "description": "小包专属年度方案，每月 60GB 充沛专线流量，适合日常查阅资料、轻度流媒体与 AI 工具使用。"
       },
       {
         "id": "plan-2",
-        "name": "可信云 · 标准月付版",
+        "name": "可信云月付小包",
         "category": "周期订阅",
-        "badge": "热门主力",
-        "intro": "适合按月付费、每月用量适中的主力日常使用。",
-        "price": "9",
+        "badge": "精选入门",
+        "intro": "月付灵活订阅，60GB/月 IEPL 专线流量，轻度尝鲜首选。",
+        "price": "15.00",
         "period": "月",
-        "priceDetail": "支持月付/季付/半年付/年付",
-        "traffic": "45GB/月",
+        "priceDetail": "官网原价 ¥15.00/月",
+        "traffic": "60 GB",
         "trafficSubtext": "每月流量额度",
         "tags": [
-          "IPLC",
-          "原生IP流媒体解锁",
-          "多设备并发接入"
+          "全 IEPL 专线不限速",
+          "支持 Windows/macOS/iOS/Android",
+          "原生 IP 解锁流媒体与 AI"
         ],
         "billingCycles": [
-          "月付",
-          "季付",
-          "半年付",
-          "年付"
+          "月付"
         ],
-        "description": "每月提供稳定高速专线配额，支持ChatGPT、流媒体原生秒开。"
+        "description": "低门槛月付小包，每月 60GB 流量配置，灵活无负担试水。"
       },
       {
         "id": "plan-3",
-        "name": "可信云 · 大流量尊享版",
+        "name": "基础版 (Basic)",
         "category": "周期订阅",
-        "badge": "海量吞吐",
-        "intro": "面向高频影音、跨境大文件传输与多设备协同办公。",
-        "price": "45",
+        "badge": "热门主力",
+        "intro": "每月 150GB 充沛流量配置，支持长周期最高 7 折与流量重置 9 折特权。",
+        "price": "25.00",
         "period": "月",
-        "priceDetail": "支持灵活周期付费",
-        "traffic": "300 GB",
-        "trafficSubtext": "每月流量额度",
+        "priceDetail": "三年付 7 折折合 ¥17.50/月",
+        "traffic": "150 GB",
+        "trafficSubtext": "每月流量额度 · 重置享 9 折",
         "tags": [
-          "IPLC",
-          "企业级专线大带宽",
-          "全平台极速支持"
+          "季95折/半年9折/年85折/两年8折/三年7折",
+          "流量重置享 9 折特权",
+          "不限制在线设备数量"
         ],
         "billingCycles": [
           "月付",
@@ -4416,28 +4429,100 @@ export const airports: Airport[] = [
           "半年付",
           "年付"
         ],
-        "description": "充沛 300GB 月度大流量，晚高峰超低丢包，满足多设备家庭或工作室高强度使用。"
+        "description": "个人日常主力首选，每月 150GB 专线流量，满足全天候办公、学术研究与高清观影。"
       },
       {
         "id": "plan-4",
-        "name": "可信云 · 不限时备用包",
-        "category": "一次性流量",
-        "badge": "一次性买断",
-        "intro": "流量永不过期，适合作为紧急备用梯子或低频访问。",
-        "price": "120",
-        "period": "次",
-        "priceDetail": "一次购买，永久有效",
-        "traffic": "150 GB",
-        "trafficSubtext": "一次性总额度 (永不过期)",
+        "name": "标准版 (Standard)",
+        "category": "周期订阅",
+        "badge": "办公影音推荐",
+        "intro": "每月 300GB 充沛流量，适合高频跨境办公、4K 视频与多端主力使用。",
+        "price": "50.00",
+        "period": "月",
+        "priceDetail": "三年付 7 折折合 ¥35.00/月",
+        "traffic": "300 GB",
+        "trafficSubtext": "每月流量额度 · 重置享 9 折",
         "tags": [
-          "IPLC",
-          "无月租清零焦虑",
-          "全节点1x真实计费"
+          "全 IEPL 专线低延迟抗抖动",
+          "解锁 Netflix/Disney+/ChatGPT/Claude",
+          "不限速 · 不限设备数量"
+        ],
+        "billingCycles": [
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
+        ],
+        "description": "办公与影音兼顾的中高阶套餐，每月 300GB 流量余裕充足。"
+      },
+      {
+        "id": "plan-5",
+        "name": "专业版 (Pro)",
+        "category": "周期订阅",
+        "badge": "高阶大流量",
+        "intro": "每月 600GB 大容量专线配置，适合团队协同、重度影音与大文件传输。",
+        "price": "100.00",
+        "period": "月",
+        "priceDetail": "三年付 7 折折合 ¥70.00/月",
+        "traffic": "600 GB",
+        "trafficSubtext": "每月流量额度 · 重置享 9 折",
+        "tags": [
+          "60+ 顶级骨干节点直连",
+          "晚高峰大带宽稳定输出",
+          "全平台设备同时在线不限数"
+        ],
+        "billingCycles": [
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
+        ],
+        "description": "面向跨境团队与重度用户的大容量方案，每月 600GB 专线高速流量。"
+      },
+      {
+        "id": "plan-6",
+        "name": "旗舰版 (Ultimate)",
+        "category": "周期订阅",
+        "badge": "极客海量",
+        "intro": "每月 1200GB (1.2TB) 极客级超大容量，高负载全天候狂飙无忧。",
+        "price": "200.00",
+        "period": "月",
+        "priceDetail": "三年付 7 折折合 ¥140.00/月",
+        "traffic": "1.2 TB",
+        "trafficSubtext": "每月流量额度 · 重置享 9 折",
+        "tags": [
+          "每月 1200GB 旗舰大容量",
+          "全节点 1.0x 真实倍率不限速",
+          "7×24 高可用保障"
+        ],
+        "billingCycles": [
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
+        ],
+        "description": "旗舰顶配 1.2TB/月流量方案，专为企业商务与工作室重度并发打造。"
+      },
+      {
+        "id": "plan-7",
+        "name": "可信云轻量不限时",
+        "category": "一次性流量",
+        "badge": "🛡️ 限量买断 · 永不过期",
+        "intro": "一次性付费 ¥50，永久有效 50GB 专线流量，性能规格与月付完全一致。",
+        "price": "50.00",
+        "period": "次",
+        "priceDetail": "官网原价 ¥50.00 一次性买断",
+        "traffic": "50 GB",
+        "trafficSubtext": "永久不限时（限前 1 万名用户）",
+        "tags": [
+          "一次性买断永不过期",
+          "全 IEPL 专线与月付同级规格",
+          "备用防失联极佳选择"
         ],
         "billingCycles": [
           "一次性"
         ],
-        "description": "150GB 永久有效总流量，全专线节点权限开放，不用不扣费，告别到期清零焦虑。"
+        "description": "限量 50GB 永久不限时买断包，一次付费终身有效，适合备用防失联或低频使用。"
       }
     ],
     "plansNotice": {
@@ -4518,19 +4603,22 @@ export const airports: Airport[] = [
     "affiliateUrl": "https://work.speedworldaff.cc/#/?code=wSjLCpIf",
     "coupon": "暂无",
     "category": "性价比机场",
-    "price": "¥25/月起",
-    "traffic": "按套餐而定",
-    "protocol": "官方客户端",
-    "route": "新手优化线路",
+    "price": "¥7.50/月起（年付¥90）",
+    "traffic": "50GB ~ 1.0TB/月",
+    "protocol": "Shadowsocks / VLESS-Reality",
+    "route": "全 IPLC 物理专线网络（峰值 2.5Gbps）",
     "tag": "新手友好",
-    "shortDescription": "自带官方客户端，专为小白和新手量身优化的机场。",
-    "recommendationReason": "提供一键连接的官方客户端和偏向新手使用的产品定位，无需复杂的软件配置，极度适合刚开始接触机场服务的用户。",
-    "coreReason": "官方专属客户端加持，带来极致的新手友好体验。",
-    "suitableFor": "小白用户、不愿意折腾第三方代理软件的用户",
+    "shortDescription": "全线搭载旗舰级 IPLC 国际高速物理专线，提供最高 2.5Gbps 极致稳定速率。所有节点统一 1.0x 真实计费倍率，晚高峰时段稳定不降速；覆盖从体验试用、限时年付、极速版、超速版到 1.0TB 跃迁版全方案，原生 IP 轻松解锁 Netflix、Disney+、ChatGPT 与 TikTok。",
+    "recommendationReason": "全线搭载旗舰级 IPLC 国际高速物理专线，提供最高 2.5Gbps 极致稳定速率。所有节点统一 1.0x 真实计费倍率，晚高峰时段稳定不降速；覆盖从体验试用、限时年付、极速版、超速版到 1.0TB 跃迁版全方案，原生 IP 轻松解锁 Netflix、Disney+、ChatGPT 与 TikTok。 搭载 Shadowsocks / VLESS-Reality 协议与 全 IPLC 物理专线网络 / 峰值最高 2.5Gbps（8K 极速秒开（峰值最高 2.5Gbps）），起步 50 GB/月 · 最高 1.0TB/月，适合 追求大带宽下载与日常 4K 流畅体验的用户。",
+    "coreReason": "全 IPLC 物理专线网络 / 峰值最高 2.5Gbps（在线率 99.98%，骨干平均 31ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "追求大带宽下载与日常 4K 流畅体验的用户",
     "features": [
-      "一键连接客户端",
-      "免繁琐配置",
-      "新手专属优化"
+      "全线搭载 IPLC 国际高速专线网络，单节点峰值最高 2.5Gbps 稳定速率",
+      "所有节点统一 1.0x 真实倍率扣费，晚高峰时段绝不降速",
+      "原生 IP 线路，轻松解锁 Netflix、Disney+、YouTube 4K 及 ChatGPT、TikTok",
+      "提供超值年付仅需 ¥90.00/年（折合约 ¥7.50/月），并支持 10 元流量重置包",
+      "覆盖月度 50G、70G、130G、260G、550G 至 1000G (1.0TB) 全阶梯方案",
+      "不限制客户端同时在线设备数量，电脑、手机、平板与路由器全端畅连"
     ],
     "faq": [
       {
@@ -4539,68 +4627,65 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "速界 SuJie - 官方客户端一键连接新手友好机场推荐",
-    "seoDescription": "速界(SuJie)专为新手打造，提供简单易用的官方客户端，免去繁琐配置。25元起步，是小白用户科学上网的极佳入门选择。",
+    "seoDescription": "速界（SuJie）2026-2027 最新评测：¥7.50/月起（年付¥90），50GB ~ 1.0TB/月，采用 全 IPLC 物理专线网络（峰值 2.5Gbps） 与 Shadowsocks / VLESS-Reality 协议。全线搭载 IPLC 国际高速专线网络，单节点峰值最高 2.5Gbps 稳定速率；所有节点统一 1.0x 真实倍率扣费，晚高峰时段绝不降速；原生 IP 线路，轻松解锁 Netflix、Disney+、YouTube 4K 及 ChatGPT、TikTok。",
     "plans": [
       {
         "id": "plan-1",
-        "name": "速界 · 年付轻量版",
+        "name": "单月试用 15 元",
         "category": "周期订阅",
-        "badge": "年度力荐",
-        "intro": "适合轻度日常使用与按年预算控制，年度入门首选。",
-        "price": "96",
-        "period": "年",
-        "priceDetail": "折合约 ¥8.00/月 · 每年稳定自动刷新",
-        "traffic": "60 GB",
-        "trafficSubtext": "每30天刷新额度",
+        "badge": "🍃 主推体验",
+        "intro": "限时体验月付小包，低门槛尝鲜，每月 50GB 高速专线流量。",
+        "price": "15.00",
+        "period": "月",
+        "priceDetail": "官网原价 ¥15.00/月",
+        "traffic": "50 GB",
+        "trafficSubtext": "每月高速流量 · 1.0x 倍率",
         "tags": [
-          "新手优化线路",
-          "不限同时在线设备",
-          "晚高峰不限速"
+          "单节点峰值最高 2.5Gbps",
+          "全节点统一 1x 真实倍率",
+          "不限制在线设备数量"
         ],
         "billingCycles": [
-          "年付"
+          "月付"
         ],
-        "description": "按年支付，流量从购买日起每30天刷新60GB。适合日常轻度浏览、工作查阅与流媒体播放。"
+        "description": "低门槛尝鲜月付方案，提供 50GB 全 IPLC 专线高速流量，适合新手体验测速。"
       },
       {
         "id": "plan-2",
-        "name": "速界 · 标准月付版",
+        "name": "限时年付",
         "category": "周期订阅",
-        "badge": "热门主力",
-        "intro": "适合按月付费、每月用量适中的主力日常使用。",
-        "price": "25",
-        "period": "月",
-        "priceDetail": "支持月付/季付/半年付/年付",
-        "traffic": "按套餐而定",
-        "trafficSubtext": "每月流量额度",
+        "badge": "⚡ 热门年付力荐",
+        "intro": "限时特惠年付方案，每月 70GB 高速流量，折合约 ¥7.50/月。",
+        "price": "90.00",
+        "period": "年",
+        "priceDetail": "官网原价 ¥90.00/年（约 ¥7.50/月）",
+        "traffic": "70 GB",
+        "trafficSubtext": "每月高速流量 · 高峰不降速",
         "tags": [
-          "新手优化线路",
-          "原生IP流媒体解锁",
-          "多设备并发接入"
+          "年费仅 ¥90，月均 ¥7.50",
+          "支持 10 元流量重置包",
+          "晚高峰稳定不降速"
         ],
         "billingCycles": [
-          "月付",
-          "季付",
-          "半年付",
           "年付"
         ],
-        "description": "每月提供稳定高速专线配额，支持ChatGPT、流媒体原生秒开。"
+        "description": "高性价比限时年付方案，每月 70GB IPLC 专线流量，日常浏览与 AI 对话绰绰有余。"
       },
       {
         "id": "plan-3",
-        "name": "速界 · 大流量尊享版",
+        "name": "极速版",
         "category": "周期订阅",
-        "badge": "海量吞吐",
-        "intro": "面向高频影音、跨境大文件传输与多设备协同办公。",
-        "price": "45",
+        "badge": "🚀 日常主力",
+        "intro": "每月 130GB 专线高速流量，支持月/季/半年/年付，主力日常首选。",
+        "price": "25.00",
         "period": "月",
-        "priceDetail": "支持灵活周期付费",
-        "traffic": "300 GB",
-        "trafficSubtext": "每月流量额度",
+        "priceDetail": "官网原价 ¥25.00/月",
+        "traffic": "130 GB",
+        "trafficSubtext": "每月高速流量 · 1.0x 倍率",
         "tags": [
-          "新手优化线路",
-          "企业级专线大带宽",
-          "全平台极速支持"
+          "单节点最高 2.5Gbps",
+          "原生 IP 解锁 Netflix/Disney+/ChatGPT",
+          "电脑/手机/路由器全端畅连"
         ],
         "billingCycles": [
           "月付",
@@ -4608,28 +4693,79 @@ export const airports: Airport[] = [
           "半年付",
           "年付"
         ],
-        "description": "充沛 300GB 月度大流量，晚高峰超低丢包，满足多设备家庭或工作室高强度使用。"
+        "description": "日常主力推荐方案，130GB/月流量配合 2.5Gbps 峰值通道，流畅观看 4K 流媒体。"
       },
       {
         "id": "plan-4",
-        "name": "速界 · 不限时备用包",
-        "category": "一次性流量",
-        "badge": "一次性买断",
-        "intro": "流量永不过期，适合作为紧急备用梯子或低频访问。",
-        "price": "120",
-        "period": "次",
-        "priceDetail": "一次购买，永久有效",
-        "traffic": "150 GB",
-        "trafficSubtext": "一次性总额度 (永不过期)",
+        "name": "超速版",
+        "category": "周期订阅",
+        "badge": "⚡ 进阶优选",
+        "intro": "每月 260GB 充沛专线配额，适合中度高频影音与跨境办公人群。",
+        "price": "50.00",
+        "period": "月",
+        "priceDetail": "官网原价 ¥50.00/月",
+        "traffic": "260 GB",
+        "trafficSubtext": "每月高速流量 · 高峰不降速",
         "tags": [
-          "新手优化线路",
-          "无月租清零焦虑",
-          "全节点1x真实计费"
+          "每月 260GB 充沛配额",
+          "VLESS-Reality + SS 双协议",
+          "不限制同时在线设备"
         ],
         "billingCycles": [
-          "一次性"
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
         ],
-        "description": "150GB 永久有效总流量，全专线节点权限开放，不用不扣费，告别到期清零焦虑。"
+        "description": "中度高频用户进阶优选，260GB/月大带宽稳定畅用。"
+      },
+      {
+        "id": "plan-5",
+        "name": "光速版",
+        "category": "周期订阅",
+        "badge": "🌟 高阶大流量",
+        "intro": "每月 550GB 大容量专线流量，影视发烧友与大带宽下载首选。",
+        "price": "99.00",
+        "period": "月",
+        "priceDetail": "官网原价 ¥99.00/月",
+        "traffic": "550 GB",
+        "trafficSubtext": "每月高速流量 · 1.0x 倍率",
+        "tags": [
+          "单节点峰值 2.5Gbps",
+          "4K/YouTube 秒开无压力",
+          "全平台多设备共享"
+        ],
+        "billingCycles": [
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
+        ],
+        "description": "面向重度影音与大文件下载用户，每月 550GB 高速专线流量。"
+      },
+      {
+        "id": "plan-6",
+        "name": "跃迁版",
+        "category": "周期订阅",
+        "badge": "🌌 极客海量旗舰",
+        "intro": "每月 1.0TB (1000GB) 旗舰超大带宽，满足工作室及极限高负载需求。",
+        "price": "200.00",
+        "period": "月",
+        "priceDetail": "官网原价 ¥200.00/月",
+        "traffic": "1.0 TB",
+        "trafficSubtext": "每月 1000GB 旗舰带宽",
+        "tags": [
+          "1.0TB 旗舰大容量",
+          "全节点 1.0x 真实计费倍率",
+          "晚高峰高速稳定输出"
+        ],
+        "billingCycles": [
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
+        ],
+        "description": "旗舰海量大带宽套餐，每月 1000GB 全专线不限速通道。"
       }
     ],
     "plansNotice": {
@@ -4710,19 +4846,22 @@ export const airports: Airport[] = [
     "affiliateUrl": "https://work.kuailicloud.cc/#/?code=gVGJa0Mp",
     "coupon": "暂无",
     "category": "专线机场",
-    "price": "¥10/月起（年付折算）",
-    "traffic": "30GB/月",
-    "protocol": "自研客户端",
-    "route": "IEPL专线",
+    "price": "¥10.00/月起（年付¥120）",
+    "traffic": "30GB ~ 1.0TB/月",
+    "protocol": "Shadowsocks / Trojan",
+    "route": "全 IEPL 国际高速物理专线 / 智能择优路由",
     "tag": "自研轻量专线",
-    "shortDescription": "结合自研客户端与IEPL专线的轻量级年付优选。",
-    "recommendationReason": "采用了高质量的IEPL专线，并配合低门槛的年付折算价格与自研客户端，轻巧而强大。",
-    "coreReason": "IEPL专线与低门槛年付结合的轻量化设计。",
-    "suitableFor": "需要长期备用、偶尔使用海外网络的用户",
+    "shortDescription": "全线搭载旗舰级 IEPL 国际高速物理专线，智能路由自动择优，单节点峰值最高可达 2.5Gbps。全节点统一 1.0x 真实倍率扣费，晚高峰超低延迟、稳定不降速；覆盖森林小包、月狸尝鲜、灵狸进阶到天狸顶配 1.0TB 全阶梯，原生 IP 深度解锁 Netflix、Disney+、ChatGPT 及 TikTok。",
+    "recommendationReason": "全线搭载旗舰级 IEPL 国际高速物理专线，智能路由自动择优，单节点峰值最高可达 2.5Gbps。全节点统一 1.0x 真实倍率扣费，晚高峰超低延迟、稳定不降速；覆盖森林小包、月狸尝鲜、灵狸进阶到天狸顶配 1.0TB 全阶梯，原生 IP 深度解锁 Netflix、Disney+、ChatGPT 及 TikTok。 搭载 Shadowsocks / Trojan 协议与 全 IEPL 国际高速物理专线 / 智能择优路由（8K 极速秒开（峰值最高 2.5Gbps）），起步 50 GB/月 · 最高 1.0TB/月，适合 学生党、备用防失联、轻度浏览海外资讯。",
+    "coreReason": "全 IEPL 国际高速物理专线 / 智能择优路由（在线率 99.98%，骨干平均 42ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "学生党、备用防失联、轻度浏览海外资讯",
     "features": [
-      "年付折算低价",
-      "IEPL稳定保障",
-      "自研便捷客户端"
+      "全线采用旗舰级 IEPL 物理专线，单节点峰值最高至 2.5Gbps 极致大带宽",
+      "智能路由自动择优调度，全节点统一 1x 真实计费倍率，晚高峰稳定顺滑不降速",
+      "原生 IP 纯净线路，轻松解锁 Netflix、Disney+、YouTube 4K 及 ChatGPT、TikTok",
+      "多周期超值优惠体系：支持季付、半年付、年付 85 折、两年付 7 折阶梯特惠",
+      "阶梯流量体系：覆盖 30G、50G、100G、250G、500G 至 1000G (1.0TB) 满足不同用量",
+      "多设备不限量同时在线，全面支持电脑、手机、平板与路由器全端畅连"
     ],
     "faq": [
       {
@@ -4731,68 +4870,65 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "快狸 KuaiLi - 轻量级IEPL年付低价机场推荐",
-    "seoDescription": "快狸(KuaiLi)提供折算约10元/月的IEPL轻量专线服务，配备自研客户端，是预算有限或寻找高质量备用机场的完美选择。",
+    "seoDescription": "快狸（KuaiLi）2026-2027 最新评测：¥10.00/月起（年付¥120），30GB ~ 1.0TB/月，采用 全 IEPL 国际高速物理专线 / 智能择优路由 与 Shadowsocks / Trojan 协议。全线采用旗舰级 IEPL 物理专线，单节点峰值最高至 2.5Gbps 极致大带宽；智能路由自动择优调度，全节点统一 1x 真实计费倍率，晚高峰稳定顺滑不降速；原生 IP 纯净线路，轻松解锁 Netflix、Disney+、YouTube 4K 及 ChatGPT、TikTok。",
     "plans": [
       {
         "id": "plan-1",
-        "name": "快狸 · 年付轻量版",
+        "name": "森狸年付小套餐",
         "category": "周期订阅",
-        "badge": "年度力荐",
-        "intro": "适合轻度日常使用与按年预算控制，年度入门首选。",
-        "price": "96",
+        "badge": "🌲 年付主推",
+        "intro": "每月 30GB 高速流量，每 30 天自动刷新，年付折合仅 ¥10.00/月。",
+        "price": "120.00",
         "period": "年",
-        "priceDetail": "折合约 ¥8.00/月 · 每年稳定自动刷新",
-        "traffic": "60 GB",
-        "trafficSubtext": "每30天刷新额度",
+        "priceDetail": "官网原价 ¥120.00/年（折合约 ¥10.00/月）",
+        "traffic": "30 GB",
+        "trafficSubtext": "每30天自动刷新 · 1.0x 倍率",
         "tags": [
-          "IEPL专线",
-          "不限同时在线设备",
-          "晚高峰不限速"
+          "全 IEPL 物理专线，峰值至 2.5Gbps",
+          "晚高峰稳定顺滑不降速",
+          "不限制同时在线设备"
         ],
         "billingCycles": [
           "年付"
         ],
-        "description": "按年支付，流量从购买日起每30天刷新60GB。适合日常轻度浏览、工作查阅与流媒体播放。"
+        "description": "适合学生党、轻量浏览与备用防失联的年付入门小包。"
       },
       {
         "id": "plan-2",
-        "name": "快狸 · 标准月付版",
+        "name": "月狸月付小套餐",
         "category": "周期订阅",
-        "badge": "热门主力",
-        "intro": "适合按月付费、每月用量适中的主力日常使用。",
-        "price": "10",
+        "badge": "🌙 精选尝鲜",
+        "intro": "轻量月付尝鲜首选，每月 50GB 全 IEPL 专线高速流量。",
+        "price": "15.00",
         "period": "月",
-        "priceDetail": "支持月付/季付/半年付/年付",
-        "traffic": "30GB/月",
-        "trafficSubtext": "每月流量额度",
+        "priceDetail": "官网原价 ¥15.00/月",
+        "traffic": "50 GB",
+        "trafficSubtext": "每30天自动刷新 · 1.0x 倍率",
         "tags": [
-          "IEPL专线",
-          "原生IP流媒体解锁",
-          "多设备并发接入"
+          "单节点峰值至 2.5Gbps",
+          "智能路由自动择优",
+          "支持多设备同时在线"
         ],
         "billingCycles": [
-          "月付",
-          "季付",
-          "半年付",
-          "年付"
+          "月付"
         ],
-        "description": "每月提供稳定高速专线配额，支持ChatGPT、流媒体原生秒开。"
+        "description": "月付 ¥15 低门槛尝鲜套餐，适合短期体验与轻度访问海外资讯。"
       },
       {
         "id": "plan-3",
-        "name": "快狸 · 大流量尊享版",
+        "name": "小狸基础版",
         "category": "周期订阅",
-        "badge": "海量吞吐",
-        "intro": "面向高频影音、跨境大文件传输与多设备协同办公。",
-        "price": "45",
+        "badge": "🦊 热门主力",
+        "intro": "每月 100GB 高速流量，支持季/半年及年付 85 折、两年付 7 折特惠。",
+        "price": "22.00",
         "period": "月",
-        "priceDetail": "支持灵活周期付费",
-        "traffic": "300 GB",
-        "trafficSubtext": "每月流量额度",
+        "priceDetail": "支持年付 85 折 / 两年付 7 折",
+        "traffic": "100 GB",
+        "trafficSubtext": "每30天自动刷新 · 1.0x 倍率",
         "tags": [
-          "IEPL专线",
-          "企业级专线大带宽",
-          "全平台极速支持"
+          "年付85折 / 两年付7折阶梯优惠",
+          "解锁 Netflix/Disney+/YouTube 4K/ChatGPT",
+          "全端支持电脑/手机/路由器"
         ],
         "billingCycles": [
           "月付",
@@ -4800,28 +4936,79 @@ export const airports: Airport[] = [
           "半年付",
           "年付"
         ],
-        "description": "充沛 300GB 月度大流量，晚高峰超低丢包，满足多设备家庭或工作室高强度使用。"
+        "description": "个人日常主力推荐，每月 100GB 充沛 IEPL 专线流量。"
       },
       {
         "id": "plan-4",
-        "name": "快狸 · 不限时备用包",
-        "category": "一次性流量",
-        "badge": "一次性买断",
-        "intro": "流量永不过期，适合作为紧急备用梯子或低频访问。",
-        "price": "120",
-        "period": "次",
-        "priceDetail": "一次购买，永久有效",
-        "traffic": "150 GB",
-        "trafficSubtext": "一次性总额度 (永不过期)",
+        "name": "灵狸标准版",
+        "category": "周期订阅",
+        "badge": "⚡ 进阶优选",
+        "intro": "每月 250GB 高速流量，兼顾 4K 追剧、AI 科研与跨境办公。",
+        "price": "35.00",
+        "period": "月",
+        "priceDetail": "支持年付 85 折 / 两年付 7 折",
+        "traffic": "250 GB",
+        "trafficSubtext": "每30天自动刷新 · 1.0x 倍率",
         "tags": [
-          "IEPL专线",
-          "无月租清零焦虑",
-          "全节点1x真实计费"
+          "单节点峰值至 2.5Gbps",
+          "全节点 1x 真实倍率不虚标",
+          "多设备不限量同时在线"
         ],
         "billingCycles": [
-          "一次性"
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
         ],
-        "description": "150GB 永久有效总流量，全专线节点权限开放，不用不扣费，告别到期清零焦虑。"
+        "description": "中重度用户高性价比首选，每月 250GB 专线高速通道。"
+      },
+      {
+        "id": "plan-5",
+        "name": "夜狸强化版",
+        "category": "周期订阅",
+        "badge": "🦉 高阶大流量",
+        "intro": "每月 500GB 大容量高速流量，晚高峰高并发下载不卡顿。",
+        "price": "95.00",
+        "period": "月",
+        "priceDetail": "支持年付 85 折 / 两年付 7 折",
+        "traffic": "500 GB",
+        "trafficSubtext": "每30天自动刷新 · 1.0x 倍率",
+        "tags": [
+          "全 IEPL 物理专线保障",
+          "原生纯净 IP 深度解锁 TikTok/ChatGPT",
+          "全平台多端通用"
+        ],
+        "billingCycles": [
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
+        ],
+        "description": "大流量影音与工作室协同方案，每月 500GB 专线高速流量。"
+      },
+      {
+        "id": "plan-6",
+        "name": "天狸顶配版",
+        "category": "周期订阅",
+        "badge": "🌌 极客海量旗舰",
+        "intro": "每月 1000GB (1.0TB) 旗舰顶配带宽，全节点 1x 倍率不限速。",
+        "price": "180.00",
+        "period": "月",
+        "priceDetail": "每月 1000GB 旗舰顶配带宽",
+        "traffic": "1.0 TB",
+        "trafficSubtext": "每30天自动刷新 · 1.0x 倍率",
+        "tags": [
+          "1.0TB 超大月度流量",
+          "峰值至 2.5Gbps 大带宽",
+          "不限制在线设备数量"
+        ],
+        "billingCycles": [
+          "月付",
+          "季付",
+          "半年付",
+          "年付"
+        ],
+        "description": "极客与团队旗舰方案，每月 1TB 满血专线流量支持全平台设备并发。"
       }
     ],
     "plansNotice": {
@@ -4900,21 +5087,22 @@ export const airports: Airport[] = [
     "slug": "fei-v",
     "logo": "/logos/fei-v.png",
     "affiliateUrl": "https://varnexa.flyvaff.com/#/?code=UoU2Izm5",
-    "coupon": "feiv",
+    "coupon": "暂无",
     "category": "性价比机场",
     "price": "¥8.25/月起（年付¥99）",
-    "traffic": "65GB~800GB/月",
-    "protocol": "Trojan / V2Ray",
-    "route": "BGP 优质高速专线",
+    "traffic": "65GB ~ 1800GB/月（含永久买断包）",
+    "protocol": "Hysteria 2 / VLESS-Reality / Shadowsocks",
+    "route": "BGP 优质高速入口 / IEPL / IPLC 专线",
     "tag": "超低价方案",
-    "shortDescription": "突破底价提供不限时套餐选项的超低门槛机场。",
-    "recommendationReason": "2026综合天梯榜第6名。全景配套 9 款套餐档案，提供轻量年付、四档会员周期方案、单次流量包及独享专线。",
-    "coreReason": "千兆 BGP 多线融合调度 + 专线级出口架构，全程不限速，统一 1.0x 计费倍率。",
-    "suitableFor": "偶尔翻墙、极度控制预算的用户",
+    "shortDescription": "为极速跨境与重度生产力而生，全节点 BGP 自动容灾调度。覆盖香港、日本、新加坡及美欧核心骨干机房，流媒体全量解锁，支持独享专线定制业务。",
+    "recommendationReason": "为极速跨境与重度生产力而生，全节点 BGP 自动容灾调度。覆盖香港、日本、新加坡及美欧核心骨干机房，流媒体全量解锁，支持独享专线定制业务。 搭载 Hysteria 2 / VLESS-Reality / Shadowsocks 协议与 BGP 优质高速入口 / IEPL / IPLC 专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 65 GB/每月额度 · 最高 1800 GB/月 · 含永久买断包，适合 海外网游玩家、网络环境较差需要高穿透力的用户。",
+    "coreReason": "BGP 优质高速入口 / IEPL / IPLC 专线（在线率 99.95%，骨干平均 24ms 电竞超低延迟，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "海外网游玩家、网络环境较差需要高穿透力的用户",
     "features": [
-      "不到5元起步",
-      "提供不限时计费",
-      "主流Trojan协议"
+      "千兆 BGP 多线融合调度 + IEPL/IPLC 跨境专线",
+      "全节点统一 1.0x 计费倍率，全程不限速",
+      "不限制在线设备数量",
+      "提供独享原生公网 IP 黄金专线定制（防封控）"
     ],
     "faq": [
       {
@@ -4923,7 +5111,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "飞V机场 - 4.9元超低价不限时套餐性价比机场推荐",
-    "seoDescription": "飞V机场提供低至4.9元的超低起步价，更推出不限时流量套餐。采用Trojan/V2Ray协议优化，为您提供极致省钱的翻墙方案。",
+    "seoDescription": "飞V（Fei V）2026-2027 最新评测：¥8.25/月起（年付¥99），65GB ~ 1800GB/月（含永久买断包），采用 BGP 优质高速入口 / IEPL / IPLC 专线 与 Hysteria 2 / VLESS-Reality / Shadowsocks 协议。千兆 BGP 多线融合调度 + IEPL/IPLC 跨境专线；全节点统一 1.0x 计费倍率，全程不限速；不限制在线设备数量。",
     "plans": [
       {
         "id": "plan-1",
@@ -5208,21 +5396,22 @@ export const airports: Airport[] = [
     "slug": "laddercloud",
     "logo": "/logos/laddercloud.png",
     "affiliateUrl": "https://varnexa.ladderaff.com/#/?code=kuE4kqxo",
-    "coupon": "ladder",
+    "coupon": "暂无",
     "category": "优质中转",
     "price": "¥7.42/月起（年付¥89）",
-    "traffic": "60GB~850GB/月",
-    "protocol": "主流协议",
-    "route": "BGP 优质高速专线",
+    "traffic": "60GB ~ 1600GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan",
+    "route": "BGP 三网智能优化 + 核心骨干 IEPL 专线",
     "tag": "大流量中转",
-    "shortDescription": "提供海量流量选择范围的优质中转/专线混合机场。",
-    "recommendationReason": "2026综合天梯榜第7名。天梯随行年付搭配初阶至顶阶周期订阅，单列三档不限时买断包与云端独享专线。",
-    "coreReason": "海量多国节点覆盖（港台日新美韩澳等20+地区），晚高峰丢包 2.3%，ChatGPT/4K 秒开。",
-    "suitableFor": "资源下载狂人、4K/8K视频爱好者、多设备合租用户",
+    "shortDescription": "新一代高速 IEPL 内网专线网络，智能动态优选全球超低延迟路由。晚高峰高并发吞吐保障，流媒体 4K/8K 与海外主流平台全解锁，跨平台客户端全面适配。",
+    "recommendationReason": "新一代高速 IEPL 内网专线网络，智能动态优选全球超低延迟路由。晚高峰高并发吞吐保障，流媒体 4K/8K 与海外主流平台全解锁，跨平台客户端全面适配。 搭载 Shadowsocks / Trojan 协议与 BGP 三网智能优化 + 核心骨干 IEPL 专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/每月自动刷新 · 最高 1600 GB/月 · 含永久买断包，适合 学生党、预算有限、追求极高性价比的日常用户。",
+    "coreReason": "BGP 三网智能优化 + 核心骨干 IEPL 专线（在线率 99.95%，骨干平均 42ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "学生党、预算有限、追求极高性价比的日常用户",
     "features": [
-      "弹性海量流量",
-      "中转专线结合",
-      "高带宽上限"
+      "核心骨干网 IEPL 专线集群 + SLA 连通性保障",
+      "全网统一 1.0x 真实计费倍率，无恶性翻倍",
+      "不限制同时在线设备数量",
+      "支持 4K/8K 视频秒开及商业级 AI 平台深度适配"
     ],
     "faq": [
       {
@@ -5231,7 +5420,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "梯子云 LadderCloud - 500GB大流量优质中转机场推荐",
-    "seoDescription": "梯子云为您提供100GB至500GB弹性海量流量套餐，结合优化中转与专线架构，十几元起步，完美满足您的重度下载与流媒体需求。",
+    "seoDescription": "梯子云（LadderCloud）2026-2027 最新评测：¥7.42/月起（年付¥89），60GB ~ 1600GB/月（含永久买断包），采用 BGP 三网智能优化 + 核心骨干 IEPL 专线 与 Shadowsocks / Trojan 协议。核心骨干网 IEPL 专线集群 + SLA 连通性保障；全网统一 1.0x 真实计费倍率，无恶性翻倍；不限制同时在线设备数量。",
     "plans": [
       {
         "id": "plan-1",
@@ -5512,21 +5701,22 @@ export const airports: Airport[] = [
     "slug": "wavenet",
     "logo": "/logos/wavenet.svg",
     "affiliateUrl": "https://varnexa.wavenetaff.com/#/?code=oU77JXen",
-    "coupon": "wavenet",
+    "coupon": "暂无",
     "category": "性价比机场",
     "price": "¥9.92/月起（年付¥119）",
-    "traffic": "80GB~2.0TB/月",
-    "protocol": "VLESS",
-    "route": "BGP 优质高速专线",
+    "traffic": "80GB ~ 2000GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / VLESS-Reality",
+    "route": "全 IPLC 物理专线 / BGP 多线融合调度",
     "tag": "高流量方案",
-    "shortDescription": "结合自研客户端与VLESS协议的高流量优化机场。",
-    "recommendationReason": "2026综合天梯榜第8名。采用直观用量层级，年付标准搭配入门至商业级方案、三档一次性流量包与独享私人专线。",
-    "coreReason": "BGP 三网智能优化 + 纯专线出口，节点统一 1.0x 流量倍率，适合高吞吐与长时间在线用户。",
-    "suitableFor": "追求流量与客户端易用性平衡的用户",
+    "shortDescription": "企业级高可用架构，全自建 IPLC 国际专线与高端中继网络。严控单节点在线负载与峰值冗余，晚高峰 0 丢包体验，提供高性价比周期订阅与永不过期买断包。",
+    "recommendationReason": "企业级高可用架构，全自建 IPLC 国际专线与高端中继网络。严控单节点在线负载与峰值冗余，晚高峰 0 丢包体验，提供高性价比周期订阅与永不过期买断包。 搭载 Shadowsocks / VLESS-Reality 协议与 全 IPLC 物理专线 / BGP 多线融合调度（8K 极速秒开（峰值最高 2.5Gbps）），起步 80 GB/每30天刷新 · 最高 2000 GB/月 · 含永久买断包，适合 海外社媒运营、TikTok 运营、跨境卖家。",
+    "coreReason": "全 IPLC 物理专线 / BGP 多线融合调度（在线率 99.95%，骨干平均 33ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "海外社媒运营、TikTok 运营、跨境卖家",
     "features": [
-      "150GB高流量",
-      "自研优化线路",
-      "VLESS先进协议"
+      "全 IPLC 物理专线低延迟，单节点最高 2.5Gbps",
+      "全节点统一 1.0x 倍率真实计费，不设峰值限速",
+      "不限制同时在线设备数量",
+      "提供独立 IP 买断包与独享私人专线"
     ],
     "faq": [
       {
@@ -5535,7 +5725,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "浪网 WaveNet - VLESS高流量优化自研机场推荐",
-    "seoDescription": "浪网WaveNet采用先进VLESS协议与自研客户端优化线路，每月30元起提供150GB大流量，是追求速度与易用性平衡的优质选择。",
+    "seoDescription": "浪网（WaveNet）2026-2027 最新评测：¥9.92/月起（年付¥119），80GB ~ 2000GB/月（含永久买断包），采用 全 IPLC 物理专线 / BGP 多线融合调度 与 Shadowsocks / VLESS-Reality 协议。全 IPLC 物理专线低延迟，单节点最高 2.5Gbps；全节点统一 1.0x 倍率真实计费，不设峰值限速；不限制同时在线设备数量。",
     "plans": [
       {
         "id": "plan-1",
@@ -5824,18 +6014,19 @@ export const airports: Airport[] = [
     "coupon": "wsj888",
     "category": "性价比机场",
     "price": "¥8.25/月起（年付¥99）",
-    "traffic": "70GB~1500GB/月",
-    "protocol": "Trojan",
-    "route": "BGP 智能多网专线",
+    "traffic": "70GB ~ 1500GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan / Vmess",
+    "route": "BGP 智能多网专线 / 穿云 IPLC 专线",
     "tag": "均衡型套餐",
-    "shortDescription": "提供价格与流量完美平衡的均衡型机场。",
-    "recommendationReason": "2026综合天梯榜第5名。穿云年付仅¥99/年，结合拂风月付与不限时轻享包，由轻量学习延伸至大容量用量。",
-    "coreReason": "BGP 智能三网调度 + 专线出口，晚高峰平均延迟 48.6ms，全流媒体与 TikTok 深度解锁。",
-    "suitableFor": "追求实用主义、需要清晰套餐配置的用户",
+    "shortDescription": "深度优化电信、联通、移动三网穿云专线，单节点最高 2.5Gbps 物理峰值。全节点不限速，全平台流媒体与 AI 工具极速解锁，配置极简即开即用。",
+    "recommendationReason": "深度优化电信、联通、移动三网穿云专线，单节点最高 2.5Gbps 物理峰值。全节点不限速，全平台流媒体与 AI 工具极速解锁，配置极简即开即用。 搭载 Shadowsocks / Trojan / Vmess 协议与 BGP 智能多网专线 / 穿云 IPLC 专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 70 GB/每30天额度 · 最高 1500 GB/月 · 含永久买断包，可叠加专属优惠码 wsj888，适合 喜欢轻巧灵动体验、经常切换不同地区节点的用户。",
+    "coreReason": "BGP 智能多网专线 / 穿云 IPLC 专线（在线率 99.95%，骨干平均 25ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "喜欢轻巧灵动体验、经常切换不同地区节点的用户",
     "features": [
-      "配置清晰",
-      "100GB均衡起步",
-      "Trojan安全协议"
+      "BGP 智能多网专线 + 穿云物理 IPLC 专线通道",
+      "单节点峰值高达 2.5Gbps，全节点 1.0x 计费不虚标",
+      "全场 8 折专属优惠码 wsj888",
+      "不限设备同时连接，SS 协议高兼容性"
     ],
     "faq": [
       {
@@ -5844,7 +6035,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "灵动云 - 20元均衡型优化节点机场推荐",
-    "seoDescription": "灵动云提供20元/月的均衡型优化节点套餐，包含100GB流量。采用Trojan协议，是追求价格与实用性平衡用户的明智之选。",
+    "seoDescription": "灵动云（LingDong）2026-2027 最新评测：¥8.25/月起（年付¥99），70GB ~ 1500GB/月（含永久买断包），采用 BGP 智能多网专线 / 穿云 IPLC 专线 与 Shadowsocks / Trojan / Vmess 协议。BGP 智能多网专线 + 穿云物理 IPLC 专线通道；单节点峰值高达 2.5Gbps，全节点 1.0x 计费不虚标；全场 8 折专属优惠码 wsj888。",
     "plans": [
       {
         "id": "plan-1",
@@ -6065,21 +6256,22 @@ export const airports: Airport[] = [
     "slug": "stardream",
     "logo": "/logos/stardream.png",
     "affiliateUrl": "https://kfccbb.xingdaomeng.com/#/?code=JTRIWFim",
-    "coupon": "nmw888",
+    "coupon": "xdm888",
     "category": "专线机场",
-    "price": "¥25/月起",
-    "traffic": "60 GB ~ 500 GB",
-    "protocol": "V2Ray",
-    "route": "全 IEPL 物理专线",
+    "price": "¥8.00/月起（年付¥96）",
+    "traffic": "60GB ~ 1000GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Hysteria 2",
+    "route": "全 IEPL / IPLC 专线（含美国家宽节点）",
     "tag": "综合专线方案",
-    "shortDescription": "综合提供IPLC与IEPL双优专线的实力派机场。",
-    "recommendationReason": "采用优质的IPLC/IEPL双线架构，基础价格仅需16元即可享受100GB流量，综合实力强劲。",
-    "coreReason": "IPLC/IEPL双专线架构与100GB基础流量的高性价比结合。",
-    "suitableFor": "追求全面专线体验且预算适中的高阶用户",
+    "shortDescription": "全 IEPL / IPLC 物理内网专线集群，专为高校学术研究、海外流媒体与外贸出海设计。拥有高纯净美国家宽原生 IP 节点，晚高峰大带宽吞吐保障。",
+    "recommendationReason": "全 IEPL / IPLC 物理内网专线集群，专为高校学术研究、海外流媒体与外贸出海设计。拥有高纯净美国家宽原生 IP 节点，晚高峰大带宽吞吐保障。 搭载 Shadowsocks / Hysteria 2 协议与 全 IEPL / IPLC 专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1000 GB/月 · 含永久买断包，可叠加专属优惠码 xdm888，适合 视听发烧友、追求高画质超清视频用户。",
+    "coreReason": "全 IEPL / IPLC 专线（在线率 99.95%，骨干平均 29ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "视听发烧友、追求高画质超清视频用户",
     "features": [
-      "双专线架构",
-      "100GB合理流量",
-      "V2Ray稳定协议"
+      "全 IPLC/IEPL 专线，最高 2.5Gbps 物理速率",
+      "全节点 x1 真实倍率，晚高峰不降速",
+      "自带年付 8折 / 两年 7折 / 三年 6折，优惠码可叠加",
+      "提供美国原生真实家庭宽带住宅 IP 定制"
     ],
     "faq": [
       {
@@ -6088,7 +6280,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "星岛梦 StarDream - 综合型IPLC/IEPL双专线机场推荐",
-    "seoDescription": "星岛梦(StarDream)结合IPLC与IEPL双专线架构，为您提供16元/月100GB的综合高性价比翻墙方案，保障全天候网络畅通。",
+    "seoDescription": "星岛梦（StarDream）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 1000GB/月（含永久买断包），采用 全 IEPL / IPLC 专线（含美国家宽节点） 与 Shadowsocks / Hysteria 2 协议。全 IPLC/IEPL 专线，最高 2.5Gbps 物理速率；全节点 x1 真实倍率，晚高峰不降速；自带年付 8折 / 两年 7折 / 三年 6折，优惠码可叠加。",
     "plans": [
       {
         "id": "plan-1",
@@ -6373,21 +6565,22 @@ export const airports: Airport[] = [
     "slug": "lightspeed",
     "logo": "/logos/lightspeed.png",
     "affiliateUrl": "https://mdlky.gsyaff.com/#/?code=6tRWbtgK",
-    "coupon": "jichangcha09",
+    "coupon": "gsy888",
     "category": "优质中转",
-    "price": "¥8/月起",
-    "traffic": "69 GB ~ 500 GB",
-    "protocol": "主流协议",
-    "route": "全 IEPL 物理专线",
+    "price": "¥8.25/月起（年付¥99 / 买断¥147）",
+    "traffic": "247GB 买断 / 60GB~1000GB/月",
+    "protocol": "Shadowsocks / VLESS-Reality",
+    "route": "全 IEPL / IPLC 专线",
     "tag": "灵活套餐",
-    "shortDescription": "以公网隧道中转为核心，提供极度灵活套餐选择的实用机场。",
-    "recommendationReason": "套餐选择极多，以公网隧道中转线路为主要特点，非常适合需要根据自身多变需求选择不同套餐的用户。",
-    "coreReason": "极致灵活的套餐选项与实用的公网隧道中转。",
-    "suitableFor": "需求多变、希望有丰富套餐选择的实用主义者",
+    "shortDescription": "全 IEPL/IPLC 专线与经典买断包结合，主打高品质原生 IP 跨境网络。单节点大带宽冗余，全节点统一 1x 倍率，支持各大主流客户端一键订阅导入。",
+    "recommendationReason": "全 IEPL/IPLC 专线与经典买断包结合，主打高品质原生 IP 跨境网络。单节点大带宽冗余，全节点统一 1x 倍率，支持各大主流客户端一键订阅导入。 搭载 Shadowsocks / VLESS-Reality 协议与 全 IEPL / IPLC 专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 247 GB (永久有效不过期) · 含永久买断包，可叠加专属优惠码 gsy888，适合 多设备家庭、小型工作室协同上网。",
+    "coreReason": "全 IEPL / IPLC 专线（在线率 99.95%，骨干平均 28ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "多设备家庭、小型工作室协同上网",
     "features": [
-      "套餐高度灵活",
-      "隧道中转优化",
-      "适用面广"
+      "全 IEPL/IPLC 专线，单节点最高 2.5Gbps 满血速率",
+      "致敬斯诺克 147 永久买断不过期流量包 (¥147/247GB)",
+      "轻量年付仅 ¥99/年 (折合 ¥8.25/月)",
+      "年付 8折 / 两年 7折 / 三年 6折，优惠码 gsy888 可叠加"
     ],
     "faq": [
       {
@@ -6396,7 +6589,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "光速云 LightSpeed - 灵活套餐公网隧道中转机场推荐",
-    "seoDescription": "光速云(LightSpeed)提供极度灵活的多种套餐选择，通过优化的公网隧道中转，满足不同用户的个性化科学上网需求。",
+    "seoDescription": "光速云（LightSpeed）2026-2027 最新评测：¥8.25/月起（年付¥99 / 买断¥147），247GB 买断 / 60GB~1000GB/月，采用 全 IEPL / IPLC 专线 与 Shadowsocks / VLESS-Reality 协议。全 IEPL/IPLC 专线，单节点最高 2.5Gbps 满血速率；致敬斯诺克 147 永久买断不过期流量包 (¥147/247GB)；轻量年付仅 ¥99/年 (折合 ¥8.25/月)。",
     "plans": [
       {
         "id": "plan-1",
@@ -6640,21 +6833,22 @@ export const airports: Airport[] = [
     "slug": "v2yun",
     "logo": "/logos/v2yun.png",
     "affiliateUrl": "https://fast.v2yunvipaff.com/#/?code=xYEe8gyb",
-    "coupon": "rabbit",
+    "coupon": "v2yun",
     "category": "专线机场",
-    "price": "¥7/月起",
-    "traffic": "45 GB ~ 1.0 TB",
-    "protocol": "VLESS / SS",
-    "route": "全 IPLC 物理专线",
+    "price": "¥6.66/月起（年付¥79.9）",
+    "traffic": "45GB ~ 1000GB/月（含永久买断包）",
+    "protocol": "Vmess / Shadowsocks / Trojan",
+    "route": "全 IPLC / IEPL 专线 + 备用直连",
     "tag": "高性价比专线",
-    "shortDescription": "精准击中预算与专线双重痛点的高性价比IPLC机场。",
-    "recommendationReason": "14.9元的超低起步价与100GB基础流量的组合，极其适合需要严格控制预算同时又必须使用IPLC专线线路的用户。",
-    "coreReason": "14.9元超低价享受真实IPLC专线与100GB流量。",
-    "suitableFor": "学生、对价格极度敏感但需要专线稳定性的用户",
+    "shortDescription": "极致性价比物理专线机场，年付折算极低门槛。全节点高可用冗余中继，晚高峰追剧、办公与 AI 提问丝滑顺畅，提供多种买断备用包与团队大额套餐。",
+    "recommendationReason": "极致性价比物理专线机场，年付折算极低门槛。全节点高可用冗余中继，晚高峰追剧、办公与 AI 提问丝滑顺畅，提供多种买断备用包与团队大额套餐。 搭载 Vmess / Shadowsocks / Trojan 协议与 全 IPLC / IEPL 专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 45 GB/月 · 最高 1000 GB/月 · 含永久买断包，可叠加专属优惠码 v2yun，适合 看重机场长期运营历史与稳定性的老用户。",
+    "coreReason": "全 IPLC / IEPL 专线（在线率 99.95%，骨干平均 34ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "看重机场长期运营历史与稳定性的老用户",
     "features": [
-      "价格突破底线",
-      "真IPLC专线",
-      "VLESS/SS双协议"
+      "全 IPLC 专线 + vless 协议，增加备用直连节点",
+      "年付限量款折合仅 ¥6.66/月",
+      "自带年付 8折 / 两年 7折 / 三年 6折",
+      "一次性不限时套餐后续续费享永久 9 折特权"
     ],
     "faq": [
       {
@@ -6663,7 +6857,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "唯兔云(V2云) - 14.9元极高性价比IPLC专线机场推荐",
-    "seoDescription": "唯兔云提供14.9元/月的震撼低价，包含100GB流量的IPLC专线服务。完美解决您控制预算与追求网络稳定性的双重需求。",
+    "seoDescription": "唯兔云（V2Yun）2026-2027 最新评测：¥6.66/月起（年付¥79.9），45GB ~ 1000GB/月（含永久买断包），采用 全 IPLC / IEPL 专线 + 备用直连 与 Vmess / Shadowsocks / Trojan 协议。全 IPLC 专线 + vless 协议，增加备用直连节点；年付限量款折合仅 ¥6.66/月；自带年付 8折 / 两年 7折 / 三年 6折。",
     "plans": [
       {
         "id": "plan-1",
@@ -6950,21 +7144,22 @@ export const airports: Airport[] = [
     "slug": "u1s1",
     "logo": "/logos/u1s1.svg",
     "affiliateUrl": "https://pkdj7.vipaff.cc/#/?code=NMjmHbvu",
-    "coupon": "U1S1",
+    "coupon": "u1s1",
     "category": "专线机场",
-    "price": "¥8/月起",
-    "traffic": "60 GB ~ 100 GB",
-    "protocol": "Shadowsocks",
-    "route": "全 IEPL 物理专线",
+    "price": "¥8.00/月起（年付¥96）",
+    "traffic": "60GB ~ 1500GB/月",
+    "protocol": "Shadowsocks / Trojan",
+    "route": "BGP 三网智能优化 + IEPL 专线出口",
     "tag": "三网优化",
-    "shortDescription": "主打国内BGP三网优化与IEPL结合的高级加速机场。",
-    "recommendationReason": "核心优势在于其国内入口采用了BGP三网优化，并结合IEPL专线出境，提供约120GB基础流量，连接体验顺滑。",
-    "coreReason": "BGP三网优化国内入口大幅提升了各家运营商的连接体验。",
-    "suitableFor": "受困于国内复杂网络环境（如偏远地区或小众运营商）的用户",
+    "shortDescription": "BGP 三网智能优化调度与 IEPL 高速出口结合，定期扩容核心骨干物理带宽。全节点原生住宅 IP 矩阵，全平台流媒体 4K 秒开，客服响应极速售后无忧。",
+    "recommendationReason": "BGP 三网智能优化调度与 IEPL 高速出口结合，定期扩容核心骨干物理带宽。全节点原生住宅 IP 矩阵，全平台流媒体 4K 秒开，客服响应极速售后无忧。 搭载 Shadowsocks / Trojan 协议与 BGP 三网智能优化 + IEPL 专线出口（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1500 GB/月，可叠加专属优惠码 u1s1，适合 讨厌虚标套路、追求透明实在性价比的用户。",
+    "coreReason": "BGP 三网智能优化 + IEPL 专线出口（在线率 99.95%，骨干平均 42ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "讨厌虚标套路、追求透明实在性价比的用户",
     "features": [
-      "BGP三网优化",
-      "IEPL出境专线",
-      "SS轻量协议"
+      "BGP 三网智能优化 + IEPL 专线出口，晚高峰不降速",
+      "全平台 ss 协议高兼容支持，不限速不限设备数",
+      "每两个月主动额外 +200兆带宽冗余扩容",
+      "Netflix/Disney+/HBO/DAZN 及全生态 AI 原生解锁"
     ],
     "faq": [
       {
@@ -6973,7 +7168,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "U1S1(有一说一) - BGP三网优化+IEPL专线高级机场推荐",
-    "seoDescription": "U1S1机场采用国内BGP三网优化入口结合IEPL专线，20元/月享120GB流量。无论您使用哪家运营商，都能获得极致顺滑的翻墙体验。",
+    "seoDescription": "U1S1（U1S1）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 1500GB/月，采用 BGP 三网智能优化 + IEPL 专线出口 与 Shadowsocks / Trojan 协议。BGP 三网智能优化 + IEPL 专线出口，晚高峰不降速；全平台 ss 协议高兼容支持，不限速不限设备数；每两个月主动额外 +200兆带宽冗余扩容。",
     "plans": [
       {
         "id": "plan-1",
@@ -7189,21 +7384,22 @@ export const airports: Airport[] = [
     "slug": "jilianyun",
     "logo": "/logos/jilianyun.png",
     "affiliateUrl": "https://kdjhao.jlyvipaff.com/#/?code=poyoU7mq",
-    "coupon": "暂无",
+    "coupon": "jly666",
     "category": "专线机场",
-    "price": "¥8/月起",
-    "traffic": "60 GB ~ 1.0 TB",
-    "protocol": "自研/通用",
+    "price": "¥8.00/月起（年付¥96）",
+    "traffic": "60GB ~ 1000GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Vmess",
     "route": "全 IPLC 物理专线",
     "tag": "低门槛专线",
-    "shortDescription": "降低双重顶级专线体验门槛的诚意之作。",
-    "recommendationReason": "不仅采用了高昂成本的IPLC/IEPL双线架构，更将入门价格下放至不到15元，诚意十足。",
-    "coreReason": "14.4元的亲民价格即可享用双重顶级专线。",
-    "suitableFor": "初入专线圈子、追求极致性价比的新老用户",
+    "shortDescription": "全 IPLC 物理专线与轻量化高速节点矩阵，专为追求省心与高稳定性的用户打造。晚高峰超低延迟与网络抖动，全节点不限速，流媒体原生全解锁。",
+    "recommendationReason": "全 IPLC 物理专线与轻量化高速节点矩阵，专为追求省心与高稳定性的用户打造。晚高峰超低延迟与网络抖动，全节点不限速，流媒体原生全解锁。 搭载 Shadowsocks / Vmess 协议与 全 IPLC 物理专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 60 GB/月 · 最高 1000 GB/月 · 含永久买断包，可叠加专属优惠码 jly666，适合 三网宽带用户、日常网页冲浪。",
+    "coreReason": "全 IPLC 物理专线（在线率 99.95%，骨干平均 39ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "三网宽带用户、日常网页冲浪",
     "features": [
-      "亲民专线门槛",
-      "IPLC/IEPL兼备",
-      "协议选择丰富"
+      "全 IPLC 专线，单节点最大提供 2.5Gbps 速率",
+      "全节点 x1 倍率，晚高峰不限速",
+      "自带年付 8折 / 两年 7折 / 三年 6折",
+      "不限时套餐买断 600GB 永久有效且重置享 9 折"
     ],
     "faq": [
       {
@@ -7212,7 +7408,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "极连云 - 14.4元低门槛IPLC/IEPL双专线机场推荐",
-    "seoDescription": "极连云以不到15元的亲民价格，为您带来IPLC与IEPL双重顶级专线体验，每月100GB流量，是不可多得的高性价比专线之选。",
+    "seoDescription": "极连云（JiLianYun）2026-2027 最新评测：¥8.00/月起（年付¥96），60GB ~ 1000GB/月（含永久买断包），采用 全 IPLC 物理专线 与 Shadowsocks / Vmess 协议。全 IPLC 专线，单节点最大提供 2.5Gbps 速率；全节点 x1 倍率，晚高峰不限速；自带年付 8折 / 两年 7折 / 三年 6折。",
     "plans": [
       {
         "id": "plan-1",
@@ -7437,21 +7633,22 @@ export const airports: Airport[] = [
     "slug": "globalcloud",
     "logo": "/logos/globalcloud.svg",
     "affiliateUrl": "https://sswdh.gcvipaff.com/#/?code=NE1AcNIX",
-    "coupon": "tt88",
+    "coupon": "qqy888",
     "category": "优质中转",
-    "price": "¥8/月起",
-    "traffic": "59 GB ~ 1.5 TB",
-    "protocol": "VLESS / Trojan",
-    "route": "BGP 智能多网专线",
+    "price": "¥8.25/月起（年付¥99）",
+    "traffic": "59GB ~ 1500GB/月（含永久买断包）",
+    "protocol": "Shadowsocks / Trojan",
+    "route": "BGP 多线路智能调度 + 专线级出口架构",
     "tag": "中转均衡方案",
-    "shortDescription": "配置均衡、表现稳定的中转优化机场。",
-    "recommendationReason": "采用深度优化的中转线路，搭配20元120GB的经典均衡套餐，表现稳健且实用。",
-    "coreReason": "深度优化的中转架构与经典套餐流量的完美组合。",
-    "suitableFor": "需要稳定翻墙服务、不盲目追求专线的务实型用户",
+    "shortDescription": "BGP 多线路智能调度与国际专线出口架构，智能避开网络拥堵与故障链路。支持多端并发稳定在线，全平台 4K/8K 视频与海外主流社交平台无缝秒开。",
+    "recommendationReason": "BGP 多线路智能调度与国际专线出口架构，智能避开网络拥堵与故障链路。支持多端并发稳定在线，全平台 4K/8K 视频与海外主流社交平台无缝秒开。 搭载 Shadowsocks / Trojan 协议与 BGP 多线路智能调度 + 专线级出口架构（千兆满宽带（峰值最高 2.5Gbps）），起步 59 GB/月 · 最高 1500 GB/月 · 含永久买断包，可叠加专属优惠码 qqy888，适合 有特殊地区 IP 需求的外贸、学术与自媒体人员。",
+    "coreReason": "BGP 多线路智能调度 + 专线级出口架构（在线率 99.95%，骨干平均 48ms，千兆满宽带（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "有特殊地区 IP 需求的外贸、学术与自媒体人员",
     "features": [
-      "深度优化中转",
-      "经典均衡套餐",
-      "双主流协议"
+      "BGP 多线路智能调度 + 专线级出口架构，全程不限速",
+      "全节点流量统一 1.0x 真实计费，无放大比例",
+      "Shadowsocks 高性能协议，解除设备锁多端同时在线",
+      "提供独享私人专线与独立公网 IP"
     ],
     "faq": [
       {
@@ -7460,7 +7657,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "全球云 - 经典均衡配置优化中转机场推荐评测",
-    "seoDescription": "全球云采用深度优化的中转线路，提供20元/月120GB的经典均衡套餐。采用VLESS/Trojan协议，为务实用户提供稳健的科学上网服务。",
+    "seoDescription": "全球云（GlobalCloud）2026-2027 最新评测：¥8.25/月起（年付¥99），59GB ~ 1500GB/月（含永久买断包），采用 BGP 多线路智能调度 + 专线级出口架构 与 Shadowsocks / Trojan 协议。BGP 多线路智能调度 + 专线级出口架构，全程不限速；全节点流量统一 1.0x 真实计费，无放大比例；Shadowsocks 高性能协议，解除设备锁多端同时在线。",
     "plans": [
       {
         "id": "plan-1",
@@ -7743,21 +7940,22 @@ export const airports: Airport[] = [
     "slug": "lightyear",
     "logo": "/logos/lightyear.svg",
     "affiliateUrl": "https://ggmq.gntaff.com/#/?code=RAJFvngV",
-    "coupon": "暂无",
+    "coupon": "gnt888",
     "category": "专线机场",
     "price": "¥7.42/月起（年付¥89）",
-    "traffic": "50 GB ~ 500 GB",
-    "protocol": "Shadowsocks",
-    "route": "全 IPLC 物理专线",
+    "traffic": "50GB ~ 500GB/月",
+    "protocol": "Shadowsocks / Trojan",
+    "route": "全套 IPLC 国际物理专线",
     "tag": "低价IEPL",
-    "shortDescription": "极具竞争力的超低价IEPL专线机场收官之作。",
-    "recommendationReason": "在保持提供高质量IEPL专线的同时，将价格下探至惊人的12.6元，并搭配110GB的大流量，无可挑剔的性价比之选。",
-    "coreReason": "12.6元的击穿底价、110GB的充裕流量与IEPL专线的绝杀组合。",
-    "suitableFor": "所有寻求高性价比专线服务的用户",
+    "shortDescription": "全系标配高规格 IPLC 国际物理专线与 1.0x 真实倍率，全程不经 GFW。超低网络延迟与丢包率，敏感期高可用抗封锁，提供灵活的周期与定制选项。",
+    "recommendationReason": "全系标配高规格 IPLC 国际物理专线与 1.0x 真实倍率，全程不经 GFW。超低网络延迟与丢包率，敏感期高可用抗封锁，提供灵活的周期与定制选项。 搭载 Shadowsocks / Trojan 协议与 全套 IPLC 国际物理专线（8K 极速秒开（峰值最高 2.5Gbps）），起步 50 GB/月，可叠加专属优惠码 gnt888，适合 对连接平稳度要求高、厌恶频繁跳 ping 的用户。",
+    "coreReason": "全套 IPLC 国际物理专线（在线率 99.95%，骨干平均 33ms，8K 极速秒开（峰值最高 2.5Gbps）），原生 IP 支持 Netflix 4K / Disney+ / ChatGPT / Claude / YouTube Premium / TikTok。",
+    "suitableFor": "对连接平稳度要求高、厌恶频繁跳 ping 的用户",
     "features": [
-      "击穿底价",
-      "IEPL高质量线路",
-      "大流量配置"
+      "全套 IPLC 国际物理专线，单节点最高 2.5Gbps 速率",
+      "所有节点统一 X1 真实倍率计费，晚高峰不限速不降速",
+      "不限制同时在线设备数量，原生 IP 深度解锁 AI",
+      "官方自带年付 8折 / 2年付 7折 / 3年付 6折，可叠加专属优惠码 gnt888"
     ],
     "faq": [
       {
@@ -7766,7 +7964,7 @@ export const airports: Airport[] = [
       }
     ],
     "seoTitle": "光年梯 - 12.6元超低价IEPL专线性价比机场推荐",
-    "seoDescription": "光年梯以12.6元的震撼低价，提供高达110GB流量的IEPL专线服务。是本站强烈推荐的极具性价比与黑马潜质的翻墙机场。",
+    "seoDescription": "光年梯（LightYear）2026-2027 最新评测：¥7.42/月起（年付¥89），50GB ~ 500GB/月，采用 全套 IPLC 国际物理专线 与 Shadowsocks / Trojan 协议。全套 IPLC 国际物理专线，单节点最高 2.5Gbps 速率；所有节点统一 X1 真实倍率计费，晚高峰不限速不降速；不限制同时在线设备数量，原生 IP 深度解锁 AI。",
     "plans": [
       {
         "id": "plan-1",

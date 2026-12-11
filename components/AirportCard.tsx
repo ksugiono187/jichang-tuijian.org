@@ -122,7 +122,7 @@ export default function AirportCard({ airport, index }: { airport: Airport, inde
         </div>
         
         {/* Coupon */}
-        {airport.coupon && airport.coupon !== "暂无" && airport.coupon !== "暂无优惠码" && (
+        {airport.coupon && airport.coupon !== "暂无" && airport.coupon !== "暂无优惠码" ? (
            <div className="mb-6 bg-gradient-to-r from-purple-500/10 to-brand-500/10 border border-purple-500/20 rounded-xl p-4 flex items-center justify-between group/coupon">
               <div className="flex items-center space-x-2">
                 <Tag className="w-4 h-4 text-purple-400" />
@@ -133,7 +133,12 @@ export default function AirportCard({ airport, index }: { airport: Airport, inde
                 <Copy className="w-3 h-3 ml-2 opacity-50 cursor-pointer hover:opacity-100 transition-opacity" />
               </div>
            </div>
-        )}
+        ) : airport.promoNote ? (
+           <div className="mb-6 bg-gradient-to-r from-amber-500/15 to-purple-500/15 border border-amber-500/35 rounded-xl p-3.5 flex items-center space-x-2.5">
+              <Tag className="w-4 h-4 text-amber-300 shrink-0" />
+              <span className="text-xs font-bold text-amber-200 leading-snug">{airport.promoNote}</span>
+           </div>
+        ) : null}
 
       </div>
 

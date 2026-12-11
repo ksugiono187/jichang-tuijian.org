@@ -10,8 +10,9 @@ export const metadata: Metadata = {
 };
 
 export default function CouponsPage() {
-  const airportsWithCoupons = airports.filter(a => a.coupon && a.coupon !== "暂无" && a.coupon !== "暂无优惠码");
-  const airportsWithoutCoupons = airports.filter(a => !a.coupon || a.coupon === "暂无" || a.coupon === "暂无优惠码");
+  const hasCoupon = (a: (typeof airports)[number]) => Boolean(a.coupon && a.coupon !== "暂无" && a.coupon !== "暂无优惠码");
+  const airportsWithCoupons = airports.filter(a => hasCoupon(a) || Boolean(a.promoNote));
+  const airportsWithoutCoupons = airports.filter(a => !hasCoupon(a) && !a.promoNote);
 
   return (
     <div className="container mx-auto max-w-6xl px-4 py-24">
@@ -40,7 +41,13 @@ export default function CouponsPage() {
               </div>
               <Tag className="w-5 h-5 text-brand-400 shrink-0" />
             </div>
-            <CopyButton text={a.coupon} />
+            {hasCoupon(a) ? (
+              <CopyButton text={a.coupon} />
+            ) : (
+              <div className="mb-4 p-3 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs font-bold text-amber-200 leading-relaxed">
+                🎁 {a.promoNote}
+              </div>
+            )}
             <Link href={a.affiliateUrl} target="_blank" rel="nofollow noopener noreferrer" className="block w-full text-center py-2.5 bg-white/5 hover:bg-white/10 text-white rounded-lg transition-colors text-sm font-medium">
               去使用优惠码
             </Link>

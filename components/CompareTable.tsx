@@ -106,7 +106,7 @@ export default function CompareTable({ airports }: { airports: Airport[] }) {
                   <td className="p-4 text-xs whitespace-nowrap" title={a.protocol}>{a.protocol}</td>
                   <td className="p-4 text-xs max-w-[120px] text-slate-400">{a.suitableFor || a.coreReason}</td>
                   <td className="p-4">
-                    {a.coupon ? (
+                    {a.coupon && a.coupon !== "暂无" && a.coupon !== "暂无优惠码" ? (
                       <button
                         onClick={() => handleCopy(a.coupon!, a.id)}
                         className="flex items-center space-x-1 px-2 py-1 bg-white/5 hover:bg-white/10 rounded border border-white/10 transition-colors text-xs text-brand-300"
@@ -115,6 +115,16 @@ export default function CompareTable({ airports }: { airports: Airport[] }) {
                         {copiedId === a.id ? <CheckCircle2 className="w-3 h-3 text-green-400" /> : <Copy className="w-3 h-3" />}
                         <span className="font-mono">{a.coupon}</span>
                       </button>
+                    ) : a.promoNote ? (
+                      <Link
+                        href={a.affiliateUrl}
+                        target="_blank"
+                        rel="nofollow noopener noreferrer"
+                        className="inline-flex items-center px-2.5 py-1 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 rounded border border-amber-500/30 transition-colors text-xs font-bold whitespace-nowrap"
+                        title={a.promoNote}
+                      >
+                        注册享6折
+                      </Link>
                     ) : (
                       <span className="text-xs text-slate-500">暂无</span>
                     )}

@@ -149,6 +149,11 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
                 专属优惠码：<span className="font-mono text-white select-all">{airport.coupon}</span>
               </div>
             )}
+            {airport.promoNote && (
+              <div className="px-6 py-4 bg-gradient-to-r from-amber-500/15 to-purple-500/15 border border-amber-500/40 text-amber-200 font-bold rounded-xl w-full sm:w-auto text-center">
+                🎁 {airport.promoNote}
+              </div>
+            )}
           </div>
         </div>
       </div>
@@ -356,6 +361,10 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
             {airport.coupon && airport.coupon !== "暂无" && airport.coupon !== "暂无优惠码" ? (
               <p className="text-brand-300 font-bold bg-brand-500/10 p-4 rounded-xl border border-brand-500/20 mt-4">
                 💡 专属省钱秘籍：目前本站为您争取到了专属折扣。在结账页面输入优惠码 <code>{airport.coupon}</code>，您可以享受额外的现金减免或折扣时长，建议在购买年付套餐时使用，能省下不少费用！
+              </p>
+            ) : airport.promoNote ? (
+              <p className="text-amber-200 font-bold bg-gradient-to-r from-amber-500/10 to-purple-500/10 p-4 rounded-xl border border-amber-500/30 mt-4">
+                🎁 专属省钱秘籍：{airport.promoNote}
               </p>
             ) : (
               <p className="text-slate-400 italic">
